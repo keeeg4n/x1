@@ -1,0 +1,11 @@
+name: RTL
+on: [push, workflow_dispatch]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y iverilog yosys
+      - run: node model.js
+      - run: iverilog -g2012 -Wall -s tb -o sim x1.v tb.sv && vvp sim
+      - run: yosys -s check.ys

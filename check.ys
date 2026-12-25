@@ -1,0 +1,9 @@
+read_verilog x1.v
+hierarchy -check -top x1
+proc
+opt
+memory -nomap
+opt
+check -assert
+stat
+write_json x1.json

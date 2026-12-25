@@ -1,0 +1,59 @@
+trap pc=80012884 ex=3 ins=00100073 va=0
+trap pc=8000ea32 ex=31 ins=3c002873 va=0
+trap pc=8001005c ex=31 ins=da002573 va=0
+trap pc=800100b0 ex=31 ins=fb002573 va=0
+trap pc=800100d8 ex=31 ins=14d02573 va=0
+trap pc=80010100 ex=31 ins=30c02573 va=0
+trap pc=80010128 ex=31 ins=32102573 va=0
+trap pc=80010156 ex=31 ins=7a002673 va=0
+cycle=5000987 retired=4328152 pc=802010b8 traps=8
+trap pc=80201048 ex=12 ins=00000000 va=0
+trap pc=ffffffff800052ce ex=11 ins=00000073 va=0
+trap pc=ffffffff800052ce ex=11 ins=00000073 va=0
+trap pc=ffffffff800052ce ex=11 ins=00000073 va=0
+trap pc=ffffffff800052ce ex=11 ins=00000073 va=0
+trap pc=ffffffff800052ce ex=11 ins=00000073 va=0
+trap pc=ffffffff800052ce ex=11 ins=00000073 va=0
+trap pc=ffffffff800052ce ex=11 ins=00000073 va=0
+trap pc=ffffffff800052ce ex=11 ins=00000073 va=0
+cycle=10001974 retired=7966955 pc=ffffffff80209c60 traps=17
+trap pc=ffffffff800052ce ex=11 ins=00000073 va=0
+trap pc=ffffffff800052ce ex=11 ins=00000073 va=0
+trap pc=ffffffff800052ce ex=11 ins=00000073 va=0
+cycle=15002961 retired=11538600 pc=ffffffff8020be82 traps=20
+trap pc=ffffffff800052ce ex=11 ins=00000073 va=0
+trap pc=ffffffff800052ce ex=11 ins=00000073 va=0
+trap pc=ffffffff800052ce ex=11 ins=00000073 va=0
+trap pc=ffffffff800052ce ex=11 ins=00000073 va=0
+trap pc=ffffffff800052ce ex=11 ins=00000073 va=0
+trap pc=ffffffff800052ce ex=11 ins=00000073 va=0
+trap pc=ffffffff800052ce ex=11 ins=00000073 va=0
+trap pc=ffffffff800052ce ex=11 ins=00000073 va=0
+trap pc=ffffffff800052ce ex=11 ins=00000073 va=0
+trap pc=ffffffff800052ce ex=11 ins=00000073 va=0
+trap pc=ffffffff800052ce ex=11 ins=00000073 va=0
+trap pc=ffffffff800052ce ex=11 ins=00000073 va=0
+trap pc=ffffffff800052ce ex=11 ins=00000073 va=0
+trap pc=ffffffff800052ce ex=11 ins=00000073 va=0
+trap pc=ffffffff800052ce ex=11 ins=00000073 va=0
+trap pc=ffffffff800052ce ex=11 ins=00000073 va=0
+trap pc=ffffffff800052ce ex=11 ins=00000073 va=0
+trap pc=ffffffff800052ce ex=11 ins=00000073 va=0
+trap pc=ffffffff800052ce ex=11 ins=00000073 va=0
+trap pc=ffffffff800052ce ex=11 ins=00000073 va=0
+trap pc=ffffffff800052ce ex=11 ins=00000073 va=0
+cycle=20003948 retired=14543795 pc=ffffffff801176b8 traps=43
+cycle=25004935 retired=18252596 pc=ffffffff80111160 traps=285
+cycle=30005922 retired=22342266 pc=ffffffff800a501e traps=535
+cycle=35006909 retired=26748957 pc=ffffffff801102de traps=785
+trap pc=ffffffff800052ce ex=11 ins=00000073 va=0
+cycle=40007896 retired=30756663 pc=ffffffff8009794c traps=1035
+cycle=45008883 retired=34587721 pc=ffffffff8001c620 traps=1285
+cycle=50009870 retired=38412124 pc=ffffffff80078f80 traps=1535
+cycle=55010857 retired=42237579 pc=ffffffff80078e4a traps=1785
+trap pc=ffffffff800052ce ex=11 ins=00000073 va=0
+cycle=60011844 retired=46057903 pc=8000a48a traps=2036
+cycle=65012831 retired=49882345 pc=ffffffff80117918 traps=2285
+cycle=70013818 retired=53703680 pc=ffffffff800314d4 traps=2536
+cycle=75014805 retired=57432335 pc=800069ca traps=2787
+cycles=77461252 retired=59271689 user_ecalls=23

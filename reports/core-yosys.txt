@@ -1,0 +1,124 @@
+
+11. Printing statistics.
+
+=== core ===
+
+   Number of wires:               7036
+   Number of wire bits:          11908
+   Number of public wires:         157
+   Number of public wire bits:    4895
+   Number of ports:                 32
+   Number of port bits:            928
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:              10543
+     $_ANDNOT_                     514
+     $_AND_                        168
+     $_DFFE_PP_                    897
+     $_DFF_P_                       10
+     $_MUX_                       5609
+     $_NAND_                       164
+     $_NOR_                         35
+     $_NOT_                         17
+     $_ORNOT_                       68
+     $_OR_                         381
+     $_SDFFCE_PN0P_               2053
+     $_SDFFCE_PP0P_                 68
+     $_SDFFCE_PP1P_                  1
+     $_SDFFE_PP0N_                   2
+     $_SDFFE_PP0P_                 196
+     $_SDFFE_PP1P_                   5
+     $_SDFF_PN0_                     1
+     $_SDFF_PP0_                     1
+     $_XNOR_                         2
+     $_XOR_                        349
+     $paramod$6b386a825dfae4181d17777fe96d9aa9b6b3d2d5\machine      1
+     execute                         1
+
+=== $paramod$6b386a825dfae4181d17777fe96d9aa9b6b3d2d5\machine ===
+
+   Number of wires:               4223
+   Number of wire bits:           6530
+   Number of public wires:          68
+   Number of public wire bits:    2375
+   Number of ports:                 36
+   Number of port bits:            893
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               5283
+     $_ANDNOT_                    1402
+     $_AND_                        324
+     $_MUX_                       1196
+     $_NAND_                       111
+     $_NOR_                         62
+     $_NOT_                        142
+     $_ORNOT_                      107
+     $_OR_                         874
+     $_SDFFE_PP0P_                 738
+     $_SDFFE_PP1P_                   4
+     $_SDFF_PP0_                   128
+     $_XNOR_                         9
+     $_XOR_                        186
+
+=== execute ===
+
+   Number of wires:               6460
+   Number of wire bits:           7196
+   Number of public wires:          20
+   Number of public wire bits:     756
+   Number of ports:                 11
+   Number of port bits:            361
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               6577
+     $_ANDNOT_                    2480
+     $_AND_                        109
+     $_MUX_                       1145
+     $_NAND_                       226
+     $_NOR_                        367
+     $_NOT_                        258
+     $_ORNOT_                      230
+     $_OR_                         988
+     $_XNOR_                       227
+     $_XOR_                        547
+
+=== design hierarchy ===
+
+   core                              1
+     $paramod$6b386a825dfae4181d17777fe96d9aa9b6b3d2d5\machine      1
+     execute                         1
+
+   Number of wires:              17719
+   Number of wire bits:          25634
+   Number of public wires:         245
+   Number of public wire bits:    8026
+   Number of ports:                 79
+   Number of port bits:           2182
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:              22401
+     $_ANDNOT_                    4396
+     $_AND_                        601
+     $_DFFE_PP_                    897
+     $_DFF_P_                       10
+     $_MUX_                       7950
+     $_NAND_                       501
+     $_NOR_                        464
+     $_NOT_                        417
+     $_ORNOT_                      405
+     $_OR_                        2243
+     $_SDFFCE_PN0P_               2053
+     $_SDFFCE_PP0P_                 68
+     $_SDFFCE_PP1P_                  1
+     $_SDFFE_PP0N_                   2
+     $_SDFFE_PP0P_                 934
+     $_SDFFE_PP1P_                   9
+     $_SDFF_PN0_                     1
+     $_SDFF_PP0_                   129
+     $_XNOR_                       238
+     $_XOR_                       1082
+

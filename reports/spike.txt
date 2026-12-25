@@ -1,0 +1,5 @@
+rv64i_zifencei: 54 programs, 18266 matching retirements
+rv64im: 13 programs, 2763 matching retirements
+rv64ima: 19 programs, 6796 matching retirements
+rv64imac: 1 programs, 224 matching retirements
+rv64i_zicsr_zifencei: 50 programs, 201341 matching retirements

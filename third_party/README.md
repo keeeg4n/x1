@@ -1,0 +1,34 @@
+# Dependency and license manifest
+
+No external RTL is incorporated in the x1 design. Build tools run as separate executables. Local Debian versions and integrity checks are in scripts/debian.lock and scripts/debian.sha256. Inspect extracted usr/share/doc/<package>/copyright for component terms before redistribution. The local package cache is ignored.
+
+| Dependency | License family | Role |
+|---|---|---|
+| GCC, binutils | GPL-3.0-or-later, GCC runtime exception where applicable | freestanding compile and conversion, no runtime linked |
+| Icarus | GPL-2.0-or-later | simulation |
+| Verilator | LGPL-3.0 or Artistic-2.0 | lint |
+| Yosys, ABC | ISC, permissive Berkeley terms | structural synthesis and SAT |
+| cocotb, find-libpython | BSD-3-Clause, MIT | simulation adapter |
+| CMake, Ninja | BSD-3-Clause, Apache-2.0 | auxiliary build tools |
+| DTC, QEMU | GPL-2.0-or-later, GPL-2.0 with component exceptions | reference tools |
+| OpenSBI, U-Boot | BSD-2-Clause, GPL-2.0-or-later with component exceptions | OpenSBI for RTL and reference, U-Boot for reference only |
+| OpenSTA, Z3 | GPL-3.0 family, MIT | analysis tools |
+
+Before importing IP record exact revision, file-level SPDX terms, notices, interface tests and distribution obligations. Evaluate LiteDRAM for supported FPGA memory PHY combinations and LiteEth for MAC integration after bus verification. Neither selected for server PHY implementation. Original repository has no license grant. Obtain owner approval before licensing or distributing.
+
+## Linux and verification inputs
+
+All fetched source and binary dependencies remain outside tracked project RTL. The software packages are compiled or executed as separate programs. Redistributing firmware, kernel images or filesystems requires a separate review of corresponding source, notices and applicable file licenses.
+
+| Input | Revision | License and use |
+|---|---|---|
+| [Spike](https://github.com/riscv-software-src/riscv-isa-sim) | 78cc59e5ef665e37cb397f14d32713a85f56bde3 | BSD-style, reference execution with IMAC, privileged and overlapping opcodes enabled |
+| Berkeley SoftFloat | afdc157e71f0d97508301ac0965defead49c679b | BSD-style Spike build dependency |
+| [riscv-tests](https://github.com/riscv-software-src/riscv-tests) | d11abcf43810c3f3abcb3e033d4b7de165cd07e7 | BSD-style self-checking instruction tests |
+| [riscv-arch-test](https://github.com/riscv-non-isa/riscv-arch-test) | 241b1fe294567751bd3ae6f338b1dbfc40c41a20 | RV64I files and macros carry BSD-3-Clause notices, additional repository terms in COPYING files |
+| OpenSBI | Debian 1.6-1 | BSD-2-Clause generic fw_jump, executed by x1 RTL |
+| Linux | Debian linux-source-6.12 6.12.107-1 | GPL-2.0-only kernel, Linux syscall note for UAPI |
+| [Buildroot](https://github.com/buildroot/buildroot) | 6824cf90ae0fb88c63f8f2f8cfde0ee105eb3317 | GPL-2.0-or-later with file exceptions, skeleton and external package build |
+| RISC-V Linux binutils | Debian 2.44-3 | GPL-3.0-or-later linker for the kernel and vDSO |
+
+scripts/os.lock and scripts/os.sha256 record supplementary Debian packages. The Buildroot dependency check uses PATH to locate the locally extracted file utility. The freestanding package never invokes libtool. No external CPU RTL or board IP is imported.

@@ -1,0 +1,2 @@
+config BR2_PACKAGE_X1_INIT
+    bool "x1 freestanding init"

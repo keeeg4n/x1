@@ -1,0 +1,8 @@
+root="$PWD/.tools/usr"
+export PATH="$root/bin:$PWD/.venv/bin:$PATH:$PWD/.tools/spike"
+export LD_LIBRARY_PATH="$root/lib/x86_64-linux-gnu:${LD_LIBRARY_PATH:-/usr/lib}"
+if test -d "$root/share/verilator"; then export VERILATOR_ROOT="$root/share/verilator"; fi
+if test -f "$root/lib/x86_64-linux-gnu/libpython3.13.so.1.0"; then export LIBPYTHON_LOC="$root/lib/x86_64-linux-gnu/libpython3.13.so.1.0"; fi
+if test -x "$root/bin/m4"; then
+    export M4="$root/bin/m4" BISON_PKGDATADIR="$root/share/bison"
+fi

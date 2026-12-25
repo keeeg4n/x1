@@ -1,0 +1,184 @@
+.DEFAULT_GOAL := build
+.DELETE_ON_ERROR:
+SHELL := /bin/bash
+.SHELLFLAGS := -ec
+.ONESHELL:
+RTL := $(wildcard rtl/*/*.sv)
+CROSS := riscv64-unknown-elf-
+FLAGS := -march=rv64i -mabi=lp64 -Os -ffreestanding -nostdlib -mno-relax -Wall -Werror -T firmware/link.ld
+.PHONY: build firmware bootrom sim test-soc lint synth legacy
+build: build/boot
+build/boot: $(RTL) verification/boot.sv build/boot.hex
+	source scripts/env
+	iverilog -g2012 -Wall -s boot -o $@ $(RTL) verification/boot.sv
+firmware bootrom: build/boot.hex
+build/boot.hex: firmware/main.c firmware/start.S firmware/link.ld
+	source scripts/env
+	mkdir -p build
+	$(CROSS)gcc $(FLAGS) firmware/start.S firmware/main.c -o build/boot.elf
+	$(CROSS)objdump -d build/boot.elf > build/boot.asm
+	$(CROSS)objcopy -O binary --pad-to=4096 build/boot.elf build/boot.bin
+	od -An -v -tx8 -w8 --endian=little build/boot.bin > $@
+test-soc sim: build
+	source scripts/env
+	vvp build/boot
+	diff -u verification/banner.txt build/uart.txt
+lint:
+	source scripts/env
+	verilator --lint-only --top-module x1_soc $(RTL)
+	verilator --lint-only --top core -GPRIV=1 -GC=1 -GEXT=1 rtl/core/*.sv
+legacy:
+	source scripts/env
+	mkdir -p build
+	iverilog -g2012 -Wall -s tb -o build/legacy x1.v tb.sv
+	vvp build/legacy
+synth: firmware
+	source scripts/env
+	yosys -ql build/synth.log -p 'read_verilog -sv $(RTL); synth -top x1_soc -run :fine; check -assert; tee -o build/stat.txt stat; write_json build/soc.json'
+.PHONY: test-core programs faults
+test-core: faults programs
+faults: firmware
+	source scripts/env
+	iverilog -g2012 -s faults -o build/faults $(RTL) verification/faults.sv
+	vvp build/faults
+programs:
+	source scripts/env
+	mkdir -p build
+	iverilog -g2012 -s program_test -o build/program $(RTL) verification/program.sv
+	for name in isa serial irq; do
+	  $(CROSS)gcc $(FLAGS) -march=rv64i_zicsr verification/$$name.S -o build/$$name.elf
+	  $(CROSS)objcopy -O binary --pad-to=4096 build/$$name.elf build/program.bin
+	  od -An -v -tx8 -w8 --endian=little build/program.bin > build/program.hex
+	  echo $$name
+	  vvp build/program
+	done
+.PHONY: test-uart
+test-uart:
+	source scripts/env
+	mkdir -p build
+	iverilog -g2012 -s serial_test -o build/serial $(RTL) verification/uart.sv
+	vvp build/serial
+
+.PHONY: setup doctor test regression random formal docs clean reference gates benchmark
+setup:
+	bash scripts/setup.sh
+doctor:
+	bash scripts/doctor.sh
+test: legacy test-core test-uart test-soc random
+regression: privileged walk lint test formal synth gates docs
+random:
+	source scripts/env
+	python3 verification/arithmetic.py
+	python3 verification/pipeline.py
+formal:
+	source scripts/env
+	mkdir -p build
+	yosys -ql build/proof.log -p 'read_verilog -sv rtl/core/execute.sv verification/properties.sv; prep -top properties -flatten; sat -verify -prove violation 0'
+gates: programs
+	source scripts/env
+	yosys -ql build/core.log -p 'read_verilog -sv rtl/core/*.sv; synth -top core; check -assert; tee -o build/core-stat.txt stat; write_verilog -noattr build/core.v'
+	iverilog -g2012 -s program_test -o build/gates build/core.v rtl/peripherals/*.sv rtl/soc/*.sv verification/program.sv
+	vvp build/gates
+reference:
+	source scripts/env
+	mkdir -p build
+	test -d "$$root/lib/u-boot" || root=/usr
+	timeout 10 qemu-system-riscv64 -M virt -nographic -net none -bios "$$root/lib/riscv64-linux-gnu/opensbi/generic/fw_dynamic.bin" -kernel "$$root/lib/u-boot/qemu-riscv64_smode/u-boot.bin" > build/reference.log 2>&1 || test $$? = 124
+	grep -E '^OpenSBI |^U-Boot ' build/reference.log
+	grep '^=>' build/reference.log
+benchmark: test-soc
+	@echo 'Boot workload only. UART wait time included.'
+docs:
+	for doc in product-requirements architecture microarchitecture instruction-set memory-map cache-coherence interconnect interrupts boot-process power-management security verification-plan physical-design performance-targets roadmap; do
+	  grep -q '^# ' docs/$$doc.md
+	done
+	for file in README STATUS ROADMAP AGENTS CHANGELOG; do test -s $$file.md; done
+clean:
+	rm -rf build
+.PHONY: linux run-linux timing power fpga physical gds
+timing power fpga physical gds:
+	@echo "$@ is unavailable. See STATUS.md for prerequisites." >&2
+	exit 1
+
+.PHONY: spike arch
+spike:
+	bash scripts/spike.sh
+SUITES ?= i m a c act
+arch:
+	source scripts/env
+	mkdir -p build/arch
+	iverilog -g2012 -s run -o build/arch/run rtl/core/*.sv verification/arch/run.sv
+	iverilog -g2012 -s run -Prun.AW=21 -Prun.C=0 -o build/arch/act-run rtl/core/*.sv verification/arch/run.sv
+	python3 verification/arch/check.py $(SUITES)
+
+.PHONY: privileged
+PRIV_TESTS := traps pmp modes virtual split vector csr
+privileged:
+	source scripts/env
+	mkdir -p build/priv
+	iverilog -g2012 -s run -Prun.PRIV=1 -o build/priv/run rtl/core/*.sv verification/arch/run.sv
+	for name in $(PRIV_TESTS); do
+	  echo $$name
+	  $(CROSS)gcc -march=rv64ima_zicsr_zifencei -mabi=lp64 -mno-relax -nostdlib -Iverification/arch -Tverification/arch/link.ld verification/arch/$$name.S -o build/priv/$$name
+	  $(CROSS)objcopy -O binary build/priv/$$name build/priv/raw
+	  od -An -v -tx8 -w8 --endian=little build/priv/raw > build/priv/image.hex
+	  opts=""; if test "$$name" = vector; then opts=+pending; fi
+	  vvp build/priv/run $$opts > build/priv/$$name.log || { tail build/priv/$$name.log; exit 1; }
+	  tail -2 build/priv/$$name.log
+	done
+
+.PHONY: platform
+platform: build/verilator/Vcore build/x1.dtb build/reset.bin
+build/verilator/Vcore: simulation/platform.cpp $(wildcard rtl/core/*.sv)
+	source scripts/env
+	mkdir -p build/verilator
+	verilator --cc --exe --build -j 5 --top-module core -GRESET_PC=64\'h1000 -GPRIV=1 -GEXT=1 -GC=1 --Mdir build/verilator rtl/core/*.sv $(abspath simulation/platform.cpp)
+build/reset.bin: simulation/reset.S
+	source scripts/env
+	mkdir -p build
+	$(CROSS)gcc -march=rv64i -mabi=lp64 -nostdlib -Ttext=0x1000 $< -o build/reset.elf
+	$(CROSS)objcopy -O binary build/reset.elf $@
+build/x1.dtb: simulation/x1.dts
+	source scripts/env
+	mkdir -p build
+	dtc -I dts -O dtb -o $@ $<
+
+.PHONY: walk setup-linux rootfs verify-all
+walk:
+	source scripts/env
+	mkdir -p build
+	iverilog -g2012 -s walk_test -o build/walk rtl/core/sv39.sv verification/arch/walk.sv
+	vvp build/walk
+	iverilog -g2012 -s region_test -o build/regions rtl/core/pmp.sv verification/arch/regions.sv
+	vvp build/regions
+setup-linux:
+	bash scripts/os-setup.sh
+KERNEL := .tools/os/linux-source-6.12/arch/riscv/boot/Image
+$(KERNEL): scripts/kernel.sh
+	bash scripts/kernel.sh
+rootfs: build/initramfs.cpio
+build/initramfs.cpio: $(KERNEL) scripts/rootfs.sh scripts/initramfs.sh $(shell find software/buildroot -type f)
+	bash scripts/rootfs.sh
+	bash scripts/initramfs.sh
+linux: platform rootfs
+run-linux: linux
+	bash scripts/check-boot.sh
+verify-all: regression arch machine-tests synth-extended run-linux
+
+.PHONY: machine-tests
+machine-tests: privileged
+	source scripts/env
+	for name in mcsr zicntr pmpaddr instret_overflow; do
+	  echo $$name
+	  $(CROSS)gcc -march=rv64ima_zicsr -mabi=lp64 -mno-relax -nostdlib -Iverification/arch -I.tools/tests/isa/macros/scalar -Tverification/arch/link.ld .tools/tests/isa/rv64mi/$$name.S -o build/priv/$$name
+	  $(CROSS)objcopy -O binary build/priv/$$name build/priv/raw
+	  od -An -v -tx8 -w8 --endian=little build/priv/raw > build/priv/image.hex
+	  vvp build/priv/run > build/priv/$$name.log || { tail build/priv/$$name.log; exit 1; }
+	  tail -2 build/priv/$$name.log
+	done
+
+.PHONY: synth-extended
+synth-extended:
+	source scripts/env
+	mkdir -p build
+	yosys -ql build/extended.log -p 'read_verilog -sv rtl/core/*.sv; chparam -set PRIV 1 -set EXT 1 -set C 1 core; synth -top core -run :fine; check -assert; tee -o build/extended.txt stat'

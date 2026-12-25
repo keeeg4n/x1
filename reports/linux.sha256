@@ -1,0 +1,6 @@
+dd6b800c254fd0ddd12710392dca7a3df4b17b3da8467b1a32c4725be04df198  build/verilator/Vcore
+0d5f4ca65c20754a44a0165c5b8f86569619178eb06c54f5b3bf61bd3c49955b  build/reset.bin
+b7cc8232be9496e286012a04054a230242241a13547462d3caf36ce7e625c01f  build/run.dtb
+8f30f9b4aea3a4eb033deb99068acbf07d38b9d59f802252f43e22f55a049bfd  build/initramfs.cpio
+fef40f6ab4ba237328178f02afbb30e4053b548b637f25384ff399ed3e5551e0  .tools/usr/lib/riscv64-linux-gnu/opensbi/generic/fw_jump.bin
+72fef6aba5ac36b4db28c3ab668270939513dcc642ab1a4aee35f6c77e287348  .tools/os/linux-source-6.12/arch/riscv/boot/Image

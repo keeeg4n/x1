@@ -1,0 +1,9 @@
+#!/bin/bash
+set -eu
+source scripts/env
+ram=${RAM_MIB:-512}
+test "$ram" -ge 64 && test "$ram" -le 2048 || exit 2
+cp build/x1.dtb build/run.dtb
+fdtput -t i build/run.dtb /memory@80000000 reg 0 2147483648 0 "$((ram<<20))"
+fdtput -t i build/run.dtb /chosen linux,initrd-end 0 "$((0x83000000 + $(stat -c%s build/initramfs.cpio)))"
+exec build/verilator/Vcore "$root/lib/riscv64-linux-gnu/opensbi/generic/fw_jump.bin" .tools/os/linux-source-6.12/arch/riscv/boot/Image build/run.dtb "$ram" "${1:-180000000}"

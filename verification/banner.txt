@@ -1,0 +1,6 @@
+x1 RISC-V Server Processor
+Hardware initialization successful
+CPU online
+Memory initialization successful
+UART online
+System ready

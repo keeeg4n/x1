@@ -1,0 +1,5 @@
+# Legacy audit at 9e45359
+
+The two HDL sources were x1.v and tb.sv. The synchronous host loader feeds eight RV32-style cores. The first four pair independent ADD/ADDI instructions. Checks exclude RAW and WAW, and WAR reads old data. Byte offsets and control immediates informed the new decoder. Private memories, simultaneous combinational fetch ports, the hardwired ID in a0 and halt-only system instructions prevent direct reuse for the shared Linux machine. Retain this experiment separately.
+
+The original testbench drives on falling edges and checks all result slices, dependency serialization, misalignment and illegal opcode termination. Node and RTL both matched 607 retired instructions and results 1000 through 1007. Pairing cores finished in 406 cycles, others in 608. Original Yosys check passed with JSON redirected into build. No functional failure reproduced. Verilator reports width expansion on comparison results. The JS model covers only the demo and its arithmetic pairing predicate is broader than RTL for other encodings. Neither verifies x1 RV64.

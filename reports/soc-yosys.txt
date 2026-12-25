@@ -1,0 +1,285 @@
+
+14. Printing statistics.
+
+=== $paramod$6b386a825dfae4181d17777fe96d9aa9b6b3d2d5\machine ===
+
+   Number of wires:                366
+   Number of wire bits:           7553
+   Number of public wires:          76
+   Number of public wire bits:    2448
+   Number of ports:                 36
+   Number of port bits:            893
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                328
+     $alu                            8
+     $and                           10
+     $eq                            43
+     $logic_and                     16
+     $logic_not                      6
+     $logic_or                      10
+     $mux                          107
+     $ne                            16
+     $not                           13
+     $or                             7
+     $pmux                          17
+     $reduce_and                    29
+     $reduce_bool                    8
+     $reduce_or                     10
+     $sdff                           2
+     $sdffe                         24
+     $shiftx                         1
+     $shl                            1
+
+=== $paramod\uart\DIV=s32'00000000000000000000000000001000 ===
+
+   Number of wires:                 61
+   Number of wire bits:            365
+   Number of public wires:          24
+   Number of public wire bits:      84
+   Number of ports:                 10
+   Number of port bits:             31
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 45
+     $alu                            2
+     $dffe                           1
+     $eq                             2
+     $logic_and                      4
+     $logic_not                      5
+     $mux                            9
+     $ne                             2
+     $not                            6
+     $paramod\uart_tx\DIV=s32'00000000000000000000000000001000      1
+     $reduce_and                     4
+     $reduce_bool                    1
+     $sdff                           2
+     $sdffe                          4
+     byte_fifo                       2
+
+=== $paramod\uart_tx\DIV=s32'00000000000000000000000000001000 ===
+
+   Number of wires:                 29
+   Number of wire bits:            339
+   Number of public wires:           9
+   Number of public wire bits:      57
+   Number of ports:                  6
+   Number of port bits:             13
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 19
+     $alu                            2
+     $logic_not                      2
+     $mux                            9
+     $ne                             1
+     $reduce_and                     1
+     $reduce_bool                    1
+     $sdffe                          3
+
+=== amo ===
+
+   Number of wires:                 37
+   Number of wire bits:           1301
+   Number of public wires:           6
+   Number of public wire bits:     262
+   Number of ports:                  5
+   Number of port bits:            198
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 27
+     $alu                            3
+     $and                            1
+     $eq                             7
+     $logic_not                      1
+     $mux                            5
+     $not                            1
+     $or                             3
+     $pmux                           1
+     $reduce_and                     2
+     $xor                            3
+
+=== byte_fifo ===
+
+   Number of wires:                 29
+   Number of wire bits:             91
+   Number of public wires:          10
+   Number of public wire bits:      28
+   Number of ports:                  8
+   Number of port bits:             22
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 20
+     $alu                            2
+     $eq                             1
+     $logic_and                      2
+     $logic_not                      1
+     $logic_or                       1
+     $mem_v2                         1
+     $mux                            8
+     $ne                             1
+     $not                            1
+     $sdffe                          2
+
+=== core ===
+
+   Number of wires:                377
+   Number of wire bits:           7019
+   Number of public wires:         138
+   Number of public wire bits:    3001
+   Number of ports:                 32
+   Number of port bits:            928
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                289
+     $alu                            9
+     $dffe                          26
+     $eq                            28
+     $logic_and                     48
+     $logic_not                     15
+     $logic_or                      15
+     $mem_v2                         1
+     $mux                           82
+     $ne                             8
+     $not                           11
+     $or                             1
+     $paramod$6b386a825dfae4181d17777fe96d9aa9b6b3d2d5\machine      1
+     $pmux                           1
+     $reduce_and                    14
+     $reduce_bool                    3
+     $reduce_or                      4
+     $sdff                           2
+     $sdffce                         4
+     $sdffe                         10
+     $shl                            3
+     $shr                            2
+     execute                         1
+
+=== decompress ===
+
+   Number of wires:                 69
+   Number of wire bits:            586
+   Number of public wires:          23
+   Number of public wire bits:     225
+   Number of ports:                  2
+   Number of port bits:             48
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 49
+     $eq                            27
+     $logic_not                      3
+     $mux                           10
+     $pmux                           3
+     $reduce_bool                    4
+     $reduce_or                      2
+
+=== execute ===
+
+   Number of wires:                165
+   Number of wire bits:           3957
+   Number of public wires:          23
+   Number of public wire bits:     829
+   Number of ports:                 11
+   Number of port bits:            361
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                134
+     $alu                           12
+     $and                            4
+     $eq                            26
+     $logic_and                     15
+     $logic_not                      4
+     $logic_or                       6
+     $mux                           23
+     $ne                             2
+     $not                            5
+     $or                             3
+     $pmux                           8
+     $reduce_and                     2
+     $reduce_bool                    3
+     $reduce_or                     12
+     $shl                            2
+     $shr                            1
+     $sshr                           1
+     $xor                            5
+
+=== x1_soc ===
+
+   Number of wires:                165
+   Number of wire bits:           5408
+   Number of public wires:          42
+   Number of public wire bits:    1015
+   Number of ports:                 15
+   Number of port bits:            369
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                134
+     $alu                            4
+     $eq                             8
+     $logic_and                     18
+     $logic_not                      4
+     $logic_or                       9
+     $mem_v2                         2
+     $mux                           70
+     $not                            5
+     $or                             2
+     $paramod\uart\DIV=s32'00000000000000000000000000001000      1
+     $reduce_and                     5
+     $reduce_or                      2
+     $sdff                           1
+     $sdffe                          2
+     core                            1
+
+=== design hierarchy ===
+
+   x1_soc                            1
+     $paramod\uart\DIV=s32'00000000000000000000000000001000      1
+       $paramod\uart_tx\DIV=s32'00000000000000000000000000001000      1
+       byte_fifo                     2
+     core                            1
+       $paramod$6b386a825dfae4181d17777fe96d9aa9b6b3d2d5\machine      1
+       execute                       1
+
+   Number of wires:               1221
+   Number of wire bits:          24823
+   Number of public wires:         332
+   Number of public wire bits:    7490
+   Number of ports:                126
+   Number of port bits:           2639
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                982
+     $alu                           41
+     $and                           14
+     $dffe                          27
+     $eq                           109
+     $logic_and                    105
+     $logic_not                     38
+     $logic_or                      42
+     $mem_v2                         5
+     $mux                          316
+     $ne                            31
+     $not                           42
+     $or                            13
+     $pmux                          26
+     $reduce_and                    55
+     $reduce_bool                   16
+     $reduce_or                     28
+     $sdff                           7
+     $sdffce                         4
+     $sdffe                         47
+     $shiftx                         1
+     $shl                            6
+     $shr                            3
+     $sshr                           1
+     $xor                            5
+

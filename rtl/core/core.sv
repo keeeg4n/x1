@@ -1,4 +1,9 @@
-module core #(parameter [63:0] RESET_PC=0, parameter PRIV=0, parameter EXT=0, parameter C=0)(
+module core #(parameter [63:0] RESET_PC=0, parameter PRIV=0, parameter EXT=0, parameter C=0,
+              parameter SERVER=0, parameter [63:0] HART=0)(
+    input fetch_wait, invalidate,
+    input [63:0] snoop,
+    output fetch_valid, lock_read,
+    output reg sleeping,
     input clk, reset, timer_irq,
     input [63:0] time_value,
     input software_irq, external_irq,
@@ -40,11 +45,13 @@ module core #(parameter [63:0] RESET_PC=0, parameter PRIV=0, parameter EXT=0, pa
     reg mload, mstore, reserved, write_phase;
     reg [63:0] reservation, original;
     reg reserved_width;
+    wire server=SERVER!=0;
     wire atomic_x = EXT!=0 && xi[6:0]==7'h2f;
     wire atomic = EXT!=0 && mi[6:0]==7'h2f;
     wire lr = atomic && mi[31:27]==2;
     wire sc = atomic && mi[31:27]==3;
     wire rmw = atomic && !lr && !sc;
+    assign lock_read=rmw && !write_phase;
     wire sc_failed = sc && !(reserved && reservation==addr && reserved_width==mi[12]);
     assign we = mstore && (!rmw || write_phase);
     wire [63:0] modified;
@@ -69,10 +76,25 @@ module core #(parameter [63:0] RESET_PC=0, parameter PRIV=0, parameter EXT=0, pa
         muldiv md_unit(a,b,xi[14:12],xi[3],md_result);
     end else assign md_result=0;
     endgenerate
-    assign result = short_x && link_x ? xp+2 : atomic_x ? a : multiply_divide ? md_result : alu_result;
-    execute alu(xi,xp,a,b,alu_result,target,write_rd,redirect,load,store,xcause);
+    function automatic is_fp(input [6:0] op);
+`ifdef X1_FP
+        is_fp=op==7'h07 || op==7'h27 || op==7'h53 || (op & 7'h73)==7'h43;
+`else
+        is_fp=0;
+`endif
+    endfunction
+    wire fp_x=is_fp(xi[6:0]), fp_m=is_fp(mi[6:0]);
+    wire fp_mem=fp_x && !xi[6];
+    wire fp_int=fp_x && xi[6:0]==7'h53 && (fun==20 || fun==24 || fun==28);
+    wire [31:0] exec_ins=fp_mem ? (xi & ~32'd4) : xi;
+    wire [63:0] fp_store,fp_result;
+    wire [4:0] fp_flags;
+    wire [2:0] frm;
+    wire fp_wait,fp_legal,fp_commit;
+    assign result = fp_x && !fp_mem ? a : short_x && link_x ? xp+2 : atomic_x ? a : multiply_divide ? md_result : alu_result;
+    execute alu(exec_ins,xp,a,b,alu_result,target,write_rd,redirect,load,store,xcause);
     wire system_x = xi[6:0] == 7'h73;
-    wire hazard = xv && (atomic_x || load || system_x) && dest != 0 && dv && (s == dest || t == dest);
+    wire hazard = xv && (fp_int || atomic_x || load || system_x) && dest != 0 && dv && (s == dest || t == dest);
 
     wire csr = mi[6:0] == 7'h73 && |mi[13:12];
     wire [1:0] mode, data_mode;
@@ -81,7 +103,9 @@ module core #(parameter [63:0] RESET_PC=0, parameter PRIV=0, parameter EXT=0, pa
     wire mret = mi==32'h30200073 || sret;
     wire sfence = PRIV!=0 && (mi & 32'hfe007fff)==32'h12000073;
     wire protection_csr = mi[31:24]==8'h3a || mi[31:24]==8'h3b;
-    wire serialize = mv && (sfence || (csr && (mi[31:20]==12'h180 || protection_csr)));
+    wire wfi = server && mi==32'h10500073;
+    wire wake;
+    wire serialize = mv && (wfi || sfence || (csr && (mi[31:20]==12'h180 || protection_csr)));
     wire iready, dready, ipage, dpf, iaf, daf;
     wire iwalk, dwalk, ipmp, dpmp;
     wire [63:0] fetch_va = split ? vpc+2 : vpc;
@@ -108,7 +132,7 @@ module core #(parameter [63:0] RESET_PC=0, parameter PRIV=0, parameter EXT=0, pa
                    (sret && (mode==0 || (mode==1 && status[22]))) ||
                    (sfence && (mode==0 || (mode==1 && status[20]))) ||
                    (mi==32'h10500073 && (mode==0 || (mode==1 && status[21])));
-    wire [4:0] effective = bad_sys ? 2 :
+    wire [4:0] effective = fp_m && (!fp_legal || status[14:13]==0) ? 2 : bad_sys ? 2 :
         exception==11 ? (5'd8+{3'b0,mode}) :
         (sret || sfence) && exception==2 ? 31 : exception;
     wire pending, illegal, deny_fetch, deny_data, waiting;
@@ -126,15 +150,16 @@ module core #(parameter [63:0] RESET_PC=0, parameter PRIV=0, parameter EXT=0, pa
     wire [63:0] tval = code == 0 ? bad_target : code == 1 || code == 12 ? mp + (msplit ? 2 : 0) :
                        code == 3 ? mp :
                        code == 2 ? {32'b0,mraw} : code >= 8 && code <= 11 ? 0 : ea;
-    machine #(.PRIV(PRIV),.EXT(EXT),.C(C)) csrs(clk,reset,timer_irq,time_value,software_irq,external_irq,commit,enter_irq,mi,ea,mp,
-                 pc,split || short_insn || vpc[11:0]==12'hffe,addr,ipte_addr,dpte_addr,ipmp,dpmp,
+    machine #(.HART(HART),.PRIV(PRIV),.EXT(EXT),.C(C)) csrs(clk,reset,timer_irq,time_value,software_irq,external_irq,commit,enter_irq,mi,ea,mp,
+                 pc,split || short_insn || (vpc[11:0]==12'hffe || (server && vpc[5:0]==62)),addr,ipte_addr,dpte_addr,ipmp,dpmp,
                  mv && !trap && !enter_irq && !waiting && !halted,
                  PRIV != 0 && trap,code,tval,
-                 mi[13:12],mstore,mload,deny_fetch,deny_data,pending,illegal,vector,resume_pc,csr_value,mode,data_mode,satp,status);
+                 mi[13:12],mstore,mload,deny_fetch,deny_data,pending,illegal,vector,resume_pc,csr_value,mode,data_mode,satp,status,wake,fp_commit,fp_flags,frm);
+    assign fetch_valid=iready && !ipage && !iaf && !sleeping && !reset && !halted;
     assign request = dready && !sc_failed && !enter_irq && mv && (we || mload) && fault == 31 && !halted && !reset;
-    assign waiting = !dready || (request && !err && (!ack || (rmw && !write_phase)));
+    assign waiting = (mv && fp_m && fp_wait) || !dready || (request && !err && (!ack || (rmw && !write_phase)));
     wire [5:0] shift = {addr[2:0],3'b0};
-    assign wdata = (rmw ? modified : mb) << shift;
+    assign wdata = (fp_m ? fp_store : rmw ? modified : mb) << shift;
     wire [7:0] mask = 8'hff >> (8 - (1 << mi[13:12]));
     assign sel = mask << addr[2:0];
     wire [63:0] raw = rdata >> shift;
@@ -149,10 +174,24 @@ module core #(parameter [63:0] RESET_PC=0, parameter PRIV=0, parameter EXT=0, pa
         default: data = raw;
     endcase
 
+    wire fp_issue=mv && fp_m && !enter_irq && !trap && !halted && !reset;
+    assign fp_commit=fp_issue && !waiting;
+`ifdef X1_FP
+    fpu floating(clk,reset,fp_issue,fp_commit,mi,frm,ea,raw,fp_store,fp_result,
+        fp_flags,fp_wait,fp_legal);
+`else
+    assign fp_store=0;
+    assign fp_result=0;
+    assign fp_flags=0;
+    assign fp_wait=0;
+    assign fp_legal=0;
+`endif
+
     integer i;
     always @(posedge clk) begin
         rvfi_valid <= 0;
         if (reset) begin
+            sleeping <= 0;
             held <= 0;
             reserved <= 0;
             write_phase <= 0;
@@ -169,7 +208,10 @@ module core #(parameter [63:0] RESET_PC=0, parameter PRIV=0, parameter EXT=0, pa
             for (i=0;i<32;i=i+1) regs[i] <= 0;
         end else if (!halted) begin
             held <= waiting;
-            if (trap || enter_irq || (mv && sc) || (ack && request && we))
+            if (sleeping && wake) sleeping<=0;
+            if (trap || enter_irq || (mv && sc && !waiting) || (ack && request && we) ||
+                (server && invalidate && ((reserved && reservation[63:6]==snoop[63:6]) ||
+                 (request && lr && addr[63:6]==snoop[63:6]))))
                 reserved <= 0;
             else if (ack && request && lr) begin
                 reserved <= 1;
@@ -196,6 +238,7 @@ module core #(parameter [63:0] RESET_PC=0, parameter PRIV=0, parameter EXT=0, pa
                 fault_pc <= mp;
                 cause <= code;
             end else if (trap || enter_irq || (mv && mret) || serialize) begin
+                if(wfi && !trap && !enter_irq && !wake) sleeping<=1;
                 vpc <= trap || enter_irq ? vector : serialize ? mp+4 : resume_pc;
                 split <= 0;
                 dv <= 0;
@@ -215,7 +258,7 @@ module core #(parameter [63:0] RESET_PC=0, parameter PRIV=0, parameter EXT=0, pa
                 wp <= mp;
                 wi <= mraw;
                 rd_w <= md;
-                wd <= sc ? {63'b0,sc_failed} : rmw ? original :
+                wd <= fp_m ? fp_result : sc ? {63'b0,sc_failed} : rmw ? original :
                       mload ? data : csr ? csr_value : ea;
 
                 mv <= xv;
@@ -226,13 +269,13 @@ module core #(parameter [63:0] RESET_PC=0, parameter PRIV=0, parameter EXT=0, pa
                 msplit <= xsplit;
                 bad_target <= target;
                 mb <= b;
-                md <= write_rd ? dest : 0;
+                md <= (fp_x ? fp_int : write_rd) ? dest : 0;
                 mload <= load || (atomic_x && fun!=3);
                 mstore <= store || (atomic_x && fun!=2);
                 exception <= xpage ? 12 : xfault ? 1 :
                     atomic_x ? (!legal_amo ? 2 : (|a[1:0] || (xi[12] && a[2])) ?
                                  (fun==2 ? 4 : 6) : 31) :
-                    multiply_divide || fence_i || (C!=0 && xcause==0 && !target[0]) ? 31 : xcause;
+                    (fp_x && !fp_mem) || multiply_divide || fence_i || (C!=0 && xcause==0 && !target[0]) ? 31 : xcause;
 
                 if (xv && (redirect || fence_i)) begin
                     split <= 0;
@@ -252,8 +295,8 @@ module core #(parameter [63:0] RESET_PC=0, parameter PRIV=0, parameter EXT=0, pa
                     xpage <= dpage;
                     xsplit <= dsplit;
                     dv <= 0;
-                    if (iready) begin
-                        if (!split && vpc[11:0]==12'hffe && !short_insn &&
+                    if (iready && !sleeping && !(server && fetch_wait && !ipage && !iaf)) begin
+                        if (!split && (vpc[11:0]==12'hffe || (server && vpc[5:0]==62)) && !short_insn &&
                             !ipage && !iaf && !fetch_error && !deny_fetch) begin
                             low_half <= instruction[15:0];
                             split <= 1;

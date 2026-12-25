@@ -19,5 +19,7 @@ jobs:
         run: make build test-soc
       - name: Unit, instruction and integration tests
         run: make legacy test-uart test-core random privileged walk
+      - name: Cached multicore tests
+        run: make test-server formal-cache
       - name: Combinational proofs and synthesis
         run: make formal synth synth-extended gates

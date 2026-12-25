@@ -1,0 +1,31 @@
+test=shared harts=1 cache=0 MiB=64 latency=3
+
+cycles=6079 l3=0/1389
+hart=0 retired=736 stalls=5339 I=0/737 D=0/261 L2=0/998
+test=shared harts=1 cache=1 MiB=64 latency=3
+
+cycles=1884 l3=2/140
+hart=0 retired=736 stalls=814 I=1851/5 D=0/261 L2=126/140
+test=shared harts=2 cache=1 MiB=64 latency=3
+
+cycles=2308 l3=14/270
+hart=0 retired=746 stalls=1222 I=2271/5 D=0/262 L2=126/141
+hart=1 retired=750 stalls=1201 I=2267/5 D=2/262 L2=126/141
+test=shared harts=4 cache=1 MiB=64 latency=3
+
+cycles=4771 l3=378/532
+hart=0 retired=1637 stalls=1474 I=4729/5 D=428/267 L2=126/146
+hart=1 retired=1258 stalls=2645 I=4719/5 D=1/389 L2=126/268
+hart=2 retired=1256 stalls=2648 I=4718/5 D=0/389 L2=126/268
+hart=3 retired=1354 stalls=2310 I=4691/5 D=133/349 L2=126/228
+test=shared harts=8 cache=1 MiB=64 latency=3
+
+cycles=11039 l3=2301/1062
+hart=0 retired=2730 stalls=5499 I=10965/5 D=505/498 L2=126/377
+hart=1 retired=2362 stalls=6596 I=10976/5 D=113/611 L2=126/490
+hart=2 retired=2714 stalls=5487 I=10977/5 D=493/505 L2=126/384
+hart=3 retired=2569 stalls=5921 I=10905/5 D=345/543 L2=126/422
+hart=4 retired=2906 stalls=4876 I=10874/5 D=696/454 L2=126/333
+hart=5 retired=2264 stalls=6859 I=10869/5 D=0/639 L2=126/518
+hart=6 retired=2919 stalls=4804 I=10865/5 D=726/444 L2=126/323
+hart=7 retired=2252 stalls=6851 I=10845/5 D=2/637 L2=126/516

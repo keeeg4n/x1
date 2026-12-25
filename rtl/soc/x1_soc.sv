@@ -37,7 +37,7 @@ module x1_soc #(parameter DIV=8, ROM="build/boot.hex")(
                         timer_read ? ticks : pins ? gpio : compare;
 
     wire [63:0] ipte_addr, dpte_addr;
-    core cpu(.time_value(ticks),.software_irq(1'b0),.external_irq(1'b0),.ipte(64'd0),.dpte(64'd0),.ipte_err(1'b1),.dpte_err(1'b1),.*);
+    core cpu(.fetch_wait(1'b0),.invalidate(1'b0),.snoop(64'd0),.fetch_valid(),.lock_read(),.sleeping(),.time_value(ticks),.software_irq(1'b0),.external_irq(1'b0),.ipte(64'd0),.dpte(64'd0),.ipte_err(1'b1),.dpte_err(1'b1),.*);
     uart #(.DIV(DIV)) serial(clk,reset,rx,ack && uart,ack && rx_read,
                              wdata[7:0],tx,ready,received,status);
     integer i;

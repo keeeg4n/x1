@@ -1,3 +1,3 @@
 # Dependency order
 
-The single-hart reference now executes integer Linux through userspace. See [current gates](../ROADMAP.md). Prioritize privileged compliance, verification under memory latency and a synthesizable platform with Linux-compatible devices. F/D and LP64D, coherent caches and SMP remain separate gates. Delay speculative execution and virtualization until single-core validation is complete.
+Preserve both the tagged single-hart reference and the [server tests](server.md). Expand memory ordering coverage and replace combinational page-walker reads with arbitrated transactions before targeting physical DRAM. Verify LP64D kernel state independently of bare-metal F/D. See [engineering gates](../ROADMAP.md). Keep speculative execution and virtualization behind wider compliance testing.

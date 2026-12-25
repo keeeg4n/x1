@@ -27,3 +27,7 @@ All other accesses fault. No aliases. Stack descends from 14000 hex. Reserve 0x8
 | 83000000 | External initramfs |
 
 RAM_MIB defaults to 512. The runner patches the memory size and exact archive end in the DTB. It accepts 64–2048 MiB subject to host resources. Only recorded configurations have boot evidence. The device timebase is a simulation convention.
+
+## Cached server
+
+The server uses the Linux map above. CLINT MSIP is a 32-bit register at 0x02000000 + 4 × hart, with bit zero writable. MTIMECMP is a 64-bit register at 0x02004000 + 8 × hart, reset to all ones. Shared MTIME at 0x0200bff8 resets to zero and advances once per clock. The UART accepts byte accesses at 0x10000000 through 0x10000007. Offsets 0 and 1 select RBR/THR and IER or the divisor latches with LCR bit 7 set. Offsets 2 through 7 expose interrupt identification, line control, modem control, line status, modem status and scratch. The UART uses fixed framing and divisor. Unknown addresses fault. SERVER_MIB sets both DTB size and backing storage.

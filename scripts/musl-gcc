@@ -1,0 +1,13 @@
+#!/bin/bash
+set -eu
+sysroot="$(dirname "$(realpath "$0")")/../.tools/server/sysroot"
+link=yes
+for opt in "$@"; do
+    case "$opt" in -r|-nostdlib|-Wl,-r|-c|-S|-E|-M|-MM|--version|-dump*) link=no;; esac
+done
+cc=(riscv64-unknown-elf-gcc -march=rv64imac -mabi=lp64 -D__linux__ -D__unix__
+    -isystem "$sysroot/include" -idirafter /usr/include/riscv64-linux-gnu -idirafter /usr/include)
+if test "$link" = yes; then
+    exec "${cc[@]}" -nostdlib -static -L"$sysroot/lib" "$sysroot/lib/crt1.o" "$@" -Wl,--start-group -lc -lgcc -Wl,--end-group
+fi
+exec "${cc[@]}" "$@"

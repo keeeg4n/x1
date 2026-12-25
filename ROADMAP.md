@@ -1,8 +1,8 @@
-# Engineering gates
+# Engineering gates after v0.3.0
 
-1. Completed RV64I C boot, UART/SRAM, timer and generic synthesis. Keep the original RV32 and bare-metal RV64I paths green.
-2. Completed the initial single-hart Linux demonstration with RV64IMAC, privileged traps, PMP, Sv39, 512 MiB simulated RAM, OpenSBI and Buildroot PID 1. Preserve the checked uname exchange.
-3. Extend the privileged test matrix. Exercise every WARL field, compressed illegal encodings, interrupt entry during stalled transfers, cross-page translation and randomized physical protection. Add full RVFI and independent privileged trace checking.
-4. Replace host devices with synthesizable Linux-compatible peripherals. Add interrupt routing, backpressured walker interfaces, synchronous memories, timing-friendly arithmetic and a board-specific FPGA path. Integrate U-Boot and a larger userspace.
-5. Validate F/D, LP64D, cache behavior, memory ordering and a coherent interconnect before scaling to 2/4/8 harts. Add ECC, DMA isolation, Ethernet and storage before server workloads.
-6. Keep physical signoff and performance research distinct from behavioral simulation. See [physical design](docs/physical-design.md).
+1. Preserve the bare-metal RV32 and RV64I paths and the v0.2.0 OpenSBI, Linux and Buildroot boot. Require make verify-all and the existing Spike retirement counts.
+2. Preserve the v0.3.0 server platform through make test-server, formal-cache and check-server. Completed the eight-hart RTL boot with matching Linux, sysfs and procfs counts in the [BusyBox transcript](reports/server-8.txt). Keep server logs separate from the tagged reference.
+3. Extend the snoop protocol tests with standard RVWMO litmus cases, random instructions, bounded fairness and concurrent translation updates. Add full RVFI and privileged differential traces. Replace the extra PTW ports with backpressured requests. Validate the extended memory interface with external error injection.
+4. Expand F/D special-case and rounding coverage. Enable FP in a separate Linux configuration and verify save/restore across tasks before claiming LP64D support.
+5. Move to synchronous SRAMs, multicycle arithmetic, a platform interrupt controller and a board-specific FPGA path. Evaluate directory write-back, ECC, DMA isolation, Ethernet and storage. Qualify U-Boot separately.
+6. Keep physical signoff and performance research distinct from RTL simulation. See [physical design](docs/physical-design.md).

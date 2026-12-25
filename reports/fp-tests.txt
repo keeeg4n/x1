@@ -1,0 +1,7 @@
+make test-fp (rv64uf, rv64ud, random-fp seed 0x5846)
+rv64imafdc_zicsr: 11 programs, 1878 matching retirements
+rv64imafdc_zicsr: 12 programs, 3075 matching retirements
+rv64imafdc_zicsr: 1 programs, 1530 matching retirements
+make server-fp
+cycles=238 l3=1/5
+hart=0 retired=69 stalls=23 I=214/4 D=0/1 L2=0/5

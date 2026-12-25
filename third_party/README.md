@@ -1,6 +1,6 @@
 # Dependency and license manifest
 
-No external RTL is incorporated in the x1 design. Build tools run as separate executables. Local Debian versions and integrity checks are in scripts/debian.lock and scripts/debian.sha256. Inspect extracted usr/share/doc/<package>/copyright for component terms before redistribution. The local package cache is ignored.
+The integer build uses original RTL. The optional F/D build loads Berkeley HardFloat from the local tools directory. Build tools run as separate executables. Local Debian versions and integrity checks are in scripts/debian.lock and scripts/debian.sha256. Inspect extracted usr/share/doc/<package>/copyright for component terms before redistribution. The local package cache is ignored.
 
 | Dependency | License family | Role |
 |---|---|---|
@@ -32,3 +32,13 @@ All fetched source and binary dependencies remain outside tracked project RTL. T
 | RISC-V Linux binutils | Debian 2.44-3 | GPL-3.0-or-later linker for the kernel and vDSO |
 
 scripts/os.lock and scripts/os.sha256 record supplementary Debian packages. The Buildroot dependency check uses PATH to locate the locally extracted file utility. The freestanding package never invokes libtool. No external CPU RTL or board IP is imported.
+
+## Server additions
+
+| Source | Pin | Terms and use |
+|---|---|---|
+| [Berkeley HardFloat](https://www.jhauser.us/arithmetic/HardFloat-1.zip) | Release 1 | BSD-3-Clause. RISC-V specialization in the optional arithmetic unit. Retain notices and disclaimer for source and binary redistribution. No endorsement. |
+| [musl mirror](https://github.com/ifduyue/musl) | 0784374d561435f7c787a555aeab8ede699ed298 | MIT and compatible per-file terms in COPYRIGHT. Static LP64 C library for BusyBox. |
+| [BusyBox](https://busybox.net/downloads/busybox-1.37.0.tar.bz2) | 1.37.0 | GPL-2.0-only. Separate Linux userspace executable. Supply corresponding source and build inputs if distributing a binary. |
+
+Archive SHA-256 pins are in scripts/server-setup.sh. The build removes one redundant wire declaration in an ignored copy of the divider for Icarus compatibility. The local tree retains the license header. Verilator width waivers are scoped to HardFloat sources. Linux UAPI headers from linux-libc-dev supply syscall definitions. No external IP sources, firmware binaries or root filesystems are redistributed here.

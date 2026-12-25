@@ -1,6 +1,37 @@
-# x1
+# x1 v0.3.0
 
-The single-hart x1 RTL boots OpenSBI, Linux and a minimal Buildroot initramfs under Verilator. It also runs the original bare-metal C and serial-pin tests under Icarus. The two configurations share a five-stage integer core. See [status](STATUS.md), [architecture](docs/architecture.md), [boot path](docs/boot-process.md), [memory maps](docs/memory-map.md) and [roadmap](ROADMAP.md).
+The [eight-hart x1 RTL](reports/server-8.txt) boots Linux 6.12.107 and an interactive BusyBox shell under Verilator. The original single-hart x1 RTL boots OpenSBI, Linux and a minimal Buildroot initramfs under Verilator. It also runs the original bare-metal C and serial-pin tests under Icarus. These configurations share a five-stage integer core. See [status](STATUS.md), [architecture](docs/architecture.md), [boot path](docs/boot-process.md), [memory maps](docs/memory-map.md) and [roadmap](ROADMAP.md).
+
+## Architecture
+
+| Component | v0.3.0 configuration |
+|---|---|
+| Cores | 1, 2, 4 or 8 homogeneous RV64 harts, five-stage in-order, little-endian |
+| Linux ISA | RV64IMAC with Zicsr, Zifencei and Zicntr, LP64 ABI |
+| Privilege and memory | M/S/U, 16 PMP entries, Sv39 hardware page walks, split TLBs, 4 KiB pages |
+| Cache hierarchy | 4 KiB each L1I and L1D, 16 KiB private unified L2, 64 KiB shared L3, 64-byte lines |
+| Coherence | Direct-mapped, write-through, snoop invalidation, serialized AMOs and LR/SC reservation tracking |
+| Platform | RTL CLINT and polling serial UART, 64–2048 MiB runtime-configurable simulated RAM |
+| Optional FP | F/D with Berkeley HardFloat, verified separately from integer Linux |
+
+## Release evidence
+
+The [eight-hart console](reports/server-8.txt) records OpenSBI 1.6, Linux SMP startup and BusyBox 1.37.0 on 64 MiB of simulated RAM. The shell reported `riscv64`, online CPUs `0-7` and eight processor entries. All eight retirement counters advanced. The [one-hart console](reports/server-1.txt) and [original Buildroot regression](reports/linux-console.txt) provide independent checks.
+
+- [Integer differential tests](reports/spike.txt) matched Spike across 137 programs and 229,390 retirements. [F/D tests](reports/fp-tests.txt) matched 6,483 retirements across 23 upstream programs and one seeded sequence.
+- [Server tests](docs/verification-plan.md) cover delayed memory, interrupts, atomic contention and message passing. A bounded eight-step SAT check covers two small cache instances.
+- [Coarse Yosys synthesis](reports/server-8-yosys.txt) counted 27,952 cells for the eight-hart integer server. The [separate F/D core](reports/fp-yosys.txt) counted 7,794. These counts include abstract operators and memories.
+
+### Cache benchmark
+
+Run `make benchmark-server` to repeat the [shared-memory workload](reports/server-benchmark.txt). With one hart, 64 MiB RAM and three additional wait clocks per external transfer, both configurations reached the same mailbox update after 736 WB retirements.
+
+| Cache setting | Simulated clocks | Stall clocks |
+|---|---:|---:|
+| Bypassed | 6,079 | 5,339 |
+| Enabled | 1,884 | 814 |
+
+The 3.23× cycle ratio applies to this synthetic workload only. DDR, FPGA timing, silicon power, server workload throughput and LP64D Linux remain unverified.
 
 ## Reproduce on Debian 13 amd64
 
@@ -37,3 +68,19 @@ For Ubuntu 24.04 use the distribution packages below and then run make setup and
     sudo apt-get install -y git build-essential cmake ninja-build python3-venv libpython3-dev iverilog verilator yosys gcc-riscv64-unknown-elf binutils-riscv64-unknown-elf device-tree-compiler
 
 The original [RV32 experiment](docs/legacy.md) remains at repository root. See [verification gates](docs/verification-plan.md) and the [third-party manifest](third_party/README.md). Original project licensing remains an owner decision.
+
+## Cached server
+
+The server build uses a separate top with 1, 2, 4 or 8 Verilated harts, coherent L1/L2/L3 caches, RTL CLINT and a serial pin console. The v0.2.0 boot stays available through `make run-linux`. Keep the same prerequisites as above, including `make setup-linux` and `make spike`. Building BusyBox also requires curl, bzip2 and RISC-V UAPI headers under /usr/include/riscv64-linux-gnu/asm. See [server builds](docs/server.md) for configuration and evidence.
+
+    make test-server formal-cache
+    make setup-server
+    make check-server HARTS=1
+    make check-server HARTS=8
+    make spike-fp
+    make test-fp server-fp
+    make synth-server HARTS=8
+    make synth-fp
+    sha256sum -c reports/server.sha256
+
+Use `X1_INTERACTIVE=1 make run-server HARTS=1` for line-oriented stdin after the BusyBox prompt. The simulation still has a cycle bound. Use Ctrl-C to leave. Logs and generated images live under build/server. Multi-hart boot can take a long time.

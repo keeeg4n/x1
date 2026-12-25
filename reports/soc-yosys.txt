@@ -1,34 +1,34 @@
 
-14. Printing statistics.
+21. Printing statistics.
 
-=== $paramod$6b386a825dfae4181d17777fe96d9aa9b6b3d2d5\machine ===
+=== $paramod$dd266edf12263fd7100bdaffe8a8647ef12ca97c\machine ===
 
-   Number of wires:                366
-   Number of wire bits:           7553
-   Number of public wires:          76
-   Number of public wire bits:    2448
-   Number of ports:                 36
-   Number of port bits:            893
+   Number of wires:                398
+   Number of wire bits:           8000
+   Number of public wires:          82
+   Number of public wire bits:    2584
+   Number of ports:                 40
+   Number of port bits:            903
    Number of memories:               0
    Number of memory bits:            0
    Number of processes:              0
-   Number of cells:                328
+   Number of cells:                358
      $alu                            8
      $and                           10
-     $eq                            43
+     $eq                            46
      $logic_and                     16
      $logic_not                      6
      $logic_or                      10
-     $mux                          107
+     $mux                          119
      $ne                            16
      $not                           13
-     $or                             7
-     $pmux                          17
-     $reduce_and                    29
-     $reduce_bool                    8
-     $reduce_or                     10
-     $sdff                           2
-     $sdffe                         24
+     $or                            10
+     $pmux                          20
+     $reduce_and                    31
+     $reduce_bool                    9
+     $reduce_or                     13
+     $sdff                           4
+     $sdffe                         25
      $shiftx                         1
      $shl                            1
 
@@ -127,20 +127,20 @@
 
 === core ===
 
-   Number of wires:                377
-   Number of wire bits:           7019
-   Number of public wires:         138
-   Number of public wire bits:    3001
-   Number of ports:                 32
-   Number of port bits:            928
+   Number of wires:                401
+   Number of wire bits:           7281
+   Number of public wires:         162
+   Number of public wire bits:    3263
+   Number of ports:                 38
+   Number of port bits:            997
    Number of memories:               0
    Number of memory bits:            0
    Number of processes:              0
-   Number of cells:                289
+   Number of cells:                290
      $alu                            9
      $dffe                          26
      $eq                            28
-     $logic_and                     48
+     $logic_and                     49
      $logic_not                     15
      $logic_or                      15
      $mem_v2                         1
@@ -148,7 +148,7 @@
      $ne                             8
      $not                           11
      $or                             1
-     $paramod$6b386a825dfae4181d17777fe96d9aa9b6b3d2d5\machine      1
+     $paramod$dd266edf12263fd7100bdaffe8a8647ef12ca97c\machine      1
      $pmux                           1
      $reduce_and                    14
      $reduce_bool                    3
@@ -245,38 +245,38 @@
        $paramod\uart_tx\DIV=s32'00000000000000000000000000001000      1
        byte_fifo                     2
      core                            1
-       $paramod$6b386a825dfae4181d17777fe96d9aa9b6b3d2d5\machine      1
+       $paramod$dd266edf12263fd7100bdaffe8a8647ef12ca97c\machine      1
        execute                       1
 
-   Number of wires:               1221
-   Number of wire bits:          24823
-   Number of public wires:         332
-   Number of public wire bits:    7490
-   Number of ports:                126
-   Number of port bits:           2639
+   Number of wires:               1277
+   Number of wire bits:          25532
+   Number of public wires:         362
+   Number of public wire bits:    7888
+   Number of ports:                136
+   Number of port bits:           2718
    Number of memories:               0
    Number of memory bits:            0
    Number of processes:              0
-   Number of cells:                982
+   Number of cells:               1013
      $alu                           41
      $and                           14
      $dffe                          27
-     $eq                           109
-     $logic_and                    105
+     $eq                           112
+     $logic_and                    106
      $logic_not                     38
      $logic_or                      42
      $mem_v2                         5
-     $mux                          316
+     $mux                          328
      $ne                            31
      $not                           42
-     $or                            13
-     $pmux                          26
-     $reduce_and                    55
-     $reduce_bool                   16
-     $reduce_or                     28
-     $sdff                           7
+     $or                            16
+     $pmux                          29
+     $reduce_and                    57
+     $reduce_bool                   17
+     $reduce_or                     31
+     $sdff                           9
      $sdffce                         4
-     $sdffe                         47
+     $sdffe                         48
      $shiftx                         1
      $shl                            6
      $shr                            3

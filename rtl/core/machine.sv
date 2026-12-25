@@ -1,5 +1,5 @@
 // Machine and supervisor CSRs. Side effects are serialized at the MEM boundary.
-module machine #(parameter PRIV=0, parameter EXT=0, parameter C=0)(
+module machine #(parameter PRIV=0, parameter EXT=0, parameter C=0, parameter [63:0] HART=0)(
     input clk, reset, timer_irq, input [63:0] time_value,
     input software_irq, external_irq, commit, enter_irq,
     input [31:0] ins,
@@ -17,9 +17,19 @@ module machine #(parameter PRIV=0, parameter EXT=0, parameter C=0)(
     output reg [63:0] value,
     output reg [1:0] mode,
     output [1:0] data_mode,
-    output reg [63:0] satp, status
+    output reg [63:0] satp, status, output wake,
+    input fp_commit, input [4:0] fp_flags, output [2:0] frm
 );
-    localparam [63:0] S_MASK=64'hc0122, M_MASK=64'h7e19aa;
+`ifdef X1_FP
+    localparam FP=1;
+`else
+    localparam FP=0;
+`endif
+    localparam [63:0] FS=FP!=0 ? 64'h6000 : 0;
+    localparam [63:0] S_MASK=64'hc0122|FS, M_MASK=64'h7e19aa|FS;
+    reg [7:0] fcsr;
+    assign frm=fcsr[7:5];
+    wire [63:0] sd={&status[14:13],63'd0};
     reg [63:0] cycles, retired, mcause, scratch, mtval, mtvec, mepc;
     reg [63:0] scause, sscratch, stval, stvec, sepc;
     reg [63:0] mie, mideleg, medeleg, mip_sw;
@@ -53,6 +63,7 @@ module machine #(parameter PRIV=0, parameter EXT=0, parameter C=0)(
     wire [4:0] irq_id = irq[11] ? 11 : irq[3] ? 3 : irq[7] ? 7 :
                         irq[9] ? 9 : irq[1] ? 1 : 5;
     assign pending = |irq;
+    assign wake = |active;
     wire delegated = mode!=3 && (enter_irq ? !(|m_irq) : medeleg[{1'b0,code}]);
     wire [63:0] base = delegated ? stvec : mtvec;
     assign vector = {base[63:2],2'b0} + (enter_irq && base[0] ? {57'b0,irq_id,2'b0} : 0);
@@ -71,8 +82,12 @@ module machine #(parameter PRIV=0, parameter EXT=0, parameter C=0)(
     always @* begin
         unknown = 0;
         case (index)
+            1,2,3: begin
+                unknown=FP==0 || status[14:13]==0;
+                value=index==1 ? {59'd0,fcsr[4:0]} : index==2 ? {61'd0,frm} : {56'd0,fcsr};
+            end
             12'h10a,12'h30a: value = 0;
-            12'h100: value = (status & S_MASK) | 64'h200000000;
+            12'h100: value = sd | (status & S_MASK) | 64'h200000000;
             12'h104: value = mie & mideleg;
             12'h105: value = stvec;
             12'h106: value = {61'b0,scounteren};
@@ -82,9 +97,9 @@ module machine #(parameter PRIV=0, parameter EXT=0, parameter C=0)(
             12'h143: value = stval;
             12'h144: value = mip & mideleg;
             12'h180: value = satp;
-            12'h300: value = status | (PRIV!=0 ? 64'ha00000000 : 0);
+            12'h300: value = sd | status | (PRIV!=0 ? 64'ha00000000 : 0);
             12'h301: value = (EXT!=0 ? 64'h8000000000001101 : 64'h8000000000000100)
-                          | (C!=0 ? 64'd4 : 0) | (PRIV!=0 ? 64'h140000 : 0);
+                          | (FP!=0 ? 64'h28 : 0) | (C!=0 ? 64'd4 : 0) | (PRIV!=0 ? 64'h140000 : 0);
             12'h302: value = medeleg;
             12'h303: value = mideleg;
             12'h304: value = mie;
@@ -99,12 +114,14 @@ module machine #(parameter PRIV=0, parameter EXT=0, parameter C=0)(
             12'hc01: value = time_value;
             12'hb00,12'hc00: value = cycles;
             12'hb02,12'hc02: value = retired;
-            12'hf11,12'hf12,12'hf13,12'hf14,12'hf15: value = 0;
+            12'hf11,12'hf12,12'hf13,12'hf15: value = 0;
+            12'hf14: value = HART;
             default: begin unknown = !selected && !zero_hpm; value = pmp_value; end
         endcase
     end
     always @(posedge clk) begin
         if (reset) begin
+            fcsr <= 0;
             mode <= 3;
             status <= 64'h1800;
             mie <= 0;
@@ -128,6 +145,10 @@ module machine #(parameter PRIV=0, parameter EXT=0, parameter C=0)(
             scounteren <= 0;
             mcounteren <= 0;
         end else begin
+            if(fp_commit) begin
+                status[14:13]<=3;
+                fcsr[4:0]<=fcsr[4:0] | fp_flags;
+            end
             if (!inhibit[0]) cycles <= cycles + 1;
             if (retire && !inhibit[2]) retired <= retired + 1;
             if (enter_irq || trap) begin
@@ -162,6 +183,9 @@ module machine #(parameter PRIV=0, parameter EXT=0, parameter C=0)(
                 status[5] <= 1;
             end else if (csr_write) begin
                 case (index)
+                    1: begin fcsr[4:0]<=updated[4:0]; status[14:13]<=3; end
+                    2: begin fcsr[7:5]<=updated[2:0]; status[14:13]<=3; end
+                    3: begin fcsr<=updated[7:0]; status[14:13]<=3; end
                     12'h100: status <= (status & ~S_MASK) | (updated & S_MASK);
                     12'h104: mie <= (mie & ~mideleg) | (updated & mideleg);
                     12'h105: stvec <= {updated[63:2],1'b0,updated[0]};

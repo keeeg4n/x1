@@ -20,4 +20,12 @@ Use make spike to fetch and build the pinned reference and sources. No upstream 
 
 ## Remaining coverage
 
-Add randomized privileged retirement comparisons, exhaustive compressed decoder legality, walker backpressure and page-table race tests, hardware/software interrupt combinations during AMO stalls, broader architectural suites and complete RVFI formal properties. Test coherence and RVWMO litmus programs before SMP.
+Add randomized privileged retirement comparisons, exhaustive compressed decoder legality, walker backpressure and page-table race tests, hardware/software interrupt combinations during AMO stalls, broader architectural suites and complete RVFI formal properties. Expand SMP coherence and RVWMO litmus testing.
+
+## Cached server checks
+
+Run make test-server for the private and shared cache paths. Test both settings of CACHE and compare the one-hart retired count. Check grant stability during delayed transfers, error and success termination, invalidation, AMO exclusion and a redirected read. Eight harts increment independent shared words using AMO and LR/SC, then check totals at a barrier. Another program circulates a token with fences and checks every contributor's byte. Repeat with memory delay seeds 17, 983 and 2026. Check real serial output through make check-server.
+
+Run make test-fp for the 11 RV64UF and 12 RV64UD upstream programs and a generator seeded with 0x5846. Compare PC, instruction, integer destination and value, plus the ordered FP register writes with their PC and bit pattern. Sequences read flags back through CSRs. This includes the regression for negative single-precision square root as the divider's first operation. Run make server-fp for cached FP execution with delayed loads and stores. These tests leave formal floating-point equivalence and OS context switching open.
+
+Make formal-cache uses Yosys SAT with two independent two-set caches, four aliasing line addresses, one replicated symbolic data bit, arbitrary concurrent fills and a broadcast writer. It first witnesses a shared hit. For eight steps including initial reset it proves each hit equals the last committed backing value. This bounded property excludes the core, arbitration and liveness.

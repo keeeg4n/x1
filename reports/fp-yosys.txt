@@ -1,0 +1,2273 @@
+
+28. Printing statistics.
+
+=== $paramod$00523e890b4451fd98b209b9a9865ecf1b88b1e5\lowMaskLoHi ===
+
+   Number of wires:                  6
+   Number of wire bits:             54
+   Number of public wires:           4
+   Number of public wire bits:      33
+   Number of ports:                  2
+   Number of port bits:             10
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  3
+     $not                            1
+     $paramod\reverse\width=s32'00000000000000000000000000000110      1
+     $sshr                           1
+
+=== $paramod$053699a106ae60a7836bd46b5aeefff46f958d9e\recFNToIN ===
+
+   Number of wires:                 92
+   Number of wire bits:            753
+   Number of public wires:          36
+   Number of public wire bits:     450
+   Number of ports:                  6
+   Number of port bits:            105
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 75
+     $alu                            2
+     $eq                             6
+     $logic_and                     21
+     $logic_not                      7
+     $logic_or                      13
+     $mux                            8
+     $not                            3
+     $or                             2
+     $paramod$f56575e101c4ba5410127357d5dca74da04b7206\recFNToRawFN      1
+     $paramod\iNFromException\width=s32'00000000000000000000000000100000      1
+     $reduce_and                     5
+     $reduce_or                      4
+     $shl                            1
+     $xor                            1
+
+=== $paramod$10b906cfb631ba98ec96a81a9ca2d9665055aefe\divSqrtRecFNToRaw_small ===
+
+   Number of wires:                189
+   Number of wire bits:           1875
+   Number of public wires:          73
+   Number of public wire bits:     451
+   Number of ports:                 20
+   Number of port bits:            123
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                146
+     $adffe                          1
+     $alu                            8
+     $dffe                          12
+     $eq                             1
+     $logic_and                     28
+     $logic_not                     16
+     $logic_or                      17
+     $mux                           26
+     $not                            4
+     $or                            15
+     $paramod$67c79c3dc6a1146044d8050a019e1b7663462195\isSigNaNRecFN      2
+     $paramod$67c79c3dc6a1146044d8050a019e1b7663462195\recFNToRawFN      2
+     $reduce_and                     4
+     $reduce_bool                    1
+     $reduce_or                      3
+     $shl                            1
+     $xor                            5
+
+=== $paramod$10b906cfb631ba98ec96a81a9ca2d9665055aefe\roundRawFNToRecFN ===
+
+   Number of wires:                 12
+   Number of wire bits:             85
+   Number of public wires:          12
+   Number of public wire bits:      85
+   Number of ports:                 12
+   Number of port bits:             85
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  1
+     $paramod$1445219e3b54d1d940e705453590a0843e228cde\roundAnyRawFNToRecFN      1
+
+=== $paramod$1150d991a4449af487499f5b039dd203302974bb\lowMaskLoHi ===
+
+   Number of wires:                  6
+   Number of wire bits:             68
+   Number of public wires:           4
+   Number of public wire bits:      47
+   Number of ports:                  2
+   Number of port bits:             17
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  3
+     $not                            1
+     $paramod\reverse\width=s32'00000000000000000000000000001101      1
+     $sshr                           1
+
+=== $paramod$1445219e3b54d1d940e705453590a0843e228cde\roundAnyRawFNToRecFN ===
+
+   Number of wires:                158
+   Number of wire bits:           1573
+   Number of public wires:          56
+   Number of public wire bits:     370
+   Number of ports:                 12
+   Number of port bits:             85
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                131
+     $alu                            4
+     $and                           11
+     $eq                             4
+     $logic_and                     30
+     $logic_not                     11
+     $logic_or                      17
+     $mux                           20
+     $not                            9
+     $or                            11
+     $paramod$7ed4598c394b86b389681d0584fb7c486fa56ee3\lowMaskLoHi      1
+     $reduce_and                     2
+     $reduce_or                      7
+     $xor                            4
+
+=== $paramod$19086ce65e24d8540378cb58af641996b3df670a\roundAnyRawFNToRecFN ===
+
+   Number of wires:                117
+   Number of wire bits:           2066
+   Number of public wires:          51
+   Number of public wire bits:     624
+   Number of ports:                 12
+   Number of port bits:            149
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 86
+     $alu                            3
+     $and                            9
+     $eq                             4
+     $logic_and                     15
+     $logic_not                      8
+     $logic_or                      10
+     $mux                           14
+     $not                            7
+     $or                             9
+     $reduce_and                     1
+     $reduce_or                      4
+     $xor                            2
+
+=== $paramod$1d85a8c022ab69f25f02a87c615e2cef4001a681\roundRawFNToRecFN ===
+
+   Number of wires:                 12
+   Number of wire bits:             85
+   Number of public wires:          12
+   Number of public wire bits:      85
+   Number of ports:                 12
+   Number of port bits:             85
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  1
+     $paramod$40c1012e17709f3d5254e0178293c83b9a6a7c56\roundAnyRawFNToRecFN      1
+
+=== $paramod$2afd51b83c0bff2158db058d175eb2869c27a670\roundRawFNToRecFN ===
+
+   Number of wires:                 12
+   Number of wire bits:            149
+   Number of public wires:          12
+   Number of public wire bits:     149
+   Number of ports:                 12
+   Number of port bits:            149
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  1
+     $paramod$19086ce65e24d8540378cb58af641996b3df670a\roundAnyRawFNToRecFN      1
+
+=== $paramod$2c16b245bb75b6a38b8fb50a07bd97bbbc09d182\countLeadingZeros ===
+
+   Number of wires:                135
+   Number of wire bits:           2832
+   Number of public wires:          69
+   Number of public wire bits:     589
+   Number of ports:                  2
+   Number of port bits:             70
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                129
+     $alu                            1
+     $and                            1
+     $mux                           63
+     $not                            1
+     $or                            62
+     $paramod\reverse\width=s32'00000000000000000000000001000000      1
+
+=== $paramod$40c1012e17709f3d5254e0178293c83b9a6a7c56\roundAnyRawFNToRecFN ===
+
+   Number of wires:                117
+   Number of wire bits:           1323
+   Number of public wires:          51
+   Number of public wire bits:     342
+   Number of ports:                 12
+   Number of port bits:             85
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 86
+     $alu                            3
+     $and                            9
+     $eq                             4
+     $logic_and                     15
+     $logic_not                      8
+     $logic_or                      10
+     $mux                           14
+     $not                            7
+     $or                             9
+     $reduce_and                     1
+     $reduce_or                      4
+     $xor                            2
+
+=== $paramod$43f1ef8ca9277048aa092f08bd29ca6b60416845\lowMaskLoHi ===
+
+   Number of wires:                  6
+   Number of wire bits:             36
+   Number of public wires:           4
+   Number of public wire bits:      24
+   Number of ports:                  2
+   Number of port bits:              9
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  3
+     $not                            1
+     $paramod\reverse\width=s32'00000000000000000000000000000110      1
+     $sshr                           1
+
+=== $paramod$444ced44c33ce96a0320964c1e962784e0fb0997\divSqrtRecFNToRaw_small ===
+
+   Number of wires:                189
+   Number of wire bits:           2967
+   Number of public wires:          73
+   Number of public wire bits:     824
+   Number of ports:                 20
+   Number of port bits:            219
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                146
+     $adffe                          1
+     $alu                            8
+     $dffe                          12
+     $eq                             1
+     $logic_and                     28
+     $logic_not                     16
+     $logic_or                      17
+     $mux                           26
+     $not                            4
+     $or                            15
+     $paramod$f56575e101c4ba5410127357d5dca74da04b7206\isSigNaNRecFN      2
+     $paramod$f56575e101c4ba5410127357d5dca74da04b7206\recFNToRawFN      2
+     $reduce_and                     4
+     $reduce_bool                    1
+     $reduce_or                      3
+     $shl                            1
+     $xor                            5
+
+=== $paramod$444ced44c33ce96a0320964c1e962784e0fb0997\roundRawFNToRecFN ===
+
+   Number of wires:                 12
+   Number of wire bits:            149
+   Number of public wires:          12
+   Number of public wire bits:     149
+   Number of ports:                 12
+   Number of port bits:            149
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  1
+     $paramod$fe05efabaf62768d8ad1d505eb4c49245a7e5c01\roundAnyRawFNToRecFN      1
+
+=== $paramod$50876a98a49e16c6e076f55fb6db45b1ece1792f\countLeadingZeros ===
+
+   Number of wires:                 54
+   Number of wire bits:            994
+   Number of public wires:          28
+   Number of public wire bits:     195
+   Number of ports:                  2
+   Number of port bits:             28
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 49
+     $alu                            1
+     $and                            1
+     $mux                           23
+     $not                            1
+     $or                            22
+     $paramod\reverse\width=s32'00000000000000000000000000010111      1
+
+=== $paramod$5375ee73d927dd34909ef9ee9857d981f55ce931\recFNToRecFN ===
+
+   Number of wires:                 12
+   Number of wire bits:            147
+   Number of public wires:          12
+   Number of public wire bits:     147
+   Number of ports:                  5
+   Number of port bits:            107
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  3
+     $paramod$67c79c3dc6a1146044d8050a019e1b7663462195\isSigNaNRecFN      1
+     $paramod$67c79c3dc6a1146044d8050a019e1b7663462195\recFNToRawFN      1
+     $paramod$ae9e06016ab44423c239ee1eb709530e006fd1f5\roundAnyRawFNToRecFN      1
+
+=== $paramod$58501b6cb587fe9a839924e7dd77951d338ff82c\fp_lane ===
+
+   Number of wires:                144
+   Number of wire bits:           1505
+   Number of public wires:          62
+   Number of public wire bits:     962
+   Number of ports:                 13
+   Number of port bits:            300
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                133
+     $eq                            13
+     $logic_and                     29
+     $logic_not                     17
+     $logic_or                      13
+     $mux                           29
+     $ne                             2
+     $paramod$67c79c3dc6a1146044d8050a019e1b7663462195\addRecFN      1
+     $paramod$67c79c3dc6a1146044d8050a019e1b7663462195\compareRecFN      1
+     $paramod$67c79c3dc6a1146044d8050a019e1b7663462195\divSqrtRecFN_small      1
+     $paramod$67c79c3dc6a1146044d8050a019e1b7663462195\fNToRecFN      3
+     $paramod$67c79c3dc6a1146044d8050a019e1b7663462195\mulAddRecFN      1
+     $paramod$67c79c3dc6a1146044d8050a019e1b7663462195\mulRecFN      1
+     $paramod$67c79c3dc6a1146044d8050a019e1b7663462195\recFNToFN      5
+     $paramod$705bff5566de723b018aea48af600d1003f98cde\recFNToIN      1
+     $paramod$89bdb6e67ea6483a18ff2670fad3cf752c6c1b79\iNToRecFN      1
+     $paramod$98e3c247c97ed238b3b2b9c4e5d200b673387572\recFNToIN      1
+     $pmux                           5
+     $reduce_and                     2
+     $reduce_or                      6
+     $xor                            1
+
+=== $paramod$67c79c3dc6a1146044d8050a019e1b7663462195\addRecFN ===
+
+   Number of wires:                 14
+   Number of wire bits:            151
+   Number of public wires:          14
+   Number of public wire bits:     151
+   Number of ports:                  7
+   Number of port bits:            109
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  2
+     $paramod$1d85a8c022ab69f25f02a87c615e2cef4001a681\roundRawFNToRecFN      1
+     $paramod$67c79c3dc6a1146044d8050a019e1b7663462195\addRecFNToRaw      1
+
+=== $paramod$67c79c3dc6a1146044d8050a019e1b7663462195\addRecFNToRaw ===
+
+   Number of wires:                139
+   Number of wire bits:           1208
+   Number of public wires:          63
+   Number of public wire bits:     608
+   Number of ports:                 12
+   Number of port bits:            113
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 99
+     $alu                            8
+     $and                            1
+     $eq                             2
+     $logic_and                     20
+     $logic_not                      9
+     $logic_or                      14
+     $mux                           16
+     $ne                             1
+     $not                            3
+     $or                             4
+     $paramod$67c79c3dc6a1146044d8050a019e1b7663462195\isSigNaNRecFN      2
+     $paramod$67c79c3dc6a1146044d8050a019e1b7663462195\recFNToRawFN      2
+     $paramod$d05376f836b329f6904d9244a6b0ad14289846c8\countLeadingZeros      1
+     $paramod$d9f287cbe40e2dc18b93a105bf3ec5303aec92fe\lowMaskHiLo      1
+     $paramod\compressBy2\inWidth=s32'00000000000000000000000000011010      1
+     $paramod\compressBy4\inWidth=s32'00000000000000000000000000011010      1
+     $reduce_and                     2
+     $reduce_bool                    1
+     $reduce_or                      5
+     $shl                            1
+     $shr                            1
+     $xor                            3
+
+=== $paramod$67c79c3dc6a1146044d8050a019e1b7663462195\compareRecFN ===
+
+   Number of wires:                 64
+   Number of wire bits:            297
+   Number of public wires:          31
+   Number of public wire bits:     165
+   Number of ports:                  8
+   Number of port bits:             76
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 46
+     $alu                            2
+     $eq                             1
+     $logic_and                     17
+     $logic_not                     10
+     $logic_or                       7
+     $not                            1
+     $paramod$67c79c3dc6a1146044d8050a019e1b7663462195\isSigNaNRecFN      2
+     $paramod$67c79c3dc6a1146044d8050a019e1b7663462195\recFNToRawFN      2
+     $reduce_and                     2
+     $xor                            2
+
+=== $paramod$67c79c3dc6a1146044d8050a019e1b7663462195\divSqrtRecFN_small ===
+
+   Number of wires:                 22
+   Number of wire bits:            161
+   Number of public wires:          22
+   Number of public wire bits:     161
+   Number of ports:                 13
+   Number of port bits:            115
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  2
+     $paramod$10b906cfb631ba98ec96a81a9ca2d9665055aefe\divSqrtRecFNToRaw_small      1
+     $paramod$10b906cfb631ba98ec96a81a9ca2d9665055aefe\roundRawFNToRecFN      1
+
+=== $paramod$67c79c3dc6a1146044d8050a019e1b7663462195\fNToRecFN ===
+
+   Number of wires:                 21
+   Number of wire bits:            272
+   Number of public wires:          13
+   Number of public wire bits:     145
+   Number of ports:                  2
+   Number of port bits:             65
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 14
+     $alu                            1
+     $eq                             1
+     $logic_and                      1
+     $logic_not                      3
+     $mux                            5
+     $not                            1
+     $paramod$50876a98a49e16c6e076f55fb6db45b1ece1792f\countLeadingZeros      1
+     $shl                            1
+
+=== $paramod$67c79c3dc6a1146044d8050a019e1b7663462195\isSigNaNRecFN ===
+
+   Number of wires:                  4
+   Number of wire bits:             36
+   Number of public wires:           3
+   Number of public wire bits:      35
+   Number of ports:                  2
+   Number of port bits:             34
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  3
+     $eq                             1
+     $logic_and                      1
+     $logic_not                      1
+
+=== $paramod$67c79c3dc6a1146044d8050a019e1b7663462195\mulAddRecFN ===
+
+   Number of wires:                 15
+   Number of wire bits:            185
+   Number of public wires:          15
+   Number of public wire bits:     185
+   Number of ports:                  8
+   Number of port bits:            143
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  2
+     $paramod$10b906cfb631ba98ec96a81a9ca2d9665055aefe\roundRawFNToRecFN      1
+     $paramod$67c79c3dc6a1146044d8050a019e1b7663462195\mulAddRecFNToRaw      1
+
+=== $paramod$67c79c3dc6a1146044d8050a019e1b7663462195\mulAddRecFNToRaw ===
+
+   Number of wires:                 22
+   Number of wire bits:            374
+   Number of public wires:          21
+   Number of public wire bits:     325
+   Number of ports:                 13
+   Number of port bits:            147
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  3
+     $macc_v2                        1
+     $paramod$67c79c3dc6a1146044d8050a019e1b7663462195\mulAddRecFNToRaw_postMul      1
+     $paramod$67c79c3dc6a1146044d8050a019e1b7663462195\mulAddRecFNToRaw_preMul      1
+
+=== $paramod$67c79c3dc6a1146044d8050a019e1b7663462195\mulAddRecFNToRaw_postMul ===
+
+   Number of wires:                 79
+   Number of wire bits:           1072
+   Number of public wires:          48
+   Number of public wire bits:     594
+   Number of ports:                 13
+   Number of port bits:            141
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 52
+     $alu                            4
+     $and                            2
+     $eq                             1
+     $logic_and                     10
+     $logic_not                      4
+     $logic_or                       6
+     $mux                            7
+     $not                            2
+     $paramod$00523e890b4451fd98b209b9a9865ecf1b88b1e5\lowMaskLoHi      1
+     $paramod$43f1ef8ca9277048aa092f08bd29ca6b60416845\lowMaskLoHi      1
+     $paramod$cb166f263936c00daad157a81751b7de55067091\countLeadingZeros      1
+     $paramod\compressBy2\inWidth=s32'00000000000000000000000000001101      1
+     $paramod\compressBy2\inWidth=s32'00000000000000000000000000110011      1
+     $paramod\compressBy4\inWidth=s32'00000000000000000000000000011011      1
+     $reduce_and                     1
+     $reduce_or                      5
+     $shl                            2
+     $xor                            2
+
+=== $paramod$67c79c3dc6a1146044d8050a019e1b7663462195\mulAddRecFNToRaw_preMul ===
+
+   Number of wires:                116
+   Number of wire bits:            942
+   Number of public wires:          62
+   Number of public wire bits:     704
+   Number of ports:                 13
+   Number of port bits:            248
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 81
+     $alu                            4
+     $and                            1
+     $eq                             1
+     $logic_and                     19
+     $logic_not                      5
+     $logic_or                      24
+     $macc_v2                        1
+     $mux                            5
+     $not                            2
+     $paramod$67c79c3dc6a1146044d8050a019e1b7663462195\isSigNaNRecFN      3
+     $paramod$67c79c3dc6a1146044d8050a019e1b7663462195\recFNToRawFN      3
+     $paramod$f9f5c71aa522c4e96336600e0db511906ef3778b\lowMaskHiLo      1
+     $paramod\compressBy4\inWidth=s32'00000000000000000000000000011011      1
+     $reduce_and                     2
+     $reduce_or                      3
+     $sshr                           1
+     $xor                            5
+
+=== $paramod$67c79c3dc6a1146044d8050a019e1b7663462195\mulRecFN ===
+
+   Number of wires:                 13
+   Number of wire bits:            150
+   Number of public wires:          13
+   Number of public wire bits:     150
+   Number of ports:                  6
+   Number of port bits:            108
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  2
+     $paramod$10b906cfb631ba98ec96a81a9ca2d9665055aefe\roundRawFNToRecFN      1
+     $paramod$67c79c3dc6a1146044d8050a019e1b7663462195\mulRecFNToRaw      1
+
+=== $paramod$67c79c3dc6a1146044d8050a019e1b7663462195\mulRecFNToRaw ===
+
+   Number of wires:                 34
+   Number of wire bits:            281
+   Number of public wires:          31
+   Number of public wire bits:     278
+   Number of ports:                 10
+   Number of port bits:            109
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 16
+     $logic_and                      2
+     $logic_or                       6
+     $macc_v2                        2
+     $paramod$67c79c3dc6a1146044d8050a019e1b7663462195\isSigNaNRecFN      2
+     $paramod$67c79c3dc6a1146044d8050a019e1b7663462195\recFNToRawFN      2
+     $reduce_or                      1
+     $xor                            1
+
+=== $paramod$67c79c3dc6a1146044d8050a019e1b7663462195\recFNToFN ===
+
+   Number of wires:                 22
+   Number of wire bits:            317
+   Number of public wires:          11
+   Number of public wire bits:     140
+   Number of ports:                  2
+   Number of port bits:             65
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 11
+     $alu                            2
+     $logic_or                       1
+     $macc_v2                        1
+     $mux                            4
+     $or                             1
+     $paramod$67c79c3dc6a1146044d8050a019e1b7663462195\recFNToRawFN      1
+     $shr                            1
+
+=== $paramod$67c79c3dc6a1146044d8050a019e1b7663462195\recFNToRawFN ===
+
+   Number of wires:                 11
+   Number of wire bits:            106
+   Number of public wires:          10
+   Number of public wire bits:     105
+   Number of ports:                  7
+   Number of port bits:             72
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  6
+     $eq                             1
+     $logic_and                      2
+     $logic_not                      3
+
+=== $paramod$705bff5566de723b018aea48af600d1003f98cde\recFNToIN ===
+
+   Number of wires:                 92
+   Number of wire bits:            648
+   Number of public wires:          36
+   Number of public wire bits:     354
+   Number of ports:                  6
+   Number of port bits:             73
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 75
+     $alu                            2
+     $eq                             6
+     $logic_and                     21
+     $logic_not                      7
+     $logic_or                      13
+     $mux                            8
+     $not                            3
+     $or                             2
+     $paramod$67c79c3dc6a1146044d8050a019e1b7663462195\recFNToRawFN      1
+     $paramod\iNFromException\width=s32'00000000000000000000000000100000      1
+     $reduce_and                     5
+     $reduce_or                      4
+     $shl                            1
+     $xor                            1
+
+=== $paramod$7062b2761acc8f9e94f4969d39c9fce9bf2ac506\iNToRecFN ===
+
+   Number of wires:                 10
+   Number of wire bits:            215
+   Number of public wires:          10
+   Number of public wire bits:     215
+   Number of ports:                  6
+   Number of port bits:            139
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  2
+     $paramod$d23dc20cd90218df3201c2597c2b54e8435b76f2\roundAnyRawFNToRecFN      1
+     $paramod\iNToRawFN\intWidth=s32'00000000000000000000000001000000      1
+
+=== $paramod$73663a16c17e813211d990c05a73a318de457609\recFNToIN ===
+
+   Number of wires:                 92
+   Number of wire bits:           1169
+   Number of public wires:          36
+   Number of public wire bits:     674
+   Number of ports:                  6
+   Number of port bits:            137
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 75
+     $alu                            2
+     $eq                             6
+     $logic_and                     21
+     $logic_not                      7
+     $logic_or                      13
+     $mux                            8
+     $not                            3
+     $or                             2
+     $paramod$f56575e101c4ba5410127357d5dca74da04b7206\recFNToRawFN      1
+     $paramod\iNFromException\width=s32'00000000000000000000000001000000      1
+     $reduce_and                     5
+     $reduce_or                      4
+     $shl                            1
+     $xor                            1
+
+=== $paramod$794edfca296890625e8a722f5689da56cb60cf4b\lowMaskLoHi ===
+
+   Number of wires:                  6
+   Number of wire bits:            102
+   Number of public wires:           4
+   Number of public wire bits:      64
+   Number of ports:                  2
+   Number of port bits:             18
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  3
+     $not                            1
+     $paramod\reverse\width=s32'00000000000000000000000000001101      1
+     $sshr                           1
+
+=== $paramod$7a439c7be247ce9adbcfb398145e5ed60f75bf76\countLeadingZeros ===
+
+   Number of wires:                 64
+   Number of wire bits:           1244
+   Number of public wires:          33
+   Number of public wire bits:     265
+   Number of ports:                  2
+   Number of port bits:             34
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 59
+     $alu                            1
+     $and                            1
+     $mux                           28
+     $not                            1
+     $or                            27
+     $paramod\reverse\width=s32'00000000000000000000000000011100      1
+
+=== $paramod$7b77ab338deb84fedae79eb5bac6122cbd198797\fp_lane ===
+
+   Number of wires:                144
+   Number of wire bits:           2369
+   Number of public wires:          62
+   Number of public wire bits:    1506
+   Number of ports:                 13
+   Number of port bits:            428
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                133
+     $eq                            13
+     $logic_and                     29
+     $logic_not                     17
+     $logic_or                      13
+     $mux                           29
+     $ne                             2
+     $paramod$053699a106ae60a7836bd46b5aeefff46f958d9e\recFNToIN      1
+     $paramod$7062b2761acc8f9e94f4969d39c9fce9bf2ac506\iNToRecFN      1
+     $paramod$73663a16c17e813211d990c05a73a318de457609\recFNToIN      1
+     $paramod$f56575e101c4ba5410127357d5dca74da04b7206\addRecFN      1
+     $paramod$f56575e101c4ba5410127357d5dca74da04b7206\compareRecFN      1
+     $paramod$f56575e101c4ba5410127357d5dca74da04b7206\divSqrtRecFN_small      1
+     $paramod$f56575e101c4ba5410127357d5dca74da04b7206\fNToRecFN      3
+     $paramod$f56575e101c4ba5410127357d5dca74da04b7206\mulAddRecFN      1
+     $paramod$f56575e101c4ba5410127357d5dca74da04b7206\mulRecFN      1
+     $paramod$f56575e101c4ba5410127357d5dca74da04b7206\recFNToFN      5
+     $pmux                           5
+     $reduce_and                     2
+     $reduce_or                      6
+     $xor                            1
+
+=== $paramod$7ed4598c394b86b389681d0584fb7c486fa56ee3\lowMaskLoHi ===
+
+   Number of wires:                  6
+   Number of wire bits:           1094
+   Number of public wires:           4
+   Number of public wire bits:     572
+   Number of ports:                  2
+   Number of port bits:             34
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  3
+     $not                            1
+     $paramod\reverse\width=s32'00000000000000000000000000011001      1
+     $sshr                           1
+
+=== $paramod$84ab161fb2aff8fca548897f9e41db247c8c3cfc\recFNToRecFN ===
+
+   Number of wires:                 12
+   Number of wire bits:            179
+   Number of public wires:          12
+   Number of public wire bits:     179
+   Number of ports:                  5
+   Number of port bits:            107
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  3
+     $paramod$d0d76151bfeeafb60f510db4b9cb01a79864d686\roundAnyRawFNToRecFN      1
+     $paramod$f56575e101c4ba5410127357d5dca74da04b7206\isSigNaNRecFN      1
+     $paramod$f56575e101c4ba5410127357d5dca74da04b7206\recFNToRawFN      1
+
+=== $paramod$89bdb6e67ea6483a18ff2670fad3cf752c6c1b79\iNToRecFN ===
+
+   Number of wires:                 10
+   Number of wire bits:            183
+   Number of public wires:          10
+   Number of public wire bits:     183
+   Number of ports:                  6
+   Number of port bits:            107
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  2
+     $paramod$a5ce08980a18074fb663cebee91863f4d8347c28\roundAnyRawFNToRecFN      1
+     $paramod\iNToRawFN\intWidth=s32'00000000000000000000000001000000      1
+
+=== $paramod$8b08fc1f1e3ce0e674358b53db357266a55d7b2c\countLeadingZeros ===
+
+   Number of wires:                112
+   Number of wire bits:           2324
+   Number of public wires:          57
+   Number of public wire bits:     481
+   Number of ports:                  2
+   Number of port bits:             58
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                107
+     $alu                            1
+     $and                            1
+     $mux                           52
+     $not                            1
+     $or                            51
+     $paramod\reverse\width=s32'00000000000000000000000000110100      1
+
+=== $paramod$98e3c247c97ed238b3b2b9c4e5d200b673387572\recFNToIN ===
+
+   Number of wires:                 92
+   Number of wire bits:           1064
+   Number of public wires:          36
+   Number of public wire bits:     578
+   Number of ports:                  6
+   Number of port bits:            105
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 75
+     $alu                            2
+     $eq                             6
+     $logic_and                     21
+     $logic_not                      7
+     $logic_or                      13
+     $mux                            8
+     $not                            3
+     $or                             2
+     $paramod$67c79c3dc6a1146044d8050a019e1b7663462195\recFNToRawFN      1
+     $paramod\iNFromException\width=s32'00000000000000000000000001000000      1
+     $reduce_and                     5
+     $reduce_or                      4
+     $shl                            1
+     $xor                            1
+
+=== $paramod$9a1eb66cd7055eba3738e0412d838314626322a9\machine ===
+
+   Number of wires:                405
+   Number of wire bits:           7954
+   Number of public wires:          82
+   Number of public wire bits:    2530
+   Number of ports:                 40
+   Number of port bits:            903
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                366
+     $alu                            8
+     $and                           10
+     $eq                            48
+     $logic_and                     17
+     $logic_not                      8
+     $logic_or                      10
+     $mux                          120
+     $ne                            16
+     $not                           13
+     $or                            10
+     $pmux                          20
+     $reduce_and                    31
+     $reduce_bool                    9
+     $reduce_or                     14
+     $sdff                           4
+     $sdffe                         25
+     $shiftx                         1
+     $shl                            1
+     pmp                             1
+
+=== $paramod$a5ce08980a18074fb663cebee91863f4d8347c28\roundAnyRawFNToRecFN ===
+
+   Number of wires:                 90
+   Number of wire bits:            996
+   Number of public wires:          52
+   Number of public wire bits:     377
+   Number of ports:                 12
+   Number of port bits:            122
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 54
+     $alu                            1
+     $and                            3
+     $eq                             4
+     $logic_and                     12
+     $logic_not                      7
+     $logic_or                       6
+     $macc_v2                        1
+     $mux                           11
+     $not                            3
+     $or                             5
+     $reduce_or                      1
+
+=== $paramod$ae9e06016ab44423c239ee1eb709530e006fd1f5\roundAnyRawFNToRecFN ===
+
+   Number of wires:                 53
+   Number of wire bits:            811
+   Number of public wires:          33
+   Number of public wire bits:     326
+   Number of ports:                 12
+   Number of port bits:            115
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 24
+     $alu                            1
+     $and                            2
+     $logic_and                      2
+     $logic_not                      3
+     $logic_or                       2
+     $mux                            8
+     $not                            2
+     $or                             4
+
+=== $paramod$b45df658fd152e61d923f3014e745f17bfaab5ec\countLeadingZeros ===
+
+   Number of wires:                118
+   Number of wire bits:           2459
+   Number of public wires:          60
+   Number of public wire bits:     508
+   Number of ports:                  2
+   Number of port bits:             61
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                113
+     $alu                            1
+     $and                            1
+     $mux                           55
+     $not                            1
+     $or                            54
+     $paramod\reverse\width=s32'00000000000000000000000000110111      1
+
+=== $paramod$b5b27a46f5921f880646fddc1cfa552c6bf013f9\lowMaskHiLo ===
+
+   Number of wires:                  5
+   Number of wire bits:            162
+   Number of public wires:           4
+   Number of public wire bits:      97
+   Number of ports:                  2
+   Number of port bits:             19
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  2
+     $paramod\reverse\width=s32'00000000000000000000000000001101      1
+     $sshr                           1
+
+=== $paramod$cb166f263936c00daad157a81751b7de55067091\countLeadingZeros ===
+
+   Number of wires:                 60
+   Number of wire bits:           1126
+   Number of public wires:          31
+   Number of public wire bits:     219
+   Number of ports:                  2
+   Number of port bits:             31
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 55
+     $alu                            1
+     $and                            1
+     $mux                           26
+     $not                            1
+     $or                            25
+     $paramod\reverse\width=s32'00000000000000000000000000011010      1
+
+=== $paramod$cc7f4a8ad1157a3620a0d07db72c1755e35d3f72\lowMaskHiLo ===
+
+   Number of wires:                  5
+   Number of wire bits:             62
+   Number of public wires:           4
+   Number of public wire bits:      45
+   Number of ports:                  2
+   Number of port bits:             18
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  2
+     $paramod\reverse\width=s32'00000000000000000000000000001110      1
+     $sshr                           1
+
+=== $paramod$d05376f836b329f6904d9244a6b0ad14289846c8\countLeadingZeros ===
+
+   Number of wires:                 34
+   Number of wire bits:            554
+   Number of public wires:          18
+   Number of public wire bits:     115
+   Number of ports:                  2
+   Number of port bits:             18
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 29
+     $alu                            1
+     $and                            1
+     $mux                           13
+     $not                            1
+     $or                            12
+     $paramod\reverse\width=s32'00000000000000000000000000001101      1
+
+=== $paramod$d0d76151bfeeafb60f510db4b9cb01a79864d686\roundAnyRawFNToRecFN ===
+
+   Number of wires:                156
+   Number of wire bits:           1675
+   Number of public wires:          56
+   Number of public wire bits:     412
+   Number of ports:                 12
+   Number of port bits:            115
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                125
+     $alu                            5
+     $and                           11
+     $eq                             4
+     $logic_and                     29
+     $logic_not                     11
+     $logic_or                      16
+     $mux                           15
+     $not                            9
+     $or                            10
+     $paramod$7ed4598c394b86b389681d0584fb7c486fa56ee3\lowMaskLoHi      1
+     $reduce_and                     2
+     $reduce_or                      8
+     $xor                            4
+
+=== $paramod$d23dc20cd90218df3201c2597c2b54e8435b76f2\roundAnyRawFNToRecFN ===
+
+   Number of wires:                 90
+   Number of wire bits:           1544
+   Number of public wires:          52
+   Number of public wire bits:     627
+   Number of ports:                 12
+   Number of port bits:            154
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 54
+     $alu                            1
+     $and                            3
+     $eq                             4
+     $logic_and                     12
+     $logic_not                      7
+     $logic_or                       6
+     $macc_v2                        1
+     $mux                           11
+     $not                            3
+     $or                             5
+     $reduce_or                      1
+
+=== $paramod$d9f287cbe40e2dc18b93a105bf3ec5303aec92fe\lowMaskHiLo ===
+
+   Number of wires:                  5
+   Number of wire bits:             35
+   Number of public wires:           4
+   Number of public wire bits:      26
+   Number of ports:                  2
+   Number of port bits:             10
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  2
+     $paramod\reverse\width=s32'00000000000000000000000000000111      1
+     $sshr                           1
+
+=== $paramod$dd80e205aee52f86cea14c06ad7ff5bb661da9e0\lowMaskLoHi ===
+
+   Number of wires:                  6
+   Number of wire bits:           8326
+   Number of public wires:           4
+   Number of public wire bits:    4217
+   Number of ports:                  2
+   Number of port bits:             66
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  3
+     $not                            1
+     $paramod\reverse\width=s32'00000000000000000000000000110110      1
+     $sshr                           1
+
+=== $paramod$f56575e101c4ba5410127357d5dca74da04b7206\addRecFN ===
+
+   Number of wires:                 14
+   Number of wire bits:            279
+   Number of public wires:          14
+   Number of public wire bits:     279
+   Number of ports:                  7
+   Number of port bits:            205
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  2
+     $paramod$2afd51b83c0bff2158db058d175eb2869c27a670\roundRawFNToRecFN      1
+     $paramod$f56575e101c4ba5410127357d5dca74da04b7206\addRecFNToRaw      1
+
+=== $paramod$f56575e101c4ba5410127357d5dca74da04b7206\addRecFNToRaw ===
+
+   Number of wires:                137
+   Number of wire bits:           2138
+   Number of public wires:          63
+   Number of public wire bits:    1199
+   Number of ports:                 12
+   Number of port bits:            209
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 99
+     $alu                            8
+     $and                            1
+     $eq                             2
+     $logic_and                     20
+     $logic_not                      9
+     $logic_or                      14
+     $mux                           16
+     $ne                             1
+     $not                            3
+     $or                             4
+     $paramod$7a439c7be247ce9adbcfb398145e5ed60f75bf76\countLeadingZeros      1
+     $paramod$cc7f4a8ad1157a3620a0d07db72c1755e35d3f72\lowMaskHiLo      1
+     $paramod$f56575e101c4ba5410127357d5dca74da04b7206\isSigNaNRecFN      2
+     $paramod$f56575e101c4ba5410127357d5dca74da04b7206\recFNToRawFN      2
+     $paramod\compressBy2\inWidth=s32'00000000000000000000000000111000      1
+     $paramod\compressBy4\inWidth=s32'00000000000000000000000000110111      1
+     $reduce_and                     2
+     $reduce_bool                    1
+     $reduce_or                      5
+     $shl                            1
+     $shr                            1
+     $xor                            3
+
+=== $paramod$f56575e101c4ba5410127357d5dca74da04b7206\compareRecFN ===
+
+   Number of wires:                 64
+   Number of wire bits:            521
+   Number of public wires:          31
+   Number of public wire bits:     293
+   Number of ports:                  8
+   Number of port bits:            140
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 46
+     $alu                            2
+     $eq                             1
+     $logic_and                     17
+     $logic_not                     10
+     $logic_or                       7
+     $not                            1
+     $paramod$f56575e101c4ba5410127357d5dca74da04b7206\isSigNaNRecFN      2
+     $paramod$f56575e101c4ba5410127357d5dca74da04b7206\recFNToRawFN      2
+     $reduce_and                     2
+     $xor                            2
+
+=== $paramod$f56575e101c4ba5410127357d5dca74da04b7206\divSqrtRecFN_small ===
+
+   Number of wires:                 22
+   Number of wire bits:            289
+   Number of public wires:          22
+   Number of public wire bits:     289
+   Number of ports:                 13
+   Number of port bits:            211
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  2
+     $paramod$444ced44c33ce96a0320964c1e962784e0fb0997\divSqrtRecFNToRaw_small      1
+     $paramod$444ced44c33ce96a0320964c1e962784e0fb0997\roundRawFNToRecFN      1
+
+=== $paramod$f56575e101c4ba5410127357d5dca74da04b7206\fNToRecFN ===
+
+   Number of wires:                 21
+   Number of wire bits:            413
+   Number of public wires:          13
+   Number of public wire bits:     277
+   Number of ports:                  2
+   Number of port bits:            129
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 14
+     $alu                            1
+     $eq                             1
+     $logic_and                      1
+     $logic_not                      3
+     $mux                            5
+     $not                            1
+     $paramod$8b08fc1f1e3ce0e674358b53db357266a55d7b2c\countLeadingZeros      1
+     $shl                            1
+
+=== $paramod$f56575e101c4ba5410127357d5dca74da04b7206\isSigNaNRecFN ===
+
+   Number of wires:                  4
+   Number of wire bits:             68
+   Number of public wires:           3
+   Number of public wire bits:      67
+   Number of ports:                  2
+   Number of port bits:             66
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  3
+     $eq                             1
+     $logic_and                      1
+     $logic_not                      1
+
+=== $paramod$f56575e101c4ba5410127357d5dca74da04b7206\mulAddRecFN ===
+
+   Number of wires:                 15
+   Number of wire bits:            345
+   Number of public wires:          15
+   Number of public wire bits:     345
+   Number of ports:                  8
+   Number of port bits:            271
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  2
+     $paramod$444ced44c33ce96a0320964c1e962784e0fb0997\roundRawFNToRecFN      1
+     $paramod$f56575e101c4ba5410127357d5dca74da04b7206\mulAddRecFNToRaw      1
+
+=== $paramod$f56575e101c4ba5410127357d5dca74da04b7206\mulAddRecFNToRaw ===
+
+   Number of wires:                 22
+   Number of wire bits:            779
+   Number of public wires:          21
+   Number of public wire bits:     672
+   Number of ports:                 13
+   Number of port bits:            275
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  3
+     $macc_v2                        1
+     $paramod$f56575e101c4ba5410127357d5dca74da04b7206\mulAddRecFNToRaw_postMul      1
+     $paramod$f56575e101c4ba5410127357d5dca74da04b7206\mulAddRecFNToRaw_preMul      1
+
+=== $paramod$f56575e101c4ba5410127357d5dca74da04b7206\mulAddRecFNToRaw_postMul ===
+
+   Number of wires:                 79
+   Number of wire bits:           2140
+   Number of public wires:          48
+   Number of public wire bits:    1172
+   Number of ports:                 13
+   Number of port bits:            264
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 52
+     $alu                            4
+     $and                            2
+     $eq                             1
+     $logic_and                     10
+     $logic_not                      4
+     $logic_or                       6
+     $mux                            7
+     $not                            2
+     $paramod$1150d991a4449af487499f5b039dd203302974bb\lowMaskLoHi      1
+     $paramod$794edfca296890625e8a722f5689da56cb60cf4b\lowMaskLoHi      1
+     $paramod$b45df658fd152e61d923f3014e745f17bfaab5ec\countLeadingZeros      1
+     $paramod\compressBy2\inWidth=s32'00000000000000000000000000011011      1
+     $paramod\compressBy2\inWidth=s32'00000000000000000000000001101101      1
+     $paramod\compressBy4\inWidth=s32'00000000000000000000000000110111      1
+     $reduce_and                     1
+     $reduce_or                      5
+     $shl                            2
+     $xor                            2
+
+=== $paramod$f56575e101c4ba5410127357d5dca74da04b7206\mulAddRecFNToRaw_preMul ===
+
+   Number of wires:                116
+   Number of wire bits:           1664
+   Number of public wires:          62
+   Number of public wire bits:    1360
+   Number of ports:                 13
+   Number of port bits:            493
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 81
+     $alu                            4
+     $and                            1
+     $eq                             1
+     $logic_and                     19
+     $logic_not                      5
+     $logic_or                      24
+     $macc_v2                        1
+     $mux                            5
+     $not                            2
+     $paramod$b5b27a46f5921f880646fddc1cfa552c6bf013f9\lowMaskHiLo      1
+     $paramod$f56575e101c4ba5410127357d5dca74da04b7206\isSigNaNRecFN      3
+     $paramod$f56575e101c4ba5410127357d5dca74da04b7206\recFNToRawFN      3
+     $paramod\compressBy4\inWidth=s32'00000000000000000000000000110110      1
+     $reduce_and                     2
+     $reduce_or                      3
+     $sshr                           1
+     $xor                            5
+
+=== $paramod$f56575e101c4ba5410127357d5dca74da04b7206\mulRecFN ===
+
+   Number of wires:                 13
+   Number of wire bits:            278
+   Number of public wires:          13
+   Number of public wire bits:     278
+   Number of ports:                  6
+   Number of port bits:            204
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  2
+     $paramod$444ced44c33ce96a0320964c1e962784e0fb0997\roundRawFNToRecFN      1
+     $paramod$f56575e101c4ba5410127357d5dca74da04b7206\mulRecFNToRaw      1
+
+=== $paramod$f56575e101c4ba5410127357d5dca74da04b7206\mulRecFNToRaw ===
+
+   Number of wires:                 34
+   Number of wire bits:            492
+   Number of public wires:          31
+   Number of public wire bits:     489
+   Number of ports:                 10
+   Number of port bits:            205
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 16
+     $logic_and                      2
+     $logic_or                       6
+     $macc_v2                        2
+     $paramod$f56575e101c4ba5410127357d5dca74da04b7206\isSigNaNRecFN      2
+     $paramod$f56575e101c4ba5410127357d5dca74da04b7206\recFNToRawFN      2
+     $reduce_or                      1
+     $xor                            1
+
+=== $paramod$f56575e101c4ba5410127357d5dca74da04b7206\recFNToFN ===
+
+   Number of wires:                 22
+   Number of wire bits:            504
+   Number of public wires:          11
+   Number of public wire bits:     269
+   Number of ports:                  2
+   Number of port bits:            129
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 11
+     $alu                            2
+     $logic_or                       1
+     $macc_v2                        1
+     $mux                            4
+     $or                             1
+     $paramod$f56575e101c4ba5410127357d5dca74da04b7206\recFNToRawFN      1
+     $shr                            1
+
+=== $paramod$f56575e101c4ba5410127357d5dca74da04b7206\recFNToRawFN ===
+
+   Number of wires:                 11
+   Number of wire bits:            202
+   Number of public wires:          10
+   Number of public wire bits:     201
+   Number of ports:                  7
+   Number of port bits:            136
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  6
+     $eq                             1
+     $logic_and                      2
+     $logic_not                      3
+
+=== $paramod$f9f5c71aa522c4e96336600e0db511906ef3778b\lowMaskHiLo ===
+
+   Number of wires:                  5
+   Number of wire bits:             83
+   Number of public wires:           4
+   Number of public wire bits:      50
+   Number of ports:                  2
+   Number of port bits:             11
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  2
+     $paramod\reverse\width=s32'00000000000000000000000000000110      1
+     $sshr                           1
+
+=== $paramod$fe05efabaf62768d8ad1d505eb4c49245a7e5c01\roundAnyRawFNToRecFN ===
+
+   Number of wires:                158
+   Number of wire bits:           2387
+   Number of public wires:          56
+   Number of public wire bits:     682
+   Number of ports:                 12
+   Number of port bits:            149
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                131
+     $alu                            4
+     $and                           11
+     $eq                             4
+     $logic_and                     30
+     $logic_not                     11
+     $logic_or                      17
+     $mux                           20
+     $not                            9
+     $or                            11
+     $paramod$dd80e205aee52f86cea14c06ad7ff5bb661da9e0\lowMaskLoHi      1
+     $reduce_and                     2
+     $reduce_or                      7
+     $xor                            4
+
+=== $paramod\compressBy2\inWidth=s32'00000000000000000000000000001101 ===
+
+   Number of wires:                  2
+   Number of wire bits:             20
+   Number of public wires:           2
+   Number of public wire bits:      20
+   Number of ports:                  2
+   Number of port bits:             20
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  6
+     $reduce_or                      6
+
+=== $paramod\compressBy2\inWidth=s32'00000000000000000000000000011010 ===
+
+   Number of wires:                  2
+   Number of wire bits:             39
+   Number of public wires:           2
+   Number of public wire bits:      39
+   Number of ports:                  2
+   Number of port bits:             39
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 13
+     $reduce_or                     13
+
+=== $paramod\compressBy2\inWidth=s32'00000000000000000000000000011011 ===
+
+   Number of wires:                  2
+   Number of wire bits:             41
+   Number of public wires:           2
+   Number of public wire bits:      41
+   Number of ports:                  2
+   Number of port bits:             41
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 13
+     $reduce_or                     13
+
+=== $paramod\compressBy2\inWidth=s32'00000000000000000000000000110011 ===
+
+   Number of wires:                  2
+   Number of wire bits:             77
+   Number of public wires:           2
+   Number of public wire bits:      77
+   Number of ports:                  2
+   Number of port bits:             77
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 25
+     $reduce_or                     25
+
+=== $paramod\compressBy2\inWidth=s32'00000000000000000000000000111000 ===
+
+   Number of wires:                  2
+   Number of wire bits:             84
+   Number of public wires:           2
+   Number of public wire bits:      84
+   Number of ports:                  2
+   Number of port bits:             84
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 28
+     $reduce_or                     28
+
+=== $paramod\compressBy2\inWidth=s32'00000000000000000000000001101101 ===
+
+   Number of wires:                  2
+   Number of wire bits:            164
+   Number of public wires:           2
+   Number of public wire bits:     164
+   Number of ports:                  2
+   Number of port bits:            164
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 54
+     $reduce_or                     54
+
+=== $paramod\compressBy4\inWidth=s32'00000000000000000000000000011010 ===
+
+   Number of wires:                  2
+   Number of wire bits:             33
+   Number of public wires:           2
+   Number of public wire bits:      33
+   Number of ports:                  2
+   Number of port bits:             33
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  7
+     $reduce_or                      7
+
+=== $paramod\compressBy4\inWidth=s32'00000000000000000000000000011011 ===
+
+   Number of wires:                  2
+   Number of wire bits:             34
+   Number of public wires:           2
+   Number of public wire bits:      34
+   Number of ports:                  2
+   Number of port bits:             34
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  7
+     $reduce_or                      7
+
+=== $paramod\compressBy4\inWidth=s32'00000000000000000000000000110110 ===
+
+   Number of wires:                  2
+   Number of wire bits:             68
+   Number of public wires:           2
+   Number of public wire bits:      68
+   Number of ports:                  2
+   Number of port bits:             68
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 14
+     $reduce_or                     14
+
+=== $paramod\compressBy4\inWidth=s32'00000000000000000000000000110111 ===
+
+   Number of wires:                  2
+   Number of wire bits:             69
+   Number of public wires:           2
+   Number of public wire bits:      69
+   Number of ports:                  2
+   Number of port bits:             69
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 14
+     $reduce_or                     14
+
+=== $paramod\iNFromException\width=s32'00000000000000000000000000100000 ===
+
+   Number of wires:                  6
+   Number of wire bits:             37
+   Number of public wires:           5
+   Number of public wire bits:      36
+   Number of ports:                  4
+   Number of port bits:             35
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  3
+     $logic_not                      1
+     $logic_or                       1
+     $xor                            1
+
+=== $paramod\iNFromException\width=s32'00000000000000000000000001000000 ===
+
+   Number of wires:                  6
+   Number of wire bits:             69
+   Number of public wires:           5
+   Number of public wire bits:      68
+   Number of ports:                  4
+   Number of port bits:             67
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  3
+     $logic_not                      1
+     $logic_or                       1
+     $xor                            1
+
+=== $paramod\iNToRawFN\intWidth=s32'00000000000000000000000001000000 ===
+
+   Number of wires:                 12
+   Number of wire bits:            467
+   Number of public wires:           9
+   Number of public wire bits:     275
+   Number of ports:                  6
+   Number of port bits:            141
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  7
+     $alu                            1
+     $logic_and                      1
+     $logic_not                      1
+     $mux                            1
+     $not                            1
+     $paramod$2c16b245bb75b6a38b8fb50a07bd97bbbc09d182\countLeadingZeros      1
+     $shl                            1
+
+=== $paramod\reverse\width=s32'00000000000000000000000000000110 ===
+
+   Number of wires:                  2
+   Number of wire bits:             12
+   Number of public wires:           2
+   Number of public wire bits:      12
+   Number of ports:                  2
+   Number of port bits:             12
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  0
+
+=== $paramod\reverse\width=s32'00000000000000000000000000000111 ===
+
+   Number of wires:                  2
+   Number of wire bits:             14
+   Number of public wires:           2
+   Number of public wire bits:      14
+   Number of ports:                  2
+   Number of port bits:             14
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  0
+
+=== $paramod\reverse\width=s32'00000000000000000000000000001101 ===
+
+   Number of wires:                  2
+   Number of wire bits:             26
+   Number of public wires:           2
+   Number of public wire bits:      26
+   Number of ports:                  2
+   Number of port bits:             26
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  0
+
+=== $paramod\reverse\width=s32'00000000000000000000000000001110 ===
+
+   Number of wires:                  2
+   Number of wire bits:             28
+   Number of public wires:           2
+   Number of public wire bits:      28
+   Number of ports:                  2
+   Number of port bits:             28
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  0
+
+=== $paramod\reverse\width=s32'00000000000000000000000000010111 ===
+
+   Number of wires:                  2
+   Number of wire bits:             46
+   Number of public wires:           2
+   Number of public wire bits:      46
+   Number of ports:                  2
+   Number of port bits:             46
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  0
+
+=== $paramod\reverse\width=s32'00000000000000000000000000011001 ===
+
+   Number of wires:                  2
+   Number of wire bits:             50
+   Number of public wires:           2
+   Number of public wire bits:      50
+   Number of ports:                  2
+   Number of port bits:             50
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  0
+
+=== $paramod\reverse\width=s32'00000000000000000000000000011010 ===
+
+   Number of wires:                  2
+   Number of wire bits:             52
+   Number of public wires:           2
+   Number of public wire bits:      52
+   Number of ports:                  2
+   Number of port bits:             52
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  0
+
+=== $paramod\reverse\width=s32'00000000000000000000000000011100 ===
+
+   Number of wires:                  2
+   Number of wire bits:             56
+   Number of public wires:           2
+   Number of public wire bits:      56
+   Number of ports:                  2
+   Number of port bits:             56
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  0
+
+=== $paramod\reverse\width=s32'00000000000000000000000000110100 ===
+
+   Number of wires:                  2
+   Number of wire bits:            104
+   Number of public wires:           2
+   Number of public wire bits:     104
+   Number of ports:                  2
+   Number of port bits:            104
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  0
+
+=== $paramod\reverse\width=s32'00000000000000000000000000110110 ===
+
+   Number of wires:                  2
+   Number of wire bits:            108
+   Number of public wires:           2
+   Number of public wire bits:     108
+   Number of ports:                  2
+   Number of port bits:            108
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  0
+
+=== $paramod\reverse\width=s32'00000000000000000000000000110111 ===
+
+   Number of wires:                  2
+   Number of wire bits:            110
+   Number of public wires:           2
+   Number of public wire bits:     110
+   Number of ports:                  2
+   Number of port bits:            110
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  0
+
+=== $paramod\reverse\width=s32'00000000000000000000000001000000 ===
+
+   Number of wires:                  2
+   Number of wire bits:            128
+   Number of public wires:           2
+   Number of public wire bits:     128
+   Number of ports:                  2
+   Number of port bits:            128
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  0
+
+=== $paramod\sv39\FETCH=s32'00000000000000000000000000000001 ===
+
+   Number of wires:                143
+   Number of wire bits:           1216
+   Number of public wires:          35
+   Number of public wire bits:     531
+   Number of ports:                 19
+   Number of port bits:            335
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                124
+     $alu                            2
+     $and                            1
+     $dffe                           2
+     $eq                             7
+     $logic_and                     26
+     $logic_not                     19
+     $logic_or                      23
+     $mem_v2                         3
+     $mux                           24
+     $ne                             1
+     $not                            3
+     $or                             1
+     $reduce_and                     2
+     $reduce_bool                    1
+     $reduce_or                      5
+     $sdff                           1
+     $sdffe                          1
+     $shift                          1
+     $shiftx                         1
+
+=== amo ===
+
+   Number of wires:                 37
+   Number of wire bits:           1301
+   Number of public wires:           6
+   Number of public wire bits:     262
+   Number of ports:                  5
+   Number of port bits:            198
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 27
+     $alu                            3
+     $and                            1
+     $eq                             7
+     $logic_not                      1
+     $mux                            5
+     $not                            1
+     $or                             3
+     $pmux                           1
+     $reduce_and                     2
+     $xor                            3
+
+=== core ===
+
+   Number of wires:                578
+   Number of wire bits:           9148
+   Number of public wires:         173
+   Number of public wire bits:    3494
+   Number of ports:                 38
+   Number of port bits:            997
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                488
+     $alu                           12
+     $dffe                          34
+     $eq                            60
+     $logic_and                     98
+     $logic_not                     35
+     $logic_or                      59
+     $mem_v2                         1
+     $mux                          108
+     $ne                            13
+     $not                           12
+     $or                             1
+     $paramod$9a1eb66cd7055eba3738e0412d838314626322a9\machine      1
+     $paramod\sv39\FETCH=s32'00000000000000000000000000000001      1
+     $pmux                           1
+     $reduce_and                    14
+     $reduce_bool                    6
+     $reduce_or                      5
+     $sdff                           3
+     $sdffce                         5
+     $sdffe                          8
+     $shl                            3
+     $shr                            2
+     amo                             1
+     decompress                      1
+     execute                         1
+     fpu                             1
+     muldiv                          1
+     sv39                            1
+
+=== decompress ===
+
+   Number of wires:                 78
+   Number of wire bits:            633
+   Number of public wires:          28
+   Number of public wire bits:     264
+   Number of ports:                  2
+   Number of port bits:             48
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 53
+     $eq                            31
+     $logic_not                      3
+     $mux                           10
+     $pmux                           3
+     $reduce_bool                    4
+     $reduce_or                      2
+
+=== execute ===
+
+   Number of wires:                165
+   Number of wire bits:           3957
+   Number of public wires:          23
+   Number of public wire bits:     829
+   Number of ports:                 11
+   Number of port bits:            361
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                134
+     $alu                           12
+     $and                            4
+     $eq                            26
+     $logic_and                     15
+     $logic_not                      4
+     $logic_or                       6
+     $mux                           23
+     $ne                             2
+     $not                            5
+     $or                             3
+     $pmux                           8
+     $reduce_and                     2
+     $reduce_bool                    3
+     $reduce_or                     12
+     $shl                            2
+     $shr                            1
+     $sshr                           1
+     $xor                            5
+
+=== fpu ===
+
+   Number of wires:                137
+   Number of wire bits:           2107
+   Number of public wires:          50
+   Number of public wire bits:    1470
+   Number of ports:                 13
+   Number of port bits:            302
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                104
+     $alu                            4
+     $eq                            18
+     $logic_and                     19
+     $logic_not                      7
+     $logic_or                       5
+     $mem_v2                         1
+     $mux                           22
+     $ne                             1
+     $not                            4
+     $paramod$5375ee73d927dd34909ef9ee9857d981f55ce931\recFNToRecFN      1
+     $paramod$58501b6cb587fe9a839924e7dd77951d338ff82c\fp_lane      1
+     $paramod$67c79c3dc6a1146044d8050a019e1b7663462195\fNToRecFN      1
+     $paramod$67c79c3dc6a1146044d8050a019e1b7663462195\recFNToFN      1
+     $paramod$7b77ab338deb84fedae79eb5bac6122cbd198797\fp_lane      1
+     $paramod$84ab161fb2aff8fca548897f9e41db247c8c3cfc\recFNToRecFN      1
+     $paramod$f56575e101c4ba5410127357d5dca74da04b7206\fNToRecFN      1
+     $paramod$f56575e101c4ba5410127357d5dca74da04b7206\recFNToFN      1
+     $pmux                           1
+     $reduce_and                     7
+     $reduce_or                      7
+
+=== muldiv ===
+
+   Number of wires:                 45
+   Number of wire bits:           1943
+   Number of public wires:          17
+   Number of public wire bits:     904
+   Number of ports:                  5
+   Number of port bits:            196
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 35
+     $alu                            4
+     $div                            1
+     $eq                             5
+     $logic_and                      4
+     $logic_not                      3
+     $macc_v2                        1
+     $mod                            1
+     $mux                           11
+     $ne                             2
+     $pmux                           1
+     $reduce_or                      2
+
+=== pmp ===
+
+   Number of wires:               2634
+   Number of wire bits:          75212
+   Number of public wires:         134
+   Number of public wire bits:    7672
+   Number of ports:                 21
+   Number of port bits:            411
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               1896
+     $alu                          309
+     $and                           40
+     $eq                            66
+     $logic_and                    224
+     $logic_not                     34
+     $logic_or                     166
+     $mux                           78
+     $not                          433
+     $or                           144
+     $pmux                          41
+     $reduce_and                   160
+     $reduce_bool                   16
+     $reduce_or                    136
+     $sdffe                         32
+     $shl                            1
+     $xor                           16
+
+=== sv39 ===
+
+   Number of wires:                143
+   Number of wire bits:           1216
+   Number of public wires:          35
+   Number of public wire bits:     531
+   Number of ports:                 19
+   Number of port bits:            335
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                124
+     $alu                            2
+     $and                            1
+     $dffe                           2
+     $eq                             7
+     $logic_and                     27
+     $logic_not                     19
+     $logic_or                      22
+     $mem_v2                         3
+     $mux                           24
+     $ne                             1
+     $not                            3
+     $or                             1
+     $reduce_and                     2
+     $reduce_bool                    1
+     $reduce_or                      5
+     $sdff                           1
+     $sdffe                          1
+     $shift                          1
+     $shiftx                         1
+
+=== design hierarchy ===
+
+   core                              1
+     $paramod$9a1eb66cd7055eba3738e0412d838314626322a9\machine      1
+       pmp                           1
+     $paramod\sv39\FETCH=s32'00000000000000000000000000000001      1
+     amo                             1
+     decompress                      1
+     execute                         1
+     fpu                             1
+       $paramod$5375ee73d927dd34909ef9ee9857d981f55ce931\recFNToRecFN      1
+         $paramod$67c79c3dc6a1146044d8050a019e1b7663462195\isSigNaNRecFN      1
+         $paramod$67c79c3dc6a1146044d8050a019e1b7663462195\recFNToRawFN      1
+         $paramod$ae9e06016ab44423c239ee1eb709530e006fd1f5\roundAnyRawFNToRecFN      1
+       $paramod$58501b6cb587fe9a839924e7dd77951d338ff82c\fp_lane      1
+         $paramod$67c79c3dc6a1146044d8050a019e1b7663462195\addRecFN      1
+           $paramod$1d85a8c022ab69f25f02a87c615e2cef4001a681\roundRawFNToRecFN      1
+             $paramod$40c1012e17709f3d5254e0178293c83b9a6a7c56\roundAnyRawFNToRecFN      1
+           $paramod$67c79c3dc6a1146044d8050a019e1b7663462195\addRecFNToRaw      1
+             $paramod$67c79c3dc6a1146044d8050a019e1b7663462195\isSigNaNRecFN      2
+             $paramod$67c79c3dc6a1146044d8050a019e1b7663462195\recFNToRawFN      2
+             $paramod$d05376f836b329f6904d9244a6b0ad14289846c8\countLeadingZeros      1
+               $paramod\reverse\width=s32'00000000000000000000000000001101      1
+             $paramod$d9f287cbe40e2dc18b93a105bf3ec5303aec92fe\lowMaskHiLo      1
+               $paramod\reverse\width=s32'00000000000000000000000000000111      1
+             $paramod\compressBy2\inWidth=s32'00000000000000000000000000011010      1
+             $paramod\compressBy4\inWidth=s32'00000000000000000000000000011010      1
+         $paramod$67c79c3dc6a1146044d8050a019e1b7663462195\compareRecFN      1
+           $paramod$67c79c3dc6a1146044d8050a019e1b7663462195\isSigNaNRecFN      2
+           $paramod$67c79c3dc6a1146044d8050a019e1b7663462195\recFNToRawFN      2
+         $paramod$67c79c3dc6a1146044d8050a019e1b7663462195\divSqrtRecFN_small      1
+           $paramod$10b906cfb631ba98ec96a81a9ca2d9665055aefe\divSqrtRecFNToRaw_small      1
+             $paramod$67c79c3dc6a1146044d8050a019e1b7663462195\isSigNaNRecFN      2
+             $paramod$67c79c3dc6a1146044d8050a019e1b7663462195\recFNToRawFN      2
+           $paramod$10b906cfb631ba98ec96a81a9ca2d9665055aefe\roundRawFNToRecFN      1
+             $paramod$1445219e3b54d1d940e705453590a0843e228cde\roundAnyRawFNToRecFN      1
+               $paramod$7ed4598c394b86b389681d0584fb7c486fa56ee3\lowMaskLoHi      1
+                 $paramod\reverse\width=s32'00000000000000000000000000011001      1
+         $paramod$67c79c3dc6a1146044d8050a019e1b7663462195\fNToRecFN      3
+           $paramod$50876a98a49e16c6e076f55fb6db45b1ece1792f\countLeadingZeros      1
+             $paramod\reverse\width=s32'00000000000000000000000000010111      1
+         $paramod$67c79c3dc6a1146044d8050a019e1b7663462195\mulAddRecFN      1
+           $paramod$10b906cfb631ba98ec96a81a9ca2d9665055aefe\roundRawFNToRecFN      1
+             $paramod$1445219e3b54d1d940e705453590a0843e228cde\roundAnyRawFNToRecFN      1
+               $paramod$7ed4598c394b86b389681d0584fb7c486fa56ee3\lowMaskLoHi      1
+                 $paramod\reverse\width=s32'00000000000000000000000000011001      1
+           $paramod$67c79c3dc6a1146044d8050a019e1b7663462195\mulAddRecFNToRaw      1
+             $paramod$67c79c3dc6a1146044d8050a019e1b7663462195\mulAddRecFNToRaw_postMul      1
+               $paramod$00523e890b4451fd98b209b9a9865ecf1b88b1e5\lowMaskLoHi      1
+                 $paramod\reverse\width=s32'00000000000000000000000000000110      1
+               $paramod$43f1ef8ca9277048aa092f08bd29ca6b60416845\lowMaskLoHi      1
+                 $paramod\reverse\width=s32'00000000000000000000000000000110      1
+               $paramod$cb166f263936c00daad157a81751b7de55067091\countLeadingZeros      1
+                 $paramod\reverse\width=s32'00000000000000000000000000011010      1
+               $paramod\compressBy2\inWidth=s32'00000000000000000000000000001101      1
+               $paramod\compressBy2\inWidth=s32'00000000000000000000000000110011      1
+               $paramod\compressBy4\inWidth=s32'00000000000000000000000000011011      1
+             $paramod$67c79c3dc6a1146044d8050a019e1b7663462195\mulAddRecFNToRaw_preMul      1
+               $paramod$67c79c3dc6a1146044d8050a019e1b7663462195\isSigNaNRecFN      3
+               $paramod$67c79c3dc6a1146044d8050a019e1b7663462195\recFNToRawFN      3
+               $paramod$f9f5c71aa522c4e96336600e0db511906ef3778b\lowMaskHiLo      1
+                 $paramod\reverse\width=s32'00000000000000000000000000000110      1
+               $paramod\compressBy4\inWidth=s32'00000000000000000000000000011011      1
+         $paramod$67c79c3dc6a1146044d8050a019e1b7663462195\mulRecFN      1
+           $paramod$10b906cfb631ba98ec96a81a9ca2d9665055aefe\roundRawFNToRecFN      1
+             $paramod$1445219e3b54d1d940e705453590a0843e228cde\roundAnyRawFNToRecFN      1
+               $paramod$7ed4598c394b86b389681d0584fb7c486fa56ee3\lowMaskLoHi      1
+                 $paramod\reverse\width=s32'00000000000000000000000000011001      1
+           $paramod$67c79c3dc6a1146044d8050a019e1b7663462195\mulRecFNToRaw      1
+             $paramod$67c79c3dc6a1146044d8050a019e1b7663462195\isSigNaNRecFN      2
+             $paramod$67c79c3dc6a1146044d8050a019e1b7663462195\recFNToRawFN      2
+         $paramod$67c79c3dc6a1146044d8050a019e1b7663462195\recFNToFN      5
+           $paramod$67c79c3dc6a1146044d8050a019e1b7663462195\recFNToRawFN      1
+         $paramod$705bff5566de723b018aea48af600d1003f98cde\recFNToIN      1
+           $paramod$67c79c3dc6a1146044d8050a019e1b7663462195\recFNToRawFN      1
+           $paramod\iNFromException\width=s32'00000000000000000000000000100000      1
+         $paramod$89bdb6e67ea6483a18ff2670fad3cf752c6c1b79\iNToRecFN      1
+           $paramod$a5ce08980a18074fb663cebee91863f4d8347c28\roundAnyRawFNToRecFN      1
+           $paramod\iNToRawFN\intWidth=s32'00000000000000000000000001000000      1
+             $paramod$2c16b245bb75b6a38b8fb50a07bd97bbbc09d182\countLeadingZeros      1
+               $paramod\reverse\width=s32'00000000000000000000000001000000      1
+         $paramod$98e3c247c97ed238b3b2b9c4e5d200b673387572\recFNToIN      1
+           $paramod$67c79c3dc6a1146044d8050a019e1b7663462195\recFNToRawFN      1
+           $paramod\iNFromException\width=s32'00000000000000000000000001000000      1
+       $paramod$67c79c3dc6a1146044d8050a019e1b7663462195\fNToRecFN      1
+         $paramod$50876a98a49e16c6e076f55fb6db45b1ece1792f\countLeadingZeros      1
+           $paramod\reverse\width=s32'00000000000000000000000000010111      1
+       $paramod$67c79c3dc6a1146044d8050a019e1b7663462195\recFNToFN      1
+         $paramod$67c79c3dc6a1146044d8050a019e1b7663462195\recFNToRawFN      1
+       $paramod$7b77ab338deb84fedae79eb5bac6122cbd198797\fp_lane      1
+         $paramod$053699a106ae60a7836bd46b5aeefff46f958d9e\recFNToIN      1
+           $paramod$f56575e101c4ba5410127357d5dca74da04b7206\recFNToRawFN      1
+           $paramod\iNFromException\width=s32'00000000000000000000000000100000      1
+         $paramod$7062b2761acc8f9e94f4969d39c9fce9bf2ac506\iNToRecFN      1
+           $paramod$d23dc20cd90218df3201c2597c2b54e8435b76f2\roundAnyRawFNToRecFN      1
+           $paramod\iNToRawFN\intWidth=s32'00000000000000000000000001000000      1
+             $paramod$2c16b245bb75b6a38b8fb50a07bd97bbbc09d182\countLeadingZeros      1
+               $paramod\reverse\width=s32'00000000000000000000000001000000      1
+         $paramod$73663a16c17e813211d990c05a73a318de457609\recFNToIN      1
+           $paramod$f56575e101c4ba5410127357d5dca74da04b7206\recFNToRawFN      1
+           $paramod\iNFromException\width=s32'00000000000000000000000001000000      1
+         $paramod$f56575e101c4ba5410127357d5dca74da04b7206\addRecFN      1
+           $paramod$2afd51b83c0bff2158db058d175eb2869c27a670\roundRawFNToRecFN      1
+             $paramod$19086ce65e24d8540378cb58af641996b3df670a\roundAnyRawFNToRecFN      1
+           $paramod$f56575e101c4ba5410127357d5dca74da04b7206\addRecFNToRaw      1
+             $paramod$7a439c7be247ce9adbcfb398145e5ed60f75bf76\countLeadingZeros      1
+               $paramod\reverse\width=s32'00000000000000000000000000011100      1
+             $paramod$cc7f4a8ad1157a3620a0d07db72c1755e35d3f72\lowMaskHiLo      1
+               $paramod\reverse\width=s32'00000000000000000000000000001110      1
+             $paramod$f56575e101c4ba5410127357d5dca74da04b7206\isSigNaNRecFN      2
+             $paramod$f56575e101c4ba5410127357d5dca74da04b7206\recFNToRawFN      2
+             $paramod\compressBy2\inWidth=s32'00000000000000000000000000111000      1
+             $paramod\compressBy4\inWidth=s32'00000000000000000000000000110111      1
+         $paramod$f56575e101c4ba5410127357d5dca74da04b7206\compareRecFN      1
+           $paramod$f56575e101c4ba5410127357d5dca74da04b7206\isSigNaNRecFN      2
+           $paramod$f56575e101c4ba5410127357d5dca74da04b7206\recFNToRawFN      2
+         $paramod$f56575e101c4ba5410127357d5dca74da04b7206\divSqrtRecFN_small      1
+           $paramod$444ced44c33ce96a0320964c1e962784e0fb0997\divSqrtRecFNToRaw_small      1
+             $paramod$f56575e101c4ba5410127357d5dca74da04b7206\isSigNaNRecFN      2
+             $paramod$f56575e101c4ba5410127357d5dca74da04b7206\recFNToRawFN      2
+           $paramod$444ced44c33ce96a0320964c1e962784e0fb0997\roundRawFNToRecFN      1
+             $paramod$fe05efabaf62768d8ad1d505eb4c49245a7e5c01\roundAnyRawFNToRecFN      1
+               $paramod$dd80e205aee52f86cea14c06ad7ff5bb661da9e0\lowMaskLoHi      1
+                 $paramod\reverse\width=s32'00000000000000000000000000110110      1
+         $paramod$f56575e101c4ba5410127357d5dca74da04b7206\fNToRecFN      3
+           $paramod$8b08fc1f1e3ce0e674358b53db357266a55d7b2c\countLeadingZeros      1
+             $paramod\reverse\width=s32'00000000000000000000000000110100      1
+         $paramod$f56575e101c4ba5410127357d5dca74da04b7206\mulAddRecFN      1
+           $paramod$444ced44c33ce96a0320964c1e962784e0fb0997\roundRawFNToRecFN      1
+             $paramod$fe05efabaf62768d8ad1d505eb4c49245a7e5c01\roundAnyRawFNToRecFN      1
+               $paramod$dd80e205aee52f86cea14c06ad7ff5bb661da9e0\lowMaskLoHi      1
+                 $paramod\reverse\width=s32'00000000000000000000000000110110      1
+           $paramod$f56575e101c4ba5410127357d5dca74da04b7206\mulAddRecFNToRaw      1
+             $paramod$f56575e101c4ba5410127357d5dca74da04b7206\mulAddRecFNToRaw_postMul      1
+               $paramod$1150d991a4449af487499f5b039dd203302974bb\lowMaskLoHi      1
+                 $paramod\reverse\width=s32'00000000000000000000000000001101      1
+               $paramod$794edfca296890625e8a722f5689da56cb60cf4b\lowMaskLoHi      1
+                 $paramod\reverse\width=s32'00000000000000000000000000001101      1
+               $paramod$b45df658fd152e61d923f3014e745f17bfaab5ec\countLeadingZeros      1
+                 $paramod\reverse\width=s32'00000000000000000000000000110111      1
+               $paramod\compressBy2\inWidth=s32'00000000000000000000000000011011      1
+               $paramod\compressBy2\inWidth=s32'00000000000000000000000001101101      1
+               $paramod\compressBy4\inWidth=s32'00000000000000000000000000110111      1
+             $paramod$f56575e101c4ba5410127357d5dca74da04b7206\mulAddRecFNToRaw_preMul      1
+               $paramod$b5b27a46f5921f880646fddc1cfa552c6bf013f9\lowMaskHiLo      1
+                 $paramod\reverse\width=s32'00000000000000000000000000001101      1
+               $paramod$f56575e101c4ba5410127357d5dca74da04b7206\isSigNaNRecFN      3
+               $paramod$f56575e101c4ba5410127357d5dca74da04b7206\recFNToRawFN      3
+               $paramod\compressBy4\inWidth=s32'00000000000000000000000000110110      1
+         $paramod$f56575e101c4ba5410127357d5dca74da04b7206\mulRecFN      1
+           $paramod$444ced44c33ce96a0320964c1e962784e0fb0997\roundRawFNToRecFN      1
+             $paramod$fe05efabaf62768d8ad1d505eb4c49245a7e5c01\roundAnyRawFNToRecFN      1
+               $paramod$dd80e205aee52f86cea14c06ad7ff5bb661da9e0\lowMaskLoHi      1
+                 $paramod\reverse\width=s32'00000000000000000000000000110110      1
+           $paramod$f56575e101c4ba5410127357d5dca74da04b7206\mulRecFNToRaw      1
+             $paramod$f56575e101c4ba5410127357d5dca74da04b7206\isSigNaNRecFN      2
+             $paramod$f56575e101c4ba5410127357d5dca74da04b7206\recFNToRawFN      2
+         $paramod$f56575e101c4ba5410127357d5dca74da04b7206\recFNToFN      5
+           $paramod$f56575e101c4ba5410127357d5dca74da04b7206\recFNToRawFN      1
+       $paramod$84ab161fb2aff8fca548897f9e41db247c8c3cfc\recFNToRecFN      1
+         $paramod$d0d76151bfeeafb60f510db4b9cb01a79864d686\roundAnyRawFNToRecFN      1
+           $paramod$7ed4598c394b86b389681d0584fb7c486fa56ee3\lowMaskLoHi      1
+             $paramod\reverse\width=s32'00000000000000000000000000011001      1
+         $paramod$f56575e101c4ba5410127357d5dca74da04b7206\isSigNaNRecFN      1
+         $paramod$f56575e101c4ba5410127357d5dca74da04b7206\recFNToRawFN      1
+       $paramod$f56575e101c4ba5410127357d5dca74da04b7206\fNToRecFN      1
+         $paramod$8b08fc1f1e3ce0e674358b53db357266a55d7b2c\countLeadingZeros      1
+           $paramod\reverse\width=s32'00000000000000000000000000110100      1
+       $paramod$f56575e101c4ba5410127357d5dca74da04b7206\recFNToFN      1
+         $paramod$f56575e101c4ba5410127357d5dca74da04b7206\recFNToRawFN      1
+     muldiv                          1
+     sv39                            1
+
+   Number of wires:              10538
+   Number of wire bits:         225745
+   Number of public wires:        3916
+   Number of public wire bits:   76577
+   Number of ports:               1267
+   Number of port bits:          23572
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               7794
+     $adffe                          2
+     $alu                          502
+     $and                          182
+     $dffe                          62
+     $div                            1
+     $eq                           453
+     $logic_and                   1143
+     $logic_not                    567
+     $logic_or                     685
+     $macc_v2                       23
+     $mem_v2                         8
+     $mod                            1
+     $mux                         1454
+     $ne                            42
+     $not                          630
+     $or                           863
+     $pmux                          86
+     $reduce_and                   282
+     $reduce_bool                   44
+     $reduce_or                    512
+     $sdff                           9
+     $sdffce                         5
+     $sdffe                         67
+     $shift                          2
+     $shiftx                         3
+     $shl                           29
+     $shr                           17
+     $sshr                          18
+     $xor                          102

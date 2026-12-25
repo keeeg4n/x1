@@ -3,26 +3,26 @@
 
 === core ===
 
-   Number of wires:               7036
-   Number of wire bits:          11908
-   Number of public wires:         157
-   Number of public wire bits:    4895
-   Number of ports:                 32
-   Number of port bits:            928
+   Number of wires:               7056
+   Number of wire bits:          12166
+   Number of public wires:         181
+   Number of public wire bits:    5157
+   Number of ports:                 38
+   Number of port bits:            997
    Number of memories:               0
    Number of memory bits:            0
    Number of processes:              0
-   Number of cells:              10543
-     $_ANDNOT_                     514
-     $_AND_                        168
+   Number of cells:              10540
+     $_ANDNOT_                     515
+     $_AND_                        169
      $_DFFE_PP_                    897
      $_DFF_P_                       10
-     $_MUX_                       5609
+     $_MUX_                       5610
      $_NAND_                       164
-     $_NOR_                         35
-     $_NOT_                         17
-     $_ORNOT_                       68
-     $_OR_                         381
+     $_NOR_                         30
+     $_NOT_                         20
+     $_ORNOT_                       66
+     $_OR_                         379
      $_SDFFCE_PN0P_               2053
      $_SDFFCE_PP0P_                 68
      $_SDFFCE_PP1P_                  1
@@ -33,39 +33,39 @@
      $_SDFF_PP0_                     1
      $_XNOR_                         2
      $_XOR_                        349
-     $paramod$6b386a825dfae4181d17777fe96d9aa9b6b3d2d5\machine      1
+     $paramod$dd266edf12263fd7100bdaffe8a8647ef12ca97c\machine      1
      execute                         1
 
-=== $paramod$6b386a825dfae4181d17777fe96d9aa9b6b3d2d5\machine ===
+=== $paramod$dd266edf12263fd7100bdaffe8a8647ef12ca97c\machine ===
 
-   Number of wires:               4223
-   Number of wire bits:           6530
-   Number of public wires:          68
-   Number of public wire bits:    2375
-   Number of ports:                 36
-   Number of port bits:            893
+   Number of wires:               4341
+   Number of wire bits:           6778
+   Number of public wires:          74
+   Number of public wire bits:    2511
+   Number of ports:                 40
+   Number of port bits:            903
    Number of memories:               0
    Number of memory bits:            0
    Number of processes:              0
-   Number of cells:               5283
-     $_ANDNOT_                    1402
+   Number of cells:               5406
+     $_ANDNOT_                    1423
      $_AND_                        324
-     $_MUX_                       1196
-     $_NAND_                       111
-     $_NOR_                         62
-     $_NOT_                        142
-     $_ORNOT_                      107
-     $_OR_                         874
-     $_SDFFE_PP0P_                 738
+     $_MUX_                       1248
+     $_NAND_                       119
+     $_NOR_                         67
+     $_NOT_                        143
+     $_ORNOT_                      113
+     $_OR_                         894
+     $_SDFFE_PP0P_                 741
      $_SDFFE_PP1P_                   4
-     $_SDFF_PP0_                   128
+     $_SDFF_PP0_                   135
      $_XNOR_                         9
      $_XOR_                        186
 
 === execute ===
 
-   Number of wires:               6460
-   Number of wire bits:           7196
+   Number of wires:               6461
+   Number of wire bits:           7197
    Number of public wires:          20
    Number of public wire bits:     756
    Number of ports:                 11
@@ -73,52 +73,52 @@
    Number of memories:               0
    Number of memory bits:            0
    Number of processes:              0
-   Number of cells:               6577
-     $_ANDNOT_                    2480
-     $_AND_                        109
+   Number of cells:               6578
+     $_ANDNOT_                    2477
+     $_AND_                        111
      $_MUX_                       1145
-     $_NAND_                       226
-     $_NOR_                        367
-     $_NOT_                        258
+     $_NAND_                       225
+     $_NOR_                        369
+     $_NOT_                        259
      $_ORNOT_                      230
      $_OR_                         988
-     $_XNOR_                       227
-     $_XOR_                        547
+     $_XNOR_                       226
+     $_XOR_                        548
 
 === design hierarchy ===
 
    core                              1
-     $paramod$6b386a825dfae4181d17777fe96d9aa9b6b3d2d5\machine      1
+     $paramod$dd266edf12263fd7100bdaffe8a8647ef12ca97c\machine      1
      execute                         1
 
-   Number of wires:              17719
-   Number of wire bits:          25634
-   Number of public wires:         245
-   Number of public wire bits:    8026
-   Number of ports:                 79
-   Number of port bits:           2182
+   Number of wires:              17858
+   Number of wire bits:          26141
+   Number of public wires:         275
+   Number of public wire bits:    8424
+   Number of ports:                 89
+   Number of port bits:           2261
    Number of memories:               0
    Number of memory bits:            0
    Number of processes:              0
-   Number of cells:              22401
-     $_ANDNOT_                    4396
-     $_AND_                        601
+   Number of cells:              22522
+     $_ANDNOT_                    4415
+     $_AND_                        604
      $_DFFE_PP_                    897
      $_DFF_P_                       10
-     $_MUX_                       7950
-     $_NAND_                       501
-     $_NOR_                        464
-     $_NOT_                        417
-     $_ORNOT_                      405
-     $_OR_                        2243
+     $_MUX_                       8003
+     $_NAND_                       508
+     $_NOR_                        466
+     $_NOT_                        422
+     $_ORNOT_                      409
+     $_OR_                        2261
      $_SDFFCE_PN0P_               2053
      $_SDFFCE_PP0P_                 68
      $_SDFFCE_PP1P_                  1
      $_SDFFE_PP0N_                   2
-     $_SDFFE_PP0P_                 934
+     $_SDFFE_PP0P_                 937
      $_SDFFE_PP1P_                   9
      $_SDFF_PN0_                     1
-     $_SDFF_PP0_                   129
-     $_XNOR_                       238
-     $_XOR_                       1082
+     $_SDFF_PP0_                   136
+     $_XNOR_                       237
+     $_XOR_                       1083
 

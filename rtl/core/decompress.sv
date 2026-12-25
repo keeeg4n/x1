@@ -16,6 +16,12 @@ module decompress(input [15:0] c, output reg [31:0] ins);
     always @* begin
         ins=0;
         case ({c[1:0],c[15:13]})
+`ifdef X1_FP
+            5'b00001: ins={ld,p,3'd3,q,7'h07};
+            5'b00101: ins=st(ld,q,p,1) | 4;
+            5'b10001: ins={3'b0,c[4:2],c[12],c[6:5],3'b0,5'd2,3'd3,rd,7'h07};
+            5'b10101: ins=st({3'b0,c[9:7],c[12:10],3'b0},rs,2,1) | 4;
+`endif
             5'b00000: if (sp4!=0) ins={sp4,5'd2,3'd0,q,7'h13};
             5'b00010: ins={lw,p,3'd2,q,7'h03};
             5'b00011: ins={ld,p,3'd3,q,7'h03};

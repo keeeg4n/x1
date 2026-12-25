@@ -1,0 +1,6 @@
+`verilator_config
+// Release 1 uses implicit Verilog width extension and truncation internally.
+lint_off -rule WIDTHEXPAND -file "*/HardFloat-1/source/*.v"
+lint_off -rule WIDTHTRUNC -file "*/HardFloat-1/source/*.v"
+lint_off -rule WIDTHEXPAND -file "build/fp/div.v"
+lint_off -rule WIDTHTRUNC -file "build/fp/div.v"

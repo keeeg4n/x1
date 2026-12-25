@@ -129,7 +129,7 @@ privileged:
 
 .PHONY: platform
 platform: build/verilator/Vcore build/x1.dtb build/reset.bin
-build/verilator/Vcore: simulation/platform.cpp $(wildcard rtl/core/*.sv)
+build/verilator/Vcore: simulation/platform.cpp simulation/memory.hpp $(wildcard rtl/core/*.sv)
 	source scripts/env
 	mkdir -p build/verilator
 	verilator --cc --exe --build -j 5 --top-module core -GRESET_PC=64\'h1000 -GPRIV=1 -GEXT=1 -GC=1 --Mdir build/verilator rtl/core/*.sv $(abspath simulation/platform.cpp)
@@ -182,3 +182,84 @@ synth-extended:
 	source scripts/env
 	mkdir -p build
 	yosys -ql build/extended.log -p 'read_verilog -sv rtl/core/*.sv; chparam -set PRIV 1 -set EXT 1 -set C 1 core; synth -top core -run :fine; check -assert; tee -o build/extended.txt stat'
+
+# Independent server regression. The original run-linux target stays pinned.
+HARTS ?= 1
+CACHE ?= 1
+LATENCY ?= 0
+SERVER_MIB ?= 64
+SERVER_LIMIT ?= 300000000
+SERVER_ARGS = $(HARTS) $(CACHE) $(SERVER_MIB) $(LATENCY) $(SERVER_LIMIT)
+.PHONY: setup-server server server-images run-server check-server server-units test-server benchmark-server synth-server spike-fp test-fp
+setup-server:
+	bash scripts/server-setup.sh
+	bash scripts/musl.sh
+	bash scripts/busybox.sh
+	bash scripts/server-kernel.sh
+server:
+	bash scripts/server-build.sh $(HARTS) $(CACHE)
+server-images:
+	bash scripts/server-images.sh
+run-server: server server-images
+	bash scripts/server-run.sh $(SERVER_ARGS)
+check-server: server server-images
+	bash scripts/check-server.sh $(SERVER_ARGS)
+server-units:
+	source scripts/env
+	mkdir -p build/server
+	iverilog -g2012 -s device_test -o build/server/devices rtl/server/devices.sv rtl/peripherals/*.sv verification/server/devices.sv
+	vvp build/server/devices
+	iverilog -g2012 -s cache_test -o build/server/cache rtl/server/line_cache.sv verification/server/cache.sv
+	vvp build/server/cache
+	iverilog -g2012 -s fabric_test -o build/server/fabric rtl/server/*.sv rtl/peripherals/*.sv verification/server/fabric.sv
+	vvp build/server/fabric
+benchmark-server:
+	unset X1_LATENCY_SEED
+	bash scripts/server-images.sh reset
+	for config in "1 0" "1 1" "2 1" "4 1" "8 1"; do
+	  bash scripts/server-build.sh $$config
+	done
+	(
+	  set -e
+	  for config in "1 0" "1 1" "2 1" "4 1" "8 1"; do
+	    bash scripts/shared.sh $$config 64 3
+	  done
+	) >build/server/benchmark.txt
+	cat build/server/benchmark.txt
+	python3 verification/server/benchmark.py build/server/benchmark.txt
+test-server: server-units benchmark-server
+	bash scripts/shared.sh 8 1 512 0
+	bash scripts/shared.sh 8 1 128 9
+	bash scripts/shared.sh 8 1 64 4 message
+	for seed in 17 983 2026; do
+	  X1_LATENCY_SEED=$$seed bash scripts/shared.sh 8 1 64 11
+	  X1_LATENCY_SEED=$$seed bash scripts/shared.sh 8 1 64 11 message
+	done
+synth-server:
+	source scripts/env
+	mkdir -p build/server
+	yosys -ql build/server/yosys-$(HARTS).log -p 'read_verilog -sv rtl/core/*.sv rtl/peripherals/*.sv rtl/server/*.sv; chparam -set N $(HARTS) server; synth -top server -run :fine; check -assert; tee -o build/server/stat-$(HARTS).txt stat'
+spike-fp:
+	bash scripts/spike-fp.sh
+test-fp:
+	bash scripts/fp-test.sh
+.PHONY: synth-fp
+synth-fp:
+	source scripts/env
+	source scripts/hardfloat.sh
+	yosys -ql build/fp/yosys.log -p "read_verilog -defer -sv -DX1_FP -I$$h -I$$h/RISCV $${files[*]} rtl/core/*.sv rtl/fpu/*.sv; chparam -set PRIV 1 -set EXT 1 -set C 1 core; synth -top core -run :fine; check -assert; tee -o build/fp/stat.txt stat"
+.PHONY: server-fp
+server-fp:
+	source scripts/env
+	bash scripts/server-images.sh reset
+	bash scripts/server-build.sh 1 1 fp
+	$(CROSS)gcc -nostdlib -march=rv64imafdc_zicsr -mabi=lp64 -Ttext=0x80000000 verification/server/floating.S -o build/server/floating
+	$(CROSS)objcopy -O binary build/server/floating build/server/floating.bin
+	build/server/v1-1fp/Vserver 64 3 10000 build/server/floating.bin
+
+.PHONY: formal-cache
+formal-cache:
+	source scripts/env
+	mkdir -p build/server
+	yosys -ql build/server/cache-proof.log -p 'read_verilog -sv rtl/server/line_cache.sv verification/formal/cache.sv; prep -top cache_pair -flatten; memory_map; opt; sat -seq 4 -set reset 0 -set-at 1 reset 1 -set-at 4 shared_hit 1 -show shared_hit; sat -verify -seq 8 -set reset 0 -set-at 1 reset 1 -prove-skip 1 -prove violation 0'
+	grep -q 'SAT solving finished - model found' build/server/cache-proof.log

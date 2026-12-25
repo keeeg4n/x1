@@ -12,8 +12,10 @@ The Linux simulation uses the same in-order datapath as the small SoC. A separat
 
 ## Address translation
 
-Sv39 uses three levels of 512 little-endian 64-bit PTEs. Check sign extension of bit 38, reject invalid and reserved encodings and enforce 1 GiB and 2 MiB leaf alignment. Check R/W/X, U, SUM, MXR and MPRV. Missing A or required D raises a page fault for software management. No hardware A/D writes. The physical address limit is 48 bits. Unsupported satp modes retain the old setting. The current ASID field has 16 bits. SFENCE.VMA and satp accesses conservatively invalidate all translations. No inter-hart shootdowns.
+Sv39 uses three levels of 512 little-endian 64-bit PTEs. Check sign extension of bit 38, reject invalid and reserved encodings and enforce 1 GiB and 2 MiB leaf alignment. Check R/W/X, U, SUM, MXR and MPRV. Missing A or required D raises a page fault for software management. No hardware A/D writes. The physical address limit is 48 bits. Unsupported satp modes retain the old setting. The current ASID field has 16 bits. SFENCE.VMA and satp accesses conservatively invalidate all translations. SFENCE.VMA acts locally. Remote shootdown requires software coordination.
 
 ## Server target
 
-Scale from one to two, four and eight identical harts with contiguous IDs under RVWMO. Add coherent caches, LP64D, Sv48 and virtualization only after their respective tests. No profile, frequency or energy claim follows from the boot result.
+The server supports one, two, four and eight identical harts with contiguous IDs. RVWMO is the target. LP64D, Sv48 and virtualization require separate qualification. No profile, frequency or energy claim follows from the boot result.
+
+The [server configuration](server.md) replicates the core with distinct mhartid values, split private L1s, a unified private L2, shared L3, RTL serial and CLINT. Each hart owns its translation caches. Software coordinates remote fences through SBI and MSIP. The original single-hart build continues to use host devices.

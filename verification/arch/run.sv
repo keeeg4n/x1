@@ -20,13 +20,22 @@ module run #(parameter PRIV=0, AW=16, C=1);
     wire [63:0] ipte_addr, dpte_addr;
     wire [63:0] ipte=mem[ipte_addr[AW-1:3]], dpte=mem[dpte_addr[AW-1:3]];
     wire ipte_err=ipte_addr[63:AW]!=(64'h80000000>>AW), dpte_err=dpte_addr[63:AW]!=(64'h80000000>>AW);
-    core #(.C(C),.EXT(1),.PRIV(PRIV),.RESET_PC(64'h80000000)) cpu(.*);
+    core #(.C(C),.EXT(1),.PRIV(PRIV),.RESET_PC(64'h80000000)) cpu(.fetch_wait(1'b0),.invalidate(1'b0),.snoop(64'd0),.fetch_valid(),.lock_read(),.sleeping(),.*);
     integer i,first,last,n;
+`ifdef X1_FP
+    always @(posedge clk)
+        if(cpu.fp_commit && !cpu.floating.integer_dest && cpu.mi[6:0]!=7'h27)
+            $display("freg %h %d %h",cpu.mp,cpu.mi[11:7],cpu.floating.result);
+`endif
     always @(posedge clk) if (ack && we)
         for(i=0;i<8;i++) if(sel[i]) mem[addr[AW-1:3]][8*i+:8]<=wdata[8*i+:8];
     initial begin
+`ifdef X1_FP
+        $readmemh("build/fp/image.hex",mem);
+`else
         if(PRIV) $readmemh("build/priv/image.hex",mem);
         else $readmemh("build/arch/image.hex",mem);
+`endif
         repeat(3) @(negedge clk);
         reset=0;
         repeat(100000) begin

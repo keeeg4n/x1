@@ -1,0 +1,64 @@
+name: "Physical design"
+description: "Track mapping, timing, power, routing or implementation constraints."
+title: "[Physical design] "
+labels:
+  - "physical-design"
+  - "backlog"
+body:
+  - type: "markdown"
+    attributes:
+      value: "Search [existing issues](https://github.com/keeeg4n/x1/issues?q=is%3Aissue) first. See the [tracking guide](https://github.com/keeeg4n/x1/blob/main/docs/issue-tracking.md). Keep credentials, proprietary IP and raw technology files out of reports."
+  - type: "textarea"
+    id: "detail_0"
+    attributes:
+      label: "Design boundary and baseline"
+      description: "Identify the top, revision, parameters, platform, library corner, voltage, temperature and analysis stage."
+    validations:
+      required: true
+  - type: "textarea"
+    id: "detail_1"
+    attributes:
+      label: "Reproduction and constraints"
+      description: "List tool versions, scripts, seed, clocks, uncertainty, IO delays, exceptions, macro views and RC model. Use public identifiers only."
+    validations:
+      required: true
+  - type: "textarea"
+    id: "detail_2"
+    attributes:
+      label: "Observed limitation and approach"
+      description: "Report paths, violation counts, units or activity coverage. Explain the proposed intervention and affected files."
+    validations:
+      required: true
+  - type: "textarea"
+    id: "detail_3"
+    attributes:
+      label: "Signoff and verification criteria"
+      description: "Define applicable setup, hold, physical checks, equivalence and activity comparisons. State outstanding gaps and how to reproduce the evidence."
+    validations:
+      required: true
+  - type: "textarea"
+    id: "links"
+    attributes:
+      label: "Related work and proposed milestone"
+      description: "Link the parent tracker, dependencies, verification work and references. Suggest a milestone and subsystem. State what is unknown or missing."
+    validations:
+      required: true
+  - type: "dropdown"
+    id: "priority"
+    attributes:
+      label: "Proposed priority"
+      options:
+        - "Needs triage"
+        - "P0-critical"
+        - "P1-high"
+        - "P2-medium"
+        - "P3-low"
+    validations:
+      required: true
+  - type: "textarea"
+    id: "done"
+    attributes:
+      label: "Definition of done"
+      description: "Identify the reviewable artifact, reproducible evidence and remaining limitations that must be recorded before closure."
+    validations:
+      required: true

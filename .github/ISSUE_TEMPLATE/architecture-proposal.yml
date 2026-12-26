@@ -1,0 +1,64 @@
+name: "Architecture proposal"
+description: "Compare alternatives before committing to an architecture change."
+title: "[Architecture proposal] "
+labels:
+  - "research"
+  - "backlog"
+body:
+  - type: "markdown"
+    attributes:
+      value: "Search [existing issues](https://github.com/keeeg4n/x1/issues?q=is%3Aissue) first. See the [tracking guide](https://github.com/keeeg4n/x1/blob/main/docs/issue-tracking.md). Keep credentials, proprietary IP and raw technology files out of reports."
+  - type: "textarea"
+    id: "detail_0"
+    attributes:
+      label: "Decision and motivation"
+      description: "State the question, existing architecture, evidence and relevant x1 modules."
+    validations:
+      required: true
+  - type: "textarea"
+    id: "detail_1"
+    attributes:
+      label: "Alternatives and prior work"
+      description: "Include an unchanged control, design options and verified source links. Describe the proposed experiment."
+    validations:
+      required: true
+  - type: "textarea"
+    id: "detail_2"
+    attributes:
+      label: "Compatibility and risk"
+      description: "Cover ISA, ordering, exceptions, software, verification, scaling, area and power where applicable."
+    validations:
+      required: true
+  - type: "textarea"
+    id: "detail_3"
+    attributes:
+      label: "Decision criteria"
+      description: "List metrics, validation commands and what would warrant accepting, deferring or rejecting the proposal."
+    validations:
+      required: true
+  - type: "textarea"
+    id: "links"
+    attributes:
+      label: "Related work and proposed milestone"
+      description: "Link the parent tracker, dependencies, verification work and references. Suggest a milestone and subsystem. State what is unknown or missing."
+    validations:
+      required: true
+  - type: "dropdown"
+    id: "priority"
+    attributes:
+      label: "Proposed priority"
+      options:
+        - "Needs triage"
+        - "P0-critical"
+        - "P1-high"
+        - "P2-medium"
+        - "P3-low"
+    validations:
+      required: true
+  - type: "textarea"
+    id: "done"
+    attributes:
+      label: "Definition of done"
+      description: "Identify the reviewable artifact, reproducible evidence and remaining limitations that must be recorded before closure."
+    validations:
+      required: true

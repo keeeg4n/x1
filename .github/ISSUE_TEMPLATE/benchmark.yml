@@ -1,0 +1,64 @@
+name: "Benchmark"
+description: "Specify a workload, a fair control and an evidence collection plan."
+title: "[Benchmark] "
+labels:
+  - "benchmark"
+  - "backlog"
+body:
+  - type: "markdown"
+    attributes:
+      value: "Search [existing issues](https://github.com/keeeg4n/x1/issues?q=is%3Aissue) first. See the [tracking guide](https://github.com/keeeg4n/x1/blob/main/docs/issue-tracking.md). Keep credentials, proprietary IP and raw technology files out of reports."
+  - type: "textarea"
+    id: "detail_0"
+    attributes:
+      label: "Question and workload"
+      description: "Give the workload source, revision, license conditions, dataset, expected output and reason for running it."
+    validations:
+      required: true
+  - type: "textarea"
+    id: "detail_1"
+    attributes:
+      label: "Configuration and control"
+      description: "Specify commit, compiler flags, hart count, cache geometry, RAM, delay, seed, clock assumptions and comparison point."
+    validations:
+      required: true
+  - type: "textarea"
+    id: "detail_2"
+    attributes:
+      label: "Reproduction procedure"
+      description: "Include commands, warm-up, start and stop markers, repetitions and correctness checks."
+    validations:
+      required: true
+  - type: "textarea"
+    id: "detail_3"
+    attributes:
+      label: "Metrics and acceptance"
+      description: "Define units, formulas, useful work, variability and limitations. Separate measured clocks, modeled execution time and hardware observations."
+    validations:
+      required: true
+  - type: "textarea"
+    id: "links"
+    attributes:
+      label: "Related work and proposed milestone"
+      description: "Link the parent tracker, dependencies, verification work and references. Suggest a milestone and subsystem. State what is unknown or missing."
+    validations:
+      required: true
+  - type: "dropdown"
+    id: "priority"
+    attributes:
+      label: "Proposed priority"
+      options:
+        - "Needs triage"
+        - "P0-critical"
+        - "P1-high"
+        - "P2-medium"
+        - "P3-low"
+    validations:
+      required: true
+  - type: "textarea"
+    id: "done"
+    attributes:
+      label: "Definition of done"
+      description: "Identify the reviewable artifact, reproducible evidence and remaining limitations that must be recorded before closure."
+    validations:
+      required: true

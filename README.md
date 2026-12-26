@@ -84,3 +84,7 @@ The server build uses a separate top with 1, 2, 4 or 8 Verilated harts, coherent
     sha256sum -c reports/server.sha256
 
 Use `X1_INTERACTIVE=1 make run-server HARTS=1` for line-oriented stdin after the BusyBox prompt. The simulation still has a cycle bound. Use Ctrl-C to leave. Logs and generated images live under build/server. Multi-hart boot can take a long time.
+
+## v0.4.0 qualification in progress
+
+The [engineering report](reports/qual/README.md) records tests on the v0.3.0 design, including fixed-work scaling, RTL counters, the Linux userspace interval, technology mapping and FPGA estimates. After the setup steps above, use `make qual-matrix` for the short local sweep. Run `make qualify` for the serial campaign, including external input downloads, verification, workloads and block synthesis. It leaves the two long `check-server` boots as separate commands. Keep builds sharing build/server or build/arch serial.

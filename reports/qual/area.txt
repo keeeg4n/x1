@@ -1,0 +1,35 @@
+core-nangate45-fast.log
+   Number of cells:             181714
+   Area for cell type $scopeinfo is unknown!
+   Chip area for module '\core': 209813.884000
+End of script. Logfile hash: 4692a3a5c8, CPU: user 72.40s system 1.92s, MEM: 1306.81 MB peak
+
+core-sky130hd.log
+   Number of cells:             166622
+   Area for cell type $scopeinfo is unknown!
+   Chip area for module '\core': 1034905.056001
+End of script. Logfile hash: 2bbc65cd27, CPU: user 70.90s system 1.34s, MEM: 1320.32 MB peak
+
+core-asap7-fast.log
+   Number of cells:             178307
+   Area for cell type $scopeinfo is unknown!
+   Chip area for module '\core': 15842.919600
+End of script. Logfile hash: b88e20221a, CPU: user 73.42s system 1.12s, MEM: 1310.66 MB peak
+
+devices-asap7.log
+   Number of cells:               5080
+   Area for cell type $scopeinfo is unknown!
+   Chip area for module '\devices': 567.380700
+End of script. Logfile hash: 2b22ce0d82, CPU: user 2.36s system 0.12s, MEM: 150.60 MB peak
+
+devices-nangate45.log
+   Number of cells:               5323
+   Area for cell type $scopeinfo is unknown!
+   Chip area for module '\devices': 8600.578000
+End of script. Logfile hash: 2310bcf83a, CPU: user 2.46s system 0.09s, MEM: 68.08 MB peak
+
+devices-sky130hd.log
+   Number of cells:               5392
+   Area for cell type $scopeinfo is unknown!
+   Chip area for module '\devices': 42326.844800
+End of script. Logfile hash: 9a16d953b0, CPU: user 2.10s system 0.02s, MEM: 68.45 MB peak

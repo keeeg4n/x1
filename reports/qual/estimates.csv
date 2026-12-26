@@ -1,0 +1,7 @@
+block,library,area_um2,required_ns,est_MHz,power_clock_MHz,power_mW,stream_nJ_per_WB,eight_stream_nJ_per_WB,eight_shared_nJ_per_WB
+core,sky130hd,1034905.056001,401.7471,2.48913,1.0,1.1,1.53564,1.54694,4.68928
+core,nangate45,209813.884,143.0607,6.99004,1.0,4.93,6.88247,6.93312,21.01652
+core,asap7,15842.9196,120.07794,8.32792,1.0,0.0576,0.08041,0.081,0.24555
+devices,sky130hd,42326.8448,7.6256,131.13722,10.0,0.841,,,
+devices,nangate45,8600.578,2.2802,438.55802,10.0,0.298,,,
+devices,asap7,567.3807,1.44565,691.73113,10.0,0.0148,,,

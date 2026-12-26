@@ -31,3 +31,7 @@ RAM_MIB defaults to 512. The runner patches the memory size and exact archive en
 ## Cached server
 
 The server uses the Linux map above. CLINT MSIP is a 32-bit register at 0x02000000 + 4 × hart, with bit zero writable. MTIMECMP is a 64-bit register at 0x02004000 + 8 × hart, reset to all ones. Shared MTIME at 0x0200bff8 resets to zero and advances once per clock. The UART accepts byte accesses at 0x10000000 through 0x10000007. Offsets 0 and 1 select RBR/THR and IER or the divisor latches with LCR bit 7 set. Offsets 2 through 7 expose interrupt identification, line control, modem control, line status, modem status and scratch. The UART uses fixed framing and divisor. Unknown addresses fault. SERVER_MIB sets both DTB size and backing storage.
+
+### Qualification payloads
+
+These simulation-only bare-metal runs reuse cached server RAM. Reset enters code at 0x80000000. C images must end by the completion mailbox at 0x80010000 and use a descending stack from 0x80100000. Assembly tests reuse this mailbox, reserving offsets 64 through 192 for synchronization. The streaming sum reads 64 KiB at 0x80020000. Fenced pairs use separate 64 KiB windows starting there. The edge test compares the final line of the selected RAM with 0x8003ffc0. These reservations apply independently per image. Linux retains its original layout.

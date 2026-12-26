@@ -263,3 +263,74 @@ formal-cache:
 	mkdir -p build/server
 	yosys -ql build/server/cache-proof.log -p 'read_verilog -sv rtl/server/line_cache.sv verification/formal/cache.sv; prep -top cache_pair -flatten; memory_map; opt; sat -seq 4 -set reset 0 -set-at 1 reset 1 -set-at 4 shared_hit 1 -show shared_hit; sat -verify -seq 8 -set reset 0 -set-at 1 reset 1 -prove-skip 1 -prove violation 0'
 	grep -q 'SAT solving finished - model found' build/server/cache-proof.log
+
+# v0.4 qualification. Serialize runs sharing build/server or build/arch.
+.PHONY: qual-arch qual-matrix qual-bench qual-linux qual-map qual-fpga qual-check qual-estimates qualify
+qual-arch:
+	bash scripts/qual-setup.sh act
+	source scripts/env
+	mkdir -p build/arch
+	iverilog -g2012 -s run -o build/arch/run rtl/core/*.sv verification/arch/run.sv
+	python3 verification/arch/mixed.py
+	iverilog -g2012 -s run -Prun.AW=21 -Prun.C=0 -o build/arch/act-run rtl/core/*.sv verification/arch/run.sv
+	iverilog -g2012 -s run -Prun.AW=21 -o build/arch/compressed-run rtl/core/*.sv verification/arch/run.sv
+	python3 verification/arch/check.py mixed act-fence act-a act-m act-c
+qual-matrix:
+	bash scripts/qual.sh
+	python3 scripts/qual-summary.py build/qual/matrix.txt > build/qual/matrix.csv
+qual-bench:
+	bash scripts/qual-setup.sh bench
+	bash scripts/server-images.sh reset
+	bash scripts/server-build.sh 1 1 qual
+	bash scripts/qual-bench.sh
+	python3 scripts/qual-summary.py build/qual/bench.txt > build/qual/bench.csv
+qual-linux:
+	bash scripts/qual-linux.sh
+qual-map:
+	bash scripts/qual-setup.sh cells
+	for tech in $(or $(TECH),sky130hd nangate45 asap7); do
+	  for block in $(or $(BLOCK),devices core); do
+	    bash scripts/qual-map.sh $$block $$tech
+	  done
+	done
+qual-fpga:
+	bash scripts/qual-fpga.sh
+qual-check:
+	sha256sum -c reports/qual/inputs.sha256
+	python3 scripts/qual-summary.py build/qual/matrix.txt build/qual/bench.txt > build/qual/all.csv
+	cmp reports/qual/matrix.txt build/qual/matrix.txt
+	cmp reports/qual/bench.txt build/qual/bench.txt
+	cmp reports/qual/all.csv build/qual/all.csv
+	python3 scripts/qual-estimates.py reports/qual > build/qual/reference.csv
+	cmp reports/qual/estimates.csv build/qual/reference.csv
+qual-estimates:
+	python3 scripts/qual-estimates.py build/qual > build/qual/estimates.csv
+qualify:
+	for goal in doctor verify-all test-server formal-cache synth-server test-fp server-fp synth-fp qual-arch qual-matrix qual-bench qual-check qual-linux qual-fpga qual-map qual-estimates; do
+	  $(MAKE) -j1 $$goal HARTS=8
+	done
+
+# Local physical trials. Keep the largest mappings and routes sequential on WSL.
+.PHONY: physical-setup physical-map physical-power physical-route physical-results
+physical-setup:
+	bash scripts/physical-setup.sh
+	bash scripts/physical-road.sh -version
+physical-map:
+	for tech in sky130hd nangate45 asap7; do
+	  bash scripts/physical-map.sh $$tech core devices fabric tile cache64 cache128 machine sv39 pmp execute amo decompress muldiv
+	done
+physical-power:
+	bash scripts/physical-trace.sh
+	bash scripts/physical-power.sh
+physical-route:
+	for tech in $(or $(TECH),sky130hd nangate45 asap7); do
+	  for block in $(or $(BLOCK),devices core); do
+	    export TECH=$$tech BLOCK=$$block
+	    bash scripts/physical-road.sh scripts/physical-road.tcl > build/physical/$$block-$$tech.route 2>&1
+	    if [[ $$block == core ]]; then
+	      PLACED=1 SAIF=stream bash scripts/physical-road.sh scripts/physical-road.tcl > build/physical/$$tech.stream.placed 2>&1
+	    fi
+	  done
+	done
+physical-results:
+	python3 scripts/physical-results.py

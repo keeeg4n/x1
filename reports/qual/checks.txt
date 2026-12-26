@@ -1,0 +1,57 @@
+Initial make target exit codes
+regression 0
+test-server 0
+formal-cache 0
+synth-server 0
+test-fp 0
+server-fp 0
+machine-tests 0
+arch 0
+
+make verify-all
+PASS Sv39 walk, TLB, permissions and faults
+PASS PMP matching, priority, default policy and lock
+PASS precise faults and repeated reset
+PASS in          99 clocks
+PASS serial loopback, overrun, framing
+PASS in          99 clocks
+x1> cycles=77461252 retired=59271689 user_ecalls=23
+PASS
+
+make qual-arch arch test-fp
+rv64imac: 3 programs, 12471 matching retirements
+rv64i_zicsr_zifencei: 1 programs, 148 matching retirements
+rv64ima_zicsr_zifencei: 18 programs, 19674 matching retirements
+rv64im_zicsr_zifencei: 13 programs, 139231 matching retirements
+rv64imac_zicsr_zifencei: 32 programs, 84188 matching retirements
+rv64i_zifencei: 54 programs, 18266 matching retirements
+rv64im: 13 programs, 2763 matching retirements
+rv64ima: 19 programs, 6796 matching retirements
+rv64imac: 1 programs, 224 matching retirements
+rv64i_zicsr_zifencei: 50 programs, 201341 matching retirements
+rv64imafdc_zicsr: 11 programs, 1878 matching retirements
+rv64imafdc_zicsr: 12 programs, 3075 matching retirements
+rv64imafdc_zicsr: 1 programs, 1530 matching retirements
+PASS
+
+make test-server formal-cache
+PASS CLINT and MMIO UART
+PASS cache conflict, snoop priority and counters
+PASS stalled arbitration, redirect, error, lock and LLC
+PASS matched single-hart work and cache activity
+SAT proof finished - no model found: SUCCESS!
+
+make server-fp
+cycles=238 l3=1/5
+hart=0 retired=69 stalls=23 I=214/4 D=0/1 L2=0/5
+
+make synth-server HARTS=8
+   Number of cells:              27952
+make synth-fp
+   Number of cells:               7794
+
+make qual-bench
+xgboost host result 126
+PASS
+make qual-linux
+wc clocks 52093944 ash clocks 6077024

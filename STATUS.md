@@ -1,3 +1,9 @@
+# x1 v0.4.0 qualification · 2026-12-26
+
+The verified design remains v0.3.0 at eb7022294555562f373a93fbab7c16418fee4e25. No synthesizable RTL changes or new release. See the [engineering report](reports/qual/README.md) and [counter data](reports/qual/all.csv). The baseline verification, server, cache and FP checks passed. Integer Spike coverage reached 485,102 retirements over 204 programs. Optional F/D remains separate.
+
+Eight harts achieved 7.91× speedup for a partitioned streaming sum and 1.31× for shared counters at three added wait clocks. One cached hart ran C benchmarks and BusyBox workloads. The [physical study](reports/x1-physical-characterization.md) covers mapped core activity, global routing and separate timer/UART routing across three libraries. SKY130 peripheral routing has 16 open violations. Full-system closure and an FPGA board fit remain open. Existing release boots and their limitations follow.
+
 # x1 v0.3.0 status · 2026-12-25
 
 The release milestone is Linux SMP and BusyBox on eight cached RTL harts. See the [release transcript](reports/server-8.txt) and [reproduction instructions](README.md).

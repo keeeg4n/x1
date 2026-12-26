@@ -42,3 +42,18 @@ scripts/os.lock and scripts/os.sha256 record supplementary Debian packages. The 
 | [BusyBox](https://busybox.net/downloads/busybox-1.37.0.tar.bz2) | 1.37.0 | GPL-2.0-only. Separate Linux userspace executable. Supply corresponding source and build inputs if distributing a binary. |
 
 Archive SHA-256 pins are in scripts/server-setup.sh. The build removes one redundant wire declaration in an ignored copy of the divider for Icarus compatibility. The local tree retains the license header. Verilator width waivers are scoped to HardFloat sources. Linux UAPI headers from linux-libc-dev supply syscall definitions. No external IP sources, firmware binaries or root filesystems are redistributed here.
+
+## Qualification inputs
+
+scripts/qual-setup.sh checks exact Git revisions and rejects dirty working trees in build/qual. These are local test and design analysis inputs. No external sources, libraries or binaries are included in the report.
+
+| Source | Revision | Use and terms |
+|---|---|---|
+| riscv-arch-test | 241b1fe294567751bd3ae6f338b1dbfc40c41a20 | Same revision and terms as the base suite, separate sparse checkout of M, A, C and Zifencei |
+| [CoreMark](https://github.com/eembc/coremark) | 96a71e474305e2ba177bcc5427a46f5429582bc8 | Apache-2.0 source, separate trademark and acceptable-use terms in LICENSE.md. Local functional testing only. No standard score. |
+| [Embench IoT](https://github.com/embench/embench-iot) | 09c2ed8c3b7008c95d08b038de4a3f6dc103ed70 | GPL-3.0-or-later support and individual workload notices. Retain corresponding sources and license obligations if distributing binaries. |
+| [OpenROAD Flow Scripts](https://github.com/The-OpenROAD-Project/OpenROAD-flow-scripts) | ab3f839e9229a2276ae3d50084233c7431d7bd2b | Library data only. Nangate45 Apache-2.0 research library, SKY130 HD open standard cells under Apache-2.0, ASAP7 RVT BSD-3-Clause library headers. Keep notices with local inputs. No SRAM, fake cell, layout or fabrication files incorporated. |
+
+### Physical characterization tools
+
+The optional physical setup unpacks OpenROAD 26Q4-4849-gaa87c1b836 (BSD-3-Clause) and checksum-pinned Debian dependencies locally in build/physical. Dependencies retain their own licenses under usr/share/doc. See [archive hashes](../scripts/physical.sha256). No tool binaries, platform libraries or macro layouts are redistributed here.

@@ -1,0 +1,120 @@
+case=coremark n=1 ram=64 delay=3 seed=fixed
+
+cycles=573113 l3=14/12158
+hart=0 retired=379366 stalls=85025 I=571900/203 D=44664/12049 L2=94/12158
+waiting=84543 hazards=25215
+read_bytes=778048 write_bytes=95964 contended=0 busy=113140
+case=aha-mont64 n=1 ram=64 delay=3 seed=fixed
+
+cycles=2874211 l3=1/491
+hart=0 retired=2140927 stalls=4363 I=2874150/15 D=2383/477 L2=1/491
+waiting=4320 hazards=0
+read_bytes=31360 write_bytes=7704 contended=0 busy=5816
+case=crc32 n=1 ram=64 delay=3 seed=fixed
+
+cycles=6482940 l3=0/175146
+hart=0 retired=4380275 stalls=1051323 I=6482912/7 D=175087/175140 L2=1/175146
+waiting=1051305 hazards=2
+read_bytes=11209280 write_bytes=1402360 contended=0 busy=1401764
+case=depthconv n=1 ram=64 delay=3 seed=fixed
+
+cycles=4221822 l3=1/11501
+hart=0 retired=3262229 stalls=216572 I=4221782/8 D=574058/11494 L2=1/11501
+waiting=216549 hazards=5
+read_bytes=736000 write_bytes=118152 contended=0 busy=288760
+case=edn n=1 ram=64 delay=3 seed=fixed
+
+cycles=4259166 l3=7/30070
+hart=0 retired=3251420 stalls=348491 I=4258986/31 D=796508/30040 L2=1/30070
+waiting=348398 hazards=10495
+read_bytes=1924416 write_bytes=501908 contended=0 busy=464632
+case=huffbench n=1 ram=64 delay=3 seed=fixed
+
+cycles=4443785 l3=66/147576
+hart=0 retired=2633313 stalls=1048008 I=4443606/38 D=281775/150818 L2=3221/147635
+waiting=1047899 hazards=52716
+read_bytes=9444800 write_bytes=989152 contended=0 busy=1397336
+case=matmult-int n=1 ram=64 delay=3 seed=fixed
+
+cycles=4809468 l3=2/4351
+hart=0 retired=2892223 stalls=1216701 I=4809393/15 D=669937/40876 L2=36540/4351
+waiting=1216653 hazards=1
+read_bytes=278400 write_bytes=2953716 contended=0 busy=1622264
+case=md5sum n=1 ram=64 delay=3 seed=fixed
+
+cycles=3679897 l3=1/3255
+hart=0 retired=2861615 stalls=311531 I=3679720/28 D=225399/3228 L2=1/3255
+waiting=311436 hazards=2
+read_bytes=208256 write_bytes=258011 contended=0 busy=415352
+case=nettle-aes n=1 ram=64 delay=3 seed=fixed
+
+cycles=5142735 l3=4/17852
+hart=0 retired=4687241 stalls=231957 I=5142452/55 D=708263/93500 L2=75703/17852
+waiting=231783 hazards=8016
+read_bytes=1142464 write_bytes=128880 contended=0 busy=309252
+case=nettle-sha256 n=1 ram=64 delay=3 seed=fixed
+
+cycles=5502224 l3=3/31641
+hart=0 retired=4658978 stalls=570707 I=5382469/74360 D=288856/63610 L2=106329/31641
+waiting=559124 hazards=54619
+read_bytes=2024960 write_bytes=743827 contended=0 busy=745916
+case=nsichneu n=1 ram=64 delay=3 seed=fixed
+
+cycles=4225283 l3=103521/2746
+hart=0 retired=2557413 stalls=19381 I=3892762/331680 D=1225627/2471 L2=227911/106240
+waiting=18555 hazards=733611
+read_bytes=175680 write_bytes=14908 contended=0 busy=25836
+case=picojpeg n=1 ram=64 delay=3 seed=fixed
+
+cycles=6549704 l3=43/165047
+hart=0 retired=3894636 stalls=1922868 I=6535578/10271 D=362710/164937 L2=10143/165065
+waiting=1921648 hazards=19354
+read_bytes=10562944 write_bytes=1364896 contended=0 busy=2562664
+case=qrduino n=1 ram=64 delay=3 seed=fixed
+
+cycles=4763466 l3=25/49819
+hart=0 retired=3616185 stalls=391430 I=4760780/1346 D=531094/49684 L2=1206/49824
+waiting=390767 hazards=116472
+read_bytes=3188352 write_bytes=90904 contended=0 busy=521612
+case=sglib-combined n=1 ram=64 delay=3 seed=fixed
+
+cycles=5066157 l3=7/173160
+hart=0 retired=2641066 stalls=1445048 I=5065869/49 D=488864/182214 L2=9103/173160
+waiting=1444888 hazards=311361
+read_bytes=11082176 write_bytes=1933400 contended=0 busy=1926700
+case=slre n=1 ram=64 delay=3 seed=fixed
+
+cycles=4800626 l3=6/80200
+hart=0 retired=2764338 stalls=1261020 I=4800391/49 D=436074/91615 L2=11464/80200
+waiting=1260874 hazards=180182
+read_bytes=5132736 write_bytes=2685528 contended=0 busy=1681348
+case=statemate n=1 ram=64 delay=3 seed=fixed
+
+cycles=7019425 l3=11/183269
+hart=0 retired=3268259 stalls=3311307 I=6992426/3389 D=356569/183212 L2=3332/183269
+waiting=3297803 hazards=59963
+read_bytes=11729152 write_bytes=1845542 contended=0 busy=4410584
+case=tarfind n=1 ram=64 delay=3 seed=fixed
+
+cycles=2107501 l3=2/37291
+hart=0 retired=1222112 stalls=586443 I=2100832/1659 D=18380/39030 L2=3398/37291
+waiting=581463 hazards=6016
+read_bytes=2386560 write_bytes=804896 contended=0 busy=781912
+case=ud n=1 ram=64 delay=3 seed=fixed
+
+cycles=4172157 l3=5/101829
+hart=0 retired=2824957 stalls=814620 I=4172050/17 D=332544/101813 L2=1/101829
+waiting=814568 hazards=0
+read_bytes=6516992 write_bytes=1350520 contended=0 busy=1086148
+case=wikisort n=1 ram=64 delay=3 seed=fixed
+
+cycles=3781561 l3=38/77064
+hart=0 retired=2133536 stalls=980991 I=3775395/3121 D=379233/81769 L2=7803/77087
+waiting=980080 hazards=79175
+read_bytes=4932032 write_bytes=1122608 contended=0 busy=1307020
+case=xgboost n=1 ram=64 delay=3 seed=fixed
+
+cycles=8967681 l3=129399/3705
+hart=0 retired=7118574 stalls=325285 I=8967627/11 D=1452831/225154 L2=92063/133102
+waiting=325255 hazards=368620
+read_bytes=237056 write_bytes=222352 contended=0 busy=433708

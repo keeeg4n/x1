@@ -1,0 +1,36 @@
+[INFO CTS-0028]  Total number of sinks: 804.
+[INFO CTS-0018]     Created 81 clock buffers.
+Design area 8901 um^2 37% utilization.
+Startpoint: _9451_ (rising edge-triggered flip-flop clocked by cpu)
+Endpoint: _9400_ (rising edge-triggered flip-flop clocked by cpu)
+            997.73730   slack (MET)
+[WARNING STA-2402] power activity propagation through registers did not converge after 50 passes.
+Clock                1.080443e-06 1.862803e-06 4.132564e-06 7.075811e-06   3.7%
+Total                6.908625e-06 2.455229e-06 1.793777e-04 1.887416e-04 100.0%
+Startpoint: _9451_ (rising edge-triggered flip-flop clocked by cpu)
+Endpoint: _9400_ (rising edge-triggered flip-flop clocked by cpu)
+            997.72302   slack (MET)
+Clock                1.079126e-06 1.873965e-06 4.132564e-06 7.085655e-06   3.8%
+Total                6.907675e-06 2.467454e-06 1.793777e-04 1.887529e-04 100.0%
+[INFO DRT-0199]   Number of violations = 3984.
+Total wire length = 96310 um.
+Total number of vias = 45570.
+[INFO DRT-0199]   Number of violations = 2115.
+Total wire length = 95772 um.
+Total number of vias = 45377.
+[INFO DRT-0199]   Number of violations = 2050.
+Total wire length = 95586 um.
+Total number of vias = 45220.
+[INFO DRT-0199]   Number of violations = 127.
+Total wire length = 95324 um.
+Total number of vias = 46589.
+[INFO DRT-0199]   Number of violations = 0.
+Total wire length = 95319 um.
+Total number of vias = 46604.
+Total wire length = 95319 um.
+Total number of vias = 46604.
+Startpoint: _9451_ (rising edge-triggered flip-flop clocked by cpu)
+Endpoint: _9400_ (rising edge-triggered flip-flop clocked by cpu)
+            997.69458   slack (MET)
+Clock                1.078510e-06 1.857950e-06 4.132564e-06 7.069024e-06   3.7%
+Total                6.905743e-06 2.455897e-06 1.793777e-04 1.887394e-04 100.0%

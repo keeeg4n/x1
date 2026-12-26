@@ -1,0 +1,403 @@
+boundary,method,metric,sky130hd,nangate45,asap7
+core,stream trace cycles 64 through 2111,WB_per_clock,0.7163086,0.7163086,0.7163086
+core,idle trace cycles 64 through 2111,WB_per_clock,0,0,0
+core,load trace cycles 64 through 2111,WB_per_clock,0.9726562,0.9726562,0.9726562
+library,nominal TT 25C,V,1.8,1.1,0.7
+library,reference node,nm,130,45,7
+library,nominal TT,temperature_C,25,25,25
+core,isolated pre-layout 1MHz uniform,cells,166614,181706,178299
+core,isolated pre-layout 1MHz uniform,MOS,1163983,1187140,NA
+core,isolated pre-layout 1MHz uniform,mm2,1.034905,0.2098139,0.01584292
+core,isolated pre-layout 1MHz uniform,dynamic_mW,1.102217,0.3511938,0.02773249
+core,isolated pre-layout 1MHz uniform,leakage_mW,0.0003840991,4.576076,0.0299049
+core,isolated pre-layout 1MHz uniform,total_mW,1.102601,4.92727,0.05763739
+core,isolated pre-layout 1MHz uniform,W_per_mm2,0.001065413,0.023484,0.003638054
+core,isolated pre-layout 1MHz uniform,required_ns,401.7471,143.0607,120.0779
+core,isolated pre-layout 1MHz uniform,data_arrival_ns,401.3451,142.9351,120.0478
+core,isolated pre-layout 1MHz uniform,setup_proxy_MHz,2.489128,6.99004,8.327925
+core,isolated pre-layout 1MHz uniform,Startpoint,_321498_,_358726_,_351767_
+core,isolated pre-layout 1MHz uniform,Endpoint,_321522_,_358749_,_351758_
+devices,isolated pre-layout 1MHz uniform,cells,5388,5319,5076
+devices,isolated pre-layout 1MHz uniform,MOS,49006,50568,NA
+devices,isolated pre-layout 1MHz uniform,mm2,0.04232684,0.008600578,0.0005673807
+devices,isolated pre-layout 1MHz uniform,dynamic_mW,0.08407519,0.01202524,0.00135731
+devices,isolated pre-layout 1MHz uniform,leakage_mW,1.59824e-05,0.1782335,0.001235347
+devices,isolated pre-layout 1MHz uniform,total_mW,0.08409117,0.1902587,0.002592657
+devices,isolated pre-layout 1MHz uniform,W_per_mm2,0.00198671,0.02212162,0.004569519
+devices,isolated pre-layout 1MHz uniform,required_ns,7.6255,2.2802,1.445625
+devices,isolated pre-layout 1MHz uniform,data_arrival_ns,7.5547,2.2454,1.427032
+devices,isolated pre-layout 1MHz uniform,setup_proxy_MHz,131.1389,438.558,691.7423
+devices,isolated pre-layout 1MHz uniform,Startpoint,_9341_,_9451_,reset
+devices,isolated pre-layout 1MHz uniform,Endpoint,_9292_,_9400_,_09598_
+fabric,isolated pre-layout 1MHz uniform,cells,4461,5687,5277
+fabric,isolated pre-layout 1MHz uniform,MOS,29499,33856,NA
+fabric,isolated pre-layout 1MHz uniform,mm2,0.02688954,0.006093262,0.0003984277
+fabric,isolated pre-layout 1MHz uniform,dynamic_mW,0.0303395,0.0219442,0.0009865582
+fabric,isolated pre-layout 1MHz uniform,leakage_mW,1.132334e-05,0.1349474,0.0006387992
+fabric,isolated pre-layout 1MHz uniform,total_mW,0.03035083,0.1568916,0.001625358
+fabric,isolated pre-layout 1MHz uniform,W_per_mm2,0.001128723,0.02574838,0.004079431
+fabric,isolated pre-layout 1MHz uniform,required_ns,37.9373,64.951,16.4795
+fabric,isolated pre-layout 1MHz uniform,data_arrival_ns,37.9373,64.951,16.47945
+fabric,isolated pre-layout 1MHz uniform,setup_proxy_MHz,26.35928,15.39622,60.68145
+fabric,isolated pre-layout 1MHz uniform,Startpoint,_8101_,_10698_,_9876_
+fabric,isolated pre-layout 1MHz uniform,Endpoint,response[0],response[0],response[0]
+tile,isolated pre-layout 1MHz uniform,cells,8491,7812,6755
+tile,isolated pre-layout 1MHz uniform,MOS,46681,43820,NA
+tile,isolated pre-layout 1MHz uniform,mm2,0.04168373,0.0079401,0.0005780387
+tile,isolated pre-layout 1MHz uniform,dynamic_mW,0.02911196,0.02585894,0.001024563
+tile,isolated pre-layout 1MHz uniform,leakage_mW,1.391878e-05,0.1772843,0.0008989475
+tile,isolated pre-layout 1MHz uniform,total_mW,0.02912588,0.2031432,0.00192351
+tile,isolated pre-layout 1MHz uniform,W_per_mm2,0.000698735,0.02558446,0.003327649
+tile,isolated pre-layout 1MHz uniform,required_ns,49.3468,26.8287,11.02863
+tile,isolated pre-layout 1MHz uniform,data_arrival_ns,49.214,26.8287,11.00684
+tile,isolated pre-layout 1MHz uniform,setup_proxy_MHz,20.26474,37.27352,90.67313
+tile,isolated pre-layout 1MHz uniform,Startpoint,cpu_pc[1],cpu_addr[62],cpu_addr[51]
+tile,isolated pre-layout 1MHz uniform,Endpoint,_16170_,cpu_instruction[0],_12698_
+cache64,isolated pre-layout 1MHz uniform,cells,116498,173567,186678
+cache64,isolated pre-layout 1MHz uniform,MOS,1647111,1818714,NA
+cache64,isolated pre-layout 1MHz uniform,mm2,1.460733,0.307363,0.02050646
+cache64,isolated pre-layout 1MHz uniform,dynamic_mW,5.103466,1.683413,0.08899667
+cache64,isolated pre-layout 1MHz uniform,leakage_mW,0.0005181811,5.953639,0.04692643
+cache64,isolated pre-layout 1MHz uniform,total_mW,5.103984,7.637053,0.1359231
+cache64,isolated pre-layout 1MHz uniform,W_per_mm2,0.003494124,0.02484701,0.006628305
+cache64,isolated pre-layout 1MHz uniform,required_ns,335.9824,85.0966,49.45888
+cache64,isolated pre-layout 1MHz uniform,data_arrival_ns,335.5371,85.0422,49.34007
+cache64,isolated pre-layout 1MHz uniform,setup_proxy_MHz,2.976346,11.75135,20.21882
+cache64,isolated pre-layout 1MHz uniform,Startpoint,addr[6],addr[7],addr[7]
+cache64,isolated pre-layout 1MHz uniform,Endpoint,_161210_,_311428_,_337782_
+cache128,isolated pre-layout 1MHz uniform,cells,235717,377470,371685
+cache128,isolated pre-layout 1MHz uniform,MOS,3297906,3549706,NA
+cache128,isolated pre-layout 1MHz uniform,mm2,2.942536,0.6109922,0.04084768
+cache128,isolated pre-layout 1MHz uniform,dynamic_mW,12.08267,16.45481,0.2303322
+cache128,isolated pre-layout 1MHz uniform,leakage_mW,0.001088616,12.09909,0.0934669
+cache128,isolated pre-layout 1MHz uniform,total_mW,12.08376,28.5539,0.3237991
+cache128,isolated pre-layout 1MHz uniform,W_per_mm2,0.00410658,0.04673366,0.007926989
+cache128,isolated pre-layout 1MHz uniform,required_ns,722.6339,335.6217,111.2906
+cache128,isolated pre-layout 1MHz uniform,data_arrival_ns,722.2173,335.5439,111.172
+cache128,isolated pre-layout 1MHz uniform,setup_proxy_MHz,1.383827,2.979545,8.985483
+cache128,isolated pre-layout 1MHz uniform,Startpoint,addr[6],addr[6],addr[7]
+cache128,isolated pre-layout 1MHz uniform,Endpoint,_366384_,_715474_,_689338_
+muldiv,isolated pre-layout 1MHz uniform,cells,73427,81590,78915
+muldiv,isolated pre-layout 1MHz uniform,MOS,461739,455052,NA
+muldiv,isolated pre-layout 1MHz uniform,mm2,0.4109679,0.08222486,0.007091799
+muldiv,isolated pre-layout 1MHz uniform,dynamic_mW,0.205691,0.08602598,0.01065662
+muldiv,isolated pre-layout 1MHz uniform,leakage_mW,0.0001532533,1.85753,0.01340262
+muldiv,isolated pre-layout 1MHz uniform,total_mW,0.2058442,1.943556,0.02405924
+muldiv,isolated pre-layout 1MHz uniform,W_per_mm2,0.0005008766,0.02363709,0.003392544
+muldiv,isolated pre-layout 1MHz uniform,required_ns,390.8126,136.3466,154.749
+muldiv,isolated pre-layout 1MHz uniform,data_arrival_ns,390.8126,136.3466,154.749
+muldiv,isolated pre-layout 1MHz uniform,setup_proxy_MHz,2.558771,7.33425,6.462077
+muldiv,isolated pre-layout 1MHz uniform,Startpoint,a[63],b[0],word_op
+muldiv,isolated pre-layout 1MHz uniform,Endpoint,result[49],result[33],result[33]
+pmp,isolated pre-layout 1MHz uniform,cells,66352,69299,69507
+pmp,isolated pre-layout 1MHz uniform,MOS,421871,434770,NA
+pmp,isolated pre-layout 1MHz uniform,mm2,0.3719154,0.07670057,0.005537892
+pmp,isolated pre-layout 1MHz uniform,dynamic_mW,0.2517454,0.09111028,0.006640167
+pmp,isolated pre-layout 1MHz uniform,leakage_mW,0.0001353175,1.702304,0.008927475
+pmp,isolated pre-layout 1MHz uniform,total_mW,0.2518807,1.793414,0.01556764
+pmp,isolated pre-layout 1MHz uniform,W_per_mm2,0.0006772526,0.02338202,0.002811113
+pmp,isolated pre-layout 1MHz uniform,required_ns,13.0371,21.7,6.059875
+pmp,isolated pre-layout 1MHz uniform,data_arrival_ns,13.0372,21.7,6.059904
+pmp,isolated pre-layout 1MHz uniform,setup_proxy_MHz,76.70418,46.08295,165.0199
+pmp,isolated pre-layout 1MHz uniform,Startpoint,_131748_,_138525_,_138941_
+pmp,isolated pre-layout 1MHz uniform,Endpoint,ipmp,deny_data,ipmp
+machine,isolated pre-layout 1MHz uniform,cells,9016,9410,8023
+machine,isolated pre-layout 1MHz uniform,MOS,65386,70448,NA
+machine,isolated pre-layout 1MHz uniform,mm2,0.05731247,0.01239773,0.0008044952
+machine,isolated pre-layout 1MHz uniform,dynamic_mW,0.1061276,0.02370629,0.001794538
+machine,isolated pre-layout 1MHz uniform,leakage_mW,2.264455e-05,0.2558486,0.001630972
+machine,isolated pre-layout 1MHz uniform,total_mW,0.1061502,0.2795549,0.00342551
+machine,isolated pre-layout 1MHz uniform,W_per_mm2,0.001852131,0.02254888,0.004257962
+machine,isolated pre-layout 1MHz uniform,required_ns,21.6063,15.5922,3.856688
+machine,isolated pre-layout 1MHz uniform,data_arrival_ns,21.4694,15.5472,3.844394
+machine,isolated pre-layout 1MHz uniform,setup_proxy_MHz,46.2828,64.13463,259.2899
+machine,isolated pre-layout 1MHz uniform,Startpoint,trap,trap,ins[28]
+machine,isolated pre-layout 1MHz uniform,Endpoint,_16071_,_18164_,_15464_
+sv39,isolated pre-layout 1MHz uniform,cells,3061,4882,4373
+sv39,isolated pre-layout 1MHz uniform,MOS,37378,45590,NA
+sv39,isolated pre-layout 1MHz uniform,mm2,0.03320184,0.00777119,0.0004962303
+sv39,isolated pre-layout 1MHz uniform,dynamic_mW,0.08125848,0.02521106,0.001457204
+sv39,isolated pre-layout 1MHz uniform,leakage_mW,1.184891e-05,0.1473691,0.001058612
+sv39,isolated pre-layout 1MHz uniform,total_mW,0.08127034,0.1725802,0.002515816
+sv39,isolated pre-layout 1MHz uniform,W_per_mm2,0.002447766,0.02220769,0.005069856
+sv39,isolated pre-layout 1MHz uniform,required_ns,21.9555,27.1432,7.716125
+sv39,isolated pre-layout 1MHz uniform,data_arrival_ns,21.2011,27.0689,7.700538
+sv39,isolated pre-layout 1MHz uniform,setup_proxy_MHz,45.54667,36.84164,129.5987
+sv39,isolated pre-layout 1MHz uniform,Startpoint,va[12],flush,va[13]
+sv39,isolated pre-layout 1MHz uniform,Endpoint,_4465_,_8894_,_7998_
+execute,isolated pre-layout 1MHz uniform,cells,6248,6161,6009
+execute,isolated pre-layout 1MHz uniform,MOS,35445,35236,NA
+execute,isolated pre-layout 1MHz uniform,mm2,0.03182928,0.006325214,0.0004811837
+execute,isolated pre-layout 1MHz uniform,dynamic_mW,0.01612593,0.007350805,0.0005596424
+execute,isolated pre-layout 1MHz uniform,leakage_mW,1.189875e-05,0.1461866,0.0008219592
+execute,isolated pre-layout 1MHz uniform,total_mW,0.01613782,0.1535374,0.001381602
+execute,isolated pre-layout 1MHz uniform,W_per_mm2,0.0005070118,0.02427387,0.002871257
+execute,isolated pre-layout 1MHz uniform,required_ns,15.9066,5.2058,2.724938
+execute,isolated pre-layout 1MHz uniform,data_arrival_ns,15.9066,5.2058,2.724985
+execute,isolated pre-layout 1MHz uniform,setup_proxy_MHz,62.86699,192.0934,366.9809
+execute,isolated pre-layout 1MHz uniform,Startpoint,ins[23],ins[25],ins[5]
+execute,isolated pre-layout 1MHz uniform,Endpoint,result[37],result[47],result[23]
+decompress,isolated pre-layout 1MHz uniform,cells,462,515,426
+decompress,isolated pre-layout 1MHz uniform,MOS,2908,2930,NA
+decompress,isolated pre-layout 1MHz uniform,mm2,0.002539936,0.00052668,3.276126e-05
+decompress,isolated pre-layout 1MHz uniform,dynamic_mW,0.001418427,0.0004485542,2.52191e-05
+decompress,isolated pre-layout 1MHz uniform,leakage_mW,6.395799e-07,0.01149826,3.97541e-05
+decompress,isolated pre-layout 1MHz uniform,total_mW,0.001419066,0.01194682,6.497319e-05
+decompress,isolated pre-layout 1MHz uniform,W_per_mm2,0.0005587015,0.02268326,0.001983232
+decompress,isolated pre-layout 1MHz uniform,required_ns,2.0477,0.7003,0.3548125
+decompress,isolated pre-layout 1MHz uniform,data_arrival_ns,2.0477,0.7003,0.3548508
+decompress,isolated pre-layout 1MHz uniform,setup_proxy_MHz,488.3528,1427.959,2818.39
+decompress,isolated pre-layout 1MHz uniform,Startpoint,c[6],c[13],c[8]
+decompress,isolated pre-layout 1MHz uniform,Endpoint,ins[16],ins[29],ins[23]
+amo,isolated pre-layout 1MHz uniform,cells,2172,2240,2048
+amo,isolated pre-layout 1MHz uniform,MOS,11309,11530,NA
+amo,isolated pre-layout 1MHz uniform,mm2,0.01020103,0.00212933,0.0001505531
+amo,isolated pre-layout 1MHz uniform,dynamic_mW,0.005142847,0.002654336,0.0001459301
+amo,isolated pre-layout 1MHz uniform,leakage_mW,3.87623e-06,0.04861849,0.0002302857
+amo,isolated pre-layout 1MHz uniform,total_mW,0.005146724,0.05127283,0.0003762158
+amo,isolated pre-layout 1MHz uniform,W_per_mm2,0.0005045297,0.02407933,0.002498891
+amo,isolated pre-layout 1MHz uniform,required_ns,9.4846,5.3342,2.855812
+amo,isolated pre-layout 1MHz uniform,data_arrival_ns,9.4847,5.3342,2.855786
+amo,isolated pre-layout 1MHz uniform,setup_proxy_MHz,105.4341,187.4695,350.163
+amo,isolated pre-layout 1MHz uniform,Startpoint,word_op,word_op,operand[31]
+amo,isolated pre-layout 1MHz uniform,Endpoint,result[36],result[62],result[0]
+rank 1,isolated pre-layout,area,cache64,cache64,cache64
+rank 2,isolated pre-layout,area,muldiv,muldiv,muldiv
+rank 3,isolated pre-layout,area,pmp,pmp,pmp
+rank 4,isolated pre-layout,area,machine,machine,machine
+rank 5,isolated pre-layout,area,devices,devices,tile
+rank 6,isolated pre-layout,area,tile,tile,devices
+rank 7,isolated pre-layout,area,sv39,sv39,sv39
+rank 8,isolated pre-layout,area,execute,execute,execute
+rank 9,isolated pre-layout,area,fabric,fabric,fabric
+rank 10,isolated pre-layout,area,amo,amo,amo
+rank 1,isolated pre-layout,delay,muldiv,muldiv,muldiv
+rank 2,isolated pre-layout,delay,cache64,cache64,cache64
+rank 3,isolated pre-layout,delay,tile,fabric,fabric
+rank 4,isolated pre-layout,delay,fabric,sv39,tile
+rank 5,isolated pre-layout,delay,sv39,tile,sv39
+rank 6,isolated pre-layout,delay,machine,pmp,pmp
+rank 7,isolated pre-layout,delay,execute,machine,machine
+rank 8,isolated pre-layout,delay,pmp,amo,amo
+rank 9,isolated pre-layout,delay,amo,execute,execute
+rank 10,isolated pre-layout,delay,devices,devices,devices
+rank 1,isolated pre-layout,power,cache64,cache64,cache64
+rank 2,isolated pre-layout,power,pmp,muldiv,muldiv
+rank 3,isolated pre-layout,power,muldiv,pmp,pmp
+rank 4,isolated pre-layout,power,machine,machine,machine
+rank 5,isolated pre-layout,power,devices,tile,devices
+rank 6,isolated pre-layout,power,sv39,devices,sv39
+rank 7,isolated pre-layout,power,fabric,sv39,tile
+rank 8,isolated pre-layout,power,tile,fabric,fabric
+rank 9,isolated pre-layout,power,execute,execute,execute
+rank 10,isolated pre-layout,power,amo,amo,amo
+cores8,8x pre-layout uniform,cells,1332912,1453648,1426392
+cores8,8x pre-layout uniform,MOS,9311864,9497120,NA
+cores8,8x pre-layout uniform,mm2,8.27924,1.678511,0.1267434
+cores8,8x pre-layout uniform,dynamic_mW,8.817739,2.80955,0.2218599
+cores8,8x pre-layout uniform,leakage_mW,0.003072793,36.60861,0.2392392
+cores8,8x pre-layout uniform,total_mW,8.820808,39.41816,0.4610991
+cores8,8x pre-layout uniform,W_per_mm2,0.001065413,0.023484,0.003638054
+L1_all,replicated standard cells 1MHz uniform,cells,1863968,2777072,2986848
+L1_all,replicated standard cells 1MHz uniform,MOS,26353776,29099424,NA
+L1_all,replicated standard cells 1MHz uniform,mm2,23.37174,4.917808,0.3281034
+L1_all,replicated standard cells 1MHz uniform,dynamic_mW,81.65545,26.93461,1.423947
+L1_all,replicated standard cells 1MHz uniform,leakage_mW,0.008290898,95.25822,0.7508229
+L1_all,replicated standard cells 1MHz uniform,total_mW,81.66374,122.1928,2.17477
+L1_all,replicated standard cells 1MHz uniform,W_per_mm2,0.003494124,0.02484701,0.006628305
+L1_all,replicated standard cells 1MHz uniform,setup_MHz,NA,NA,NA
+L2_all,replicated standard cells 1MHz uniform,cells,3771472,6039520,5946960
+L2_all,replicated standard cells 1MHz uniform,MOS,52766496,56795296,NA
+L2_all,replicated standard cells 1MHz uniform,mm2,47.08057,9.775875,0.6535628
+L2_all,replicated standard cells 1MHz uniform,dynamic_mW,193.3228,263.277,3.685315
+L2_all,replicated standard cells 1MHz uniform,leakage_mW,0.01741786,193.5854,1.49547
+L2_all,replicated standard cells 1MHz uniform,total_mW,193.3402,456.8624,5.180786
+L2_all,replicated standard cells 1MHz uniform,W_per_mm2,0.00410658,0.04673366,0.007926989
+L2_all,replicated standard cells 1MHz uniform,setup_MHz,NA,NA,NA
+L3,replicated standard cells 1MHz uniform,cells,1885736,3019760,2973480
+L3,replicated standard cells 1MHz uniform,MOS,26383248,28397648,NA
+L3,replicated standard cells 1MHz uniform,mm2,23.54029,4.887937,0.3267814
+L3,replicated standard cells 1MHz uniform,dynamic_mW,96.66139,131.6385,1.842658
+L3,replicated standard cells 1MHz uniform,leakage_mW,0.008708928,96.79272,0.7477352
+L3,replicated standard cells 1MHz uniform,total_mW,96.67008,228.4312,2.590393
+L3,replicated standard cells 1MHz uniform,W_per_mm2,0.00410658,0.04673366,0.007926989
+L3,replicated standard cells 1MHz uniform,setup_MHz,NA,NA,NA
+caches,replicated standard cells 1MHz uniform,cells,7521176,11836352,11907288
+caches,replicated standard cells 1MHz uniform,MOS,105503520,114292368,NA
+caches,replicated standard cells 1MHz uniform,mm2,93.9926,19.58162,1.308448
+caches,replicated standard cells 1MHz uniform,dynamic_mW,371.6396,421.8501,6.95192
+caches,replicated standard cells 1MHz uniform,leakage_mW,0.03441768,385.6364,2.994028
+caches,replicated standard cells 1MHz uniform,total_mW,371.674,807.4864,9.945948
+caches,replicated standard cells 1MHz uniform,W_per_mm2,0.00395429,0.04123696,0.007601334
+caches,replicated standard cells 1MHz uniform,setup_MHz,NA,NA,NA
+tile_glue8_plus_fabric,replicated standard cells 1MHz uniform,cells,72389,68183,59317
+tile_glue8_plus_fabric,replicated standard cells 1MHz uniform,MOS,402947,384416,NA
+tile_glue8_plus_fabric,replicated standard cells 1MHz uniform,mm2,0.3603594,0.06961406,0.005022737
+tile_glue8_plus_fabric,replicated standard cells 1MHz uniform,dynamic_mW,0.2632352,0.2288157,0.009183061
+tile_glue8_plus_fabric,replicated standard cells 1MHz uniform,leakage_mW,0.0001226736,1.553222,0.007830379
+tile_glue8_plus_fabric,replicated standard cells 1MHz uniform,total_mW,0.2633579,1.782037,0.01701344
+tile_glue8_plus_fabric,replicated standard cells 1MHz uniform,W_per_mm2,0.0007308201,0.02559881,0.003387284
+tile_glue8_plus_fabric,replicated standard cells 1MHz uniform,setup_MHz,NA,NA,NA
+server_logic,replicated standard cells 1MHz uniform,cells,8931865,13363502,13398073
+server_logic,replicated standard cells 1MHz uniform,MOS,115267337,124224472,NA
+server_logic,replicated standard cells 1MHz uniform,mm2,102.6745,21.33835,1.440781
+server_logic,replicated standard cells 1MHz uniform,dynamic_mW,380.8047,424.9005,7.18432
+server_logic,replicated standard cells 1MHz uniform,leakage_mW,0.03762913,423.9764,3.242333
+server_logic,replicated standard cells 1MHz uniform,total_mW,380.8422,848.8769,10.42665
+server_logic,replicated standard cells 1MHz uniform,W_per_mm2,0.003709219,0.03978176,0.007236806
+server_logic,replicated standard cells 1MHz uniform,setup_MHz,NA,NA,NA
+server_logic,replicated standard cells 1MHz uniform,floorplan_mm2_at_0.35,293.3558,60.9667,4.116518
+server_logic,replicated standard cells 1MHz uniform,square_side_mm_at_0.35,17.12763,7.808118,2.02892
+server_logic,replicated standard cells 1MHz uniform,floorplan_mm2_at_0.55,186.681,38.79699,2.619602
+server_logic,replicated standard cells 1MHz uniform,square_side_mm_at_0.55,13.66312,6.228723,1.618518
+cores8,independent copies,system_clock_MHz,NA,NA,NA
+cores8,independent copies,system_critical_ns,NA,NA,NA
+cores8,RTL shared counters,WB_per_clock,1.876619,1.876619,1.876619
+cores8,shared counters x isolated setup proxy,MIPS,4.671146,13.11764,15.62834
+core,RTL stream,WB_per_clock,0.7163125,0.7163125,0.7163125
+core,stream IPC x isolated setup proxy,MIPS,1.782994,5.007053,5.965396
+core,one WB per hart per cycle x isolated setup proxy,MIPS,2.489128,6.99004,8.327925
+core,replicated standard cells 1MHz uniform,nJ_per_WB,1.539274,6.87866,0.08046403
+core,replicated standard cells 1MHz uniform,MIPS_per_W,649.657,145.3772,12427.91
+cores8,RTL stream,WB_per_clock,5.688638,5.688638,5.688638
+cores8,stream IPC x isolated setup proxy,MIPS,14.15975,39.76381,47.37455
+cores8,one WB per hart per cycle x isolated setup proxy,MIPS,19.91302,55.92032,66.6234
+cores8,replicated standard cells 1MHz uniform,nJ_per_WB,1.550601,6.929279,0.08105616
+cores8,replicated standard cells 1MHz uniform,MIPS_per_W,644.9112,144.3152,12337.13
+server_logic,replicated standard cells 1MHz uniform,nJ_per_WB,66.94788,149.2232,1.832891
+server_logic,replicated standard cells 1MHz uniform,MIPS_per_W,14.93699,6.70137,545.5862
+L1,compatible SRAM,mm2,NA,NA,NA
+L2,compatible SRAM,mm2,NA,NA,NA
+L3,compatible SRAM,mm2,NA,NA,NA
+core,unavailable,achievable_MHz,NA,NA,NA
+core,unavailable,full_load_mW,NA,NA,NA
+core,unavailable,silicon_idle_mW,NA,NA,NA
+cores8,unavailable,achievable_MHz,NA,NA,NA
+cores8,unavailable,full_load_mW,NA,NA,NA
+cores8,unavailable,silicon_idle_mW,NA,NA,NA
+caches,unavailable,measured_IPC,NA,NA,NA
+caches,unavailable,isolated_workload_nJ_per_WB,NA,NA,NA
+caches,unavailable,workload_MIPS_per_W,NA,NA,NA
+caches,unavailable,workload_MIPS,NA,NA,NA
+caches,unavailable,achievable_MHz,NA,NA,NA
+caches,unavailable,full_load_mW,NA,NA,NA
+caches,unavailable,silicon_idle_mW,NA,NA,NA
+tile_glue8_plus_fabric,unavailable,measured_IPC,NA,NA,NA
+tile_glue8_plus_fabric,unavailable,isolated_workload_nJ_per_WB,NA,NA,NA
+tile_glue8_plus_fabric,unavailable,workload_MIPS_per_W,NA,NA,NA
+tile_glue8_plus_fabric,unavailable,workload_MIPS,NA,NA,NA
+tile_glue8_plus_fabric,unavailable,achievable_MHz,NA,NA,NA
+tile_glue8_plus_fabric,unavailable,full_load_mW,NA,NA,NA
+tile_glue8_plus_fabric,unavailable,silicon_idle_mW,NA,NA,NA
+complete_SoC,unavailable,measured_IPC,NA,NA,NA
+complete_SoC,unavailable,isolated_workload_nJ_per_WB,NA,NA,NA
+complete_SoC,unavailable,workload_MIPS_per_W,NA,NA,NA
+complete_SoC,unavailable,workload_MIPS,NA,NA,NA
+complete_SoC,unavailable,achievable_MHz,NA,NA,NA
+complete_SoC,unavailable,full_load_mW,NA,NA,NA
+complete_SoC,unavailable,silicon_idle_mW,NA,NA,NA
+complete_SoC,unavailable,cells,NA,NA,NA
+complete_SoC,unavailable,MOS,NA,NA,NA
+complete_SoC,unavailable,mm2,NA,NA,NA
+complete_SoC,unavailable,dynamic_mW,NA,NA,NA
+complete_SoC,unavailable,leakage_mW,NA,NA,NA
+complete_SoC,unavailable,total_mW,NA,NA,NA
+complete_SoC,unavailable,die_side_mm,NA,NA,NA
+complete_SoC,unavailable,W_per_mm2,NA,NA,NA
+complete_SoC,unavailable,required_ns,NA,NA,NA
+complete_SoC,unavailable,nJ_per_WB,NA,NA,NA
+complete_SoC,unavailable,MIPS_per_W,NA,NA,NA
+complete_SoC,unavailable,MIPS,NA,NA,NA
+core,gate SAIF 1MHz idle,annotated_pins,574831,618358,655910
+core,gate SAIF 1MHz idle,unannotated_pins,997,997,997
+core,gate SAIF 1MHz idle,dynamic_mW,0.301625,0.04702113,0.00827786
+core,gate SAIF 1MHz idle,leakage_mW,0.0003989114,4.928236,0.01393155
+core,gate SAIF 1MHz idle,total_mW,0.3020239,4.975257,0.02220941
+core,gate SAIF 1MHz idle,W_per_mm2,0.0002918373,0.02371272,0.001401851
+cores8,8x gate SAIF 1MHz idle,dynamic_mW,2.413,0.3761691,0.06622288
+cores8,8x gate SAIF 1MHz idle,leakage_mW,0.003191291,39.42589,0.1114524
+cores8,8x gate SAIF 1MHz idle,total_mW,2.416191,39.80206,0.1776753
+cores8,8x gate SAIF 1MHz idle,W_per_mm2,0.0002918373,0.02371272,0.001401851
+core,gate SAIF 1MHz stream,annotated_pins,574831,618358,655910
+core,gate SAIF 1MHz stream,unannotated_pins,997,997,997
+core,gate SAIF 1MHz stream,dynamic_mW,0.4307948,0.08540806,0.01316887
+core,gate SAIF 1MHz stream,leakage_mW,0.0003977357,4.974051,0.01388386
+core,gate SAIF 1MHz stream,total_mW,0.4311925,5.059459,0.02705274
+core,gate SAIF 1MHz stream,W_per_mm2,0.0004166493,0.02411403,0.00170756
+core,gate SAIF 1MHz stream,nJ_per_WB,0.6019647,7.063239,0.03776688
+core,gate SAIF 1MHz stream,MIPS_per_W,1661.227,141.5781,26478.23
+core,gate SAIF 1MHz stream,MIPS_at_1MHz,0.7163086,0.7163086,0.7163086
+core,gate SAIF 1MHz stream,projected_MIPS_at_isolated_setup,1.782984,5.007026,5.965364
+cores8,8x gate SAIF 1MHz stream,dynamic_mW,3.446358,0.6832645,0.105351
+cores8,8x gate SAIF 1MHz stream,leakage_mW,0.003181886,39.79241,0.1110709
+cores8,8x gate SAIF 1MHz stream,total_mW,3.44954,40.47567,0.2164219
+cores8,8x gate SAIF 1MHz stream,W_per_mm2,0.0004166493,0.02411403,0.00170756
+cores8,8x gate SAIF 1MHz stream,nJ_per_WB,0.6063912,7.115178,0.03804459
+cores8,8x gate SAIF 1MHz stream,MIPS_per_W,1649.1,140.5446,26284.94
+cores8,8x gate SAIF 1MHz stream,MIPS_at_1MHz,5.688638,5.688638,5.688638
+cores8,8x gate SAIF 1MHz stream,projected_MIPS_at_isolated_setup,14.15975,39.76381,47.37455
+core,gate SAIF 1MHz load,annotated_pins,574831,618358,655910
+core,gate SAIF 1MHz load,unannotated_pins,997,997,997
+core,gate SAIF 1MHz load,dynamic_mW,0.9106954,0.2423954,0.03446169
+core,gate SAIF 1MHz load,leakage_mW,0.0003900417,4.786519,0.01352014
+core,gate SAIF 1MHz load,total_mW,0.9110855,5.028914,0.04798183
+core,gate SAIF 1MHz load,W_per_mm2,0.0008803566,0.02396845,0.003028598
+core,gate SAIF 1MHz load,nJ_per_WB,0.9366983,5.170289,0.04933072
+core,gate SAIF 1MHz load,MIPS_per_W,1067.58,193.4128,20271.35
+core,gate SAIF 1MHz load,MIPS_at_1MHz,0.9726562,0.9726562,0.9726562
+core,gate SAIF 1MHz load,projected_MIPS_at_isolated_setup,2.421066,6.798906,8.100208
+cores8,8x gate SAIF 1MHz load,dynamic_mW,7.285563,1.939163,0.2756935
+cores8,8x gate SAIF 1MHz load,leakage_mW,0.003120334,38.29215,0.1081611
+cores8,8x gate SAIF 1MHz load,total_mW,7.288684,40.23131,0.3838546
+cores8,8x gate SAIF 1MHz load,W_per_mm2,0.0008803566,0.02396845,0.003028598
+cores8,8x gate SAIF 1MHz load,nJ_per_WB,0.9366983,5.170289,0.04933072
+cores8,8x gate SAIF 1MHz load,MIPS_per_W,1067.58,193.4128,20271.35
+cores8,8x gate SAIF 1MHz load,MIPS_at_1MHz,7.78125,7.78125,7.78125
+cores8,8x gate SAIF 1MHz load,projected_MIPS_at_isolated_setup,19.36853,54.39125,64.80166
+core,CTS with placement RC stream 1MHz,square_side_um,1723.56,778.255,216.757
+core,CTS with placement RC stream 1MHz,dynamic_mW,0.8339061,0.1247941,0.02713934
+core,CTS with placement RC stream 1MHz,leakage_mW,0.0004460671,5.328042,0.01807467
+core,CTS with placement RC stream 1MHz,total_mW,0.8343522,5.452836,0.04521401
+core,CTS with placement RC stream 1MHz,clock_group_mW,0.2859302,0.08284026,0.01261042
+core,CTS with placement RC stream 1MHz,nJ_per_WB,1.164794,7.612412,0.06312085
+core,CTS with placement RC stream 1MHz,MIPS_per_W,858.5207,131.3644,15842.62
+L1,FakeRAM LEF data only,mm2,NA,0.6202086,0.0497952
+L2,FakeRAM LEF data only,mm2,NA,0.8076867,0.044688
+L3,FakeRAM LEF data only,mm2,NA,0.2624973,0.022344
+devices,placed CTS,clock_buffers,81,81,81
+devices,placed CTS,area_um2,45848,8901,608
+devices,placed CTS,required_ns,10.49701,2.2627,1.3965
+devices,placed CTS,setup_proxy_MHz,95.26522,441.9499,716.0759
+devices,global routing,required_ns,10.62915,2.27698,1.4285
+devices,global routing,setup_proxy_MHz,94.0809,439.1782,700.035
+devices,placed CTS,clock_group_mW,0.03094599,NA,0.0009231402
+devices,global routing,clock_group_mW,0.03124106,NA,0.000940961
+devices,placed CTS,floorplan_width_um,351.785,160.77,44.265
+devices,placed CTS,floorplan_height_um,351.785,160.77,44.265
+devices,detailed routing,wire_um,217963,95319,25213
+devices,detailed routing,vias,44430,46604,59528
+devices,placed CTS,vectorless_mW,0.06667123,NA,0.002400789
+devices,global routing,vectorless_mW,0.06702285,NA,0.002418945
+devices,detailed routing,last_violations,16,0,0
+core,placed CTS,clock_buffers,791,555,671
+core,placed CTS,area_um2,1140200,218114,17666
+core,placed CTS,required_ns,358.4986,57.46545,58.204
+core,placed CTS,setup_proxy_MHz,2.789411,17.40176,17.18095
+core,placed CTS,stream_proxy_MIPS,1.99809,12.4651,12.30693
+core,placed CTS,load_proxy_MIPS,2.713138,16.92593,16.71116
+cores8,placed CTS core clock projection,stream_proxy_MIPS,15.86795,98.99232,97.7362
+core,global routing,required_ns,362.9657,57.65308,60.00662
+core,global routing,setup_proxy_MHz,2.755081,17.34513,16.66483
+core,global routing,stream_proxy_MIPS,1.973499,12.42453,11.93722
+core,global routing,load_proxy_MIPS,2.679747,16.87085,16.20915
+cores8,global routing core clock projection,stream_proxy_MIPS,15.67266,98.67015,94.80016
+core,placed CTS,clock_group_mW,0.2859302,NA,NA
+core,global routing,clock_group_mW,0.2853439,NA,NA
+core,placed CTS,floorplan_width_um,1723.56,778.255,216.757
+core,placed CTS,floorplan_height_um,1723.56,778.255,216.757
+core,post global route,launch,_322306_,_359538_,_352518_
+core,post global route,capture,_321545_,_358777_,_351753_
+devices,detailed route RCX,required_ns,NA,2.30542,1.404
+devices,detailed route RCX,setup_proxy_MHz,NA,433.7604,712.2507
+devices,detailed route RCX,clock_group_mW,NA,NA,0.0009104592
+devices,detailed route RCX,vectorless_mW,NA,NA,0.00238566

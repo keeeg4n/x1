@@ -1,0 +1,6 @@
+fef40f6ab4ba237328178f02afbb30e4053b548b637f25384ff399ed3e5551e0  .tools/usr/lib/riscv64-linux-gnu/opensbi/generic/fw_jump.bin
+e8306b59b8a17cb37999daf3d7f81f4027d95656edbdf2496dc7c3c599d9ccd5  .tools/server/linux-source-6.12/arch/riscv/boot/Image
+004367f5da4e6a46740967df3d092be4dcccac982fdd3d9ac5203ed52407ea80  build/qual/linux.dtb
+f3c7aae1e4dc660d80287e4fe7d367dd498ae8a338b80ff13b0b8b81e3a94f4e  build/server/reset.bin
+712e4766e530fa12c72485f7861e3606199ce8311174f37b84547e18552f7d03  build/server/root.cpio
+7eb5dfdcc6593ed91d0d46aec95f1e79a7a337c650011185ffede32c7c3fbb99  build/server/root/bin/busybox

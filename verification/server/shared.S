@@ -1,3 +1,6 @@
+#ifndef X1_TRIPS
+#define X1_TRIPS 64
+#endif
 .section .text
 .global _start
 _start:
@@ -25,7 +28,7 @@ leader:
 work:
     addi s2,s0,64
     addi s3,s0,128
-    li t0,64
+    li t0,X1_TRIPS
     li t3,1
     li t5,4096
     add t5,s0,t5
@@ -45,7 +48,7 @@ work:
     li t2,HARTS
 4:  ld t1,0(s4)
     bne t1,t2,4b
-    li t2,HARTS*64
+    li t2,HARTS*X1_TRIPS
     ld t1,0(s2)
     bne t1,t2,fail
     ld t1,0(s3)

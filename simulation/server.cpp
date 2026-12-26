@@ -1,5 +1,8 @@
 #include "Vserver.h"
 #include "memory.hpp"
+#ifdef X1_QUAL
+#include "Vserver___024root.h"
+#endif
 #include <poll.h>
 #include <unistd.h>
 constexpr unsigned n=X1_COUNT;
@@ -26,6 +29,9 @@ int main(int argc,char **argv) {
         m.image("build/server/root.cpio",0x83000000,0x1000000);
     }
     Vserver s;
+#ifdef X1_QUAL
+    u64 reads=0,writes=0,contended=0,busy=0,waiting=0,hazards=0;
+#endif
     const char *seed=getenv("X1_LATENCY_SEED");
     uint32_t state=seed ? std::stoul(seed) : 0;
     auto wait_cycles=[&]() -> unsigned {
@@ -75,6 +81,13 @@ int main(int argc,char **argv) {
         }
         s.mem_ready=s.mem_error=0;
         s.eval();
+#ifdef X1_QUAL
+        if(!s.reset){
+            unsigned requests=s.rootp->server__DOT__valid;
+            contended += (requests & (requests-1)) != 0;
+            busy += s.mem_valid;
+        }
+#endif
         if(held && (!s.mem_valid || held_addr!=s.mem_addr || held_write!=s.mem_write ||
                     (held_write && (held_data!=s.mem_wdata || held_sel!=s.mem_sel))))
             throw std::runtime_error("external transfer changed while stalled");
@@ -84,6 +97,12 @@ int main(int argc,char **argv) {
         if(s.mem_valid && !delay){
             u64 a=s.mem_addr & ~63ULL;
             bool ram=m.inside(a),rom=a>=4096 && a<8192 && !s.mem_write;
+#ifdef X1_QUAL
+            if(ram){
+                if(s.mem_write) writes+=__builtin_popcount(s.mem_sel);
+                else reads+=64;
+            }
+#endif
             s.mem_error=!(ram||rom);
             s.mem_ready=1;
             if(!s.mem_error && !s.mem_write)
@@ -94,6 +113,25 @@ int main(int argc,char **argv) {
                     m.ram[(s.mem_addr&~7ULL)-base+j]=s.mem_wdata>>(8*j);
             delay=wait_cycles();
         } else if(s.mem_valid) delay--;
+#ifdef X1_QUAL
+        // The generated root has a separate CPU hierarchy for each hart.
+#define CPU_SIGNAL(i,signal) s.rootp->server__DOT__harts__BRA__##i##__KET____DOT__hart__DOT__cpu__DOT__##signal
+#define SAMPLE_HART(i) do { waiting+=CPU_SIGNAL(i,waiting); hazards+=CPU_SIGNAL(i,hazard); } while(0)
+        if(!s.reset){
+            SAMPLE_HART(0);
+#if X1_COUNT >= 2
+            SAMPLE_HART(1);
+#endif
+#if X1_COUNT >= 4
+            SAMPLE_HART(2); SAMPLE_HART(3);
+#endif
+#if X1_COUNT == 8
+            SAMPLE_HART(4); SAMPLE_HART(5); SAMPLE_HART(6); SAMPLE_HART(7);
+#endif
+        }
+#undef SAMPLE_HART
+#undef CPU_SIGNAL
+#endif
         s.clk=1;
         s.eval();
         if(!sample && !s.tx){sample=cycle+12;bit=byte=0;}
@@ -104,6 +142,9 @@ int main(int argc,char **argv) {
                 sample=0;
                 putchar(byte); fflush(stdout);
                 serial+=char(byte);
+#ifdef X1_QUAL
+                if(byte=='\n') fprintf(stderr,"line_end=%lu\n",cycle+1);
+#endif
                 if(!send && serial.find("x1# ")!=std::string::npos) send=cycle+10000;
                 if(stop && serial.find(stop)!=std::string::npos){passed=true;break;}
             }
@@ -116,5 +157,10 @@ int main(int argc,char **argv) {
         printf("hart=%d retired=%lu stalls=%lu I=%lu/%lu D=%lu/%lu L2=%lu/%lu\n",
             i,get(s.retired,i),get(s.stalls,i),get(s.ih,i),get(s.im,i),
             get(s.dh,i),get(s.dm,i),get(s.lh,i),get(s.lm,i));
+#ifdef X1_QUAL
+    printf("waiting=%lu hazards=%lu\n",waiting,hazards);
+    printf("read_bytes=%lu write_bytes=%lu contended=%lu busy=%lu\n",
+           reads,writes,contended,busy);
+#endif
     return !passed;
 }

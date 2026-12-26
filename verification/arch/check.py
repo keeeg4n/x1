@@ -8,19 +8,36 @@ out = Path("build/arch")
 out.mkdir(parents=True, exist_ok=True)
 base = Path(".tools/tests/isa")
 cross = "riscv64-unknown-elf-"
+architectural = {
+    "act": ("I", 50, "rv64i_zicsr_zifencei"),
+    "act-m": ("M", 13, "rv64im_zicsr_zifencei"),
+    "act-a": ("A", 18, "rv64ima_zicsr_zifencei"),
+    "act-c": ("C", 32, "rv64imac_zicsr_zifencei"),
+    "act-fence": ("Zifencei", 1, "rv64i_zicsr_zifencei"),
+}
+integer = {"i": "rv64i_zifencei", "m": "rv64im", "a": "rv64ima",
+           "c": "rv64imac", "mixed": "rv64imac"}
 for group in sys.argv[1:] or ["i"]:
     fp = group in ("f", "d", "random-fp")
     out = Path("build/fp" if fp else "build/arch")
-    act = group == "act"
-    suite = Path(".tools/act/riscv-test-suite")
-    isa = "rv64imafdc_zicsr" if fp else {"act": "rv64i_zicsr_zifencei", "i": "rv64i_zifencei", "m": "rv64im", "a": "rv64ima", "c": "rv64imac"}[group]
-    sources = sorted((base / ("rv64u" + group)).glob("*.S"))
-    if group == "random-fp":
-        sources = [out / "random-fp.S"]
+    act = group in architectural
     if act:
-        sources = sorted((suite/"rv64i_m/I/src").glob("*.S"))
-        if len(sources) != 50:
-            sys.exit("Incomplete architectural tests. Run make spike")
+        root = Path(".tools/act" if group == "act" else "build/qual/act")
+        suite = root / "riscv-test-suite"
+        extension, expected, isa = architectural[group]
+        sources = sorted((suite/"rv64i_m"/extension/"src").glob("*.S"))
+        if group == "act-c":
+            # Exclude Zcb and the test requiring a machine trap handler.
+            sources = [src for src in sources if 'RVTEST_ISA("RV64IC")' in src.read_text()]
+        if len(sources) != expected:
+            sys.exit(f"{group}: expected {expected} programs under {suite}")
+    else:
+        isa = "rv64imafdc_zicsr" if fp else integer[group]
+        sources = sorted((base / ("rv64u" + group)).glob("*.S"))
+        if group == "mixed":
+            sources = [out / f"mixed-{seed}.S" for seed in (17, 983, 2026)]
+        if group == "random-fp":
+            sources = [out / "random-fp.S"]
     if not sources:
         sys.exit("Missing upstream sources. Run make spike")
     count = total = 0
@@ -46,7 +63,8 @@ for group in sys.argv[1:] or ["i"]:
                 offset = int(found[1],16)-0x80000000
                 assert 0 <= offset < 2097152 and offset%16==0
                 args.append(f"+{arg}={offset//8}")
-        rtl = sp.run(["vvp", out/("act-run" if act else "run"), *args], stdout=sp.PIPE, text=True, timeout=15)
+        runner = "compressed-run" if group == "act-c" else "act-run" if act else "run"
+        rtl = sp.run(["vvp", out/runner, *args], stdout=sp.PIPE, text=True, timeout=15)
         if rtl.returncode:
             sys.exit(f"{src}: {rtl.stdout[-400:]}")
         got = []

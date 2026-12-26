@@ -1,0 +1,47 @@
+OpenSTA 2.0.17 GITDIR-NOT Copyright (c) 2019, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details.
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+Startpoint: reset (input port clocked by cpu)
+Endpoint: _09598_ (rising edge-triggered flip-flop clocked by cpu)
+Path Group: cpu
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock cpu (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 v input external delay
+   0.0000    0.0000 v reset (in)
+1008.7726 1008.7726 ^ _05283_/Y (INVx1_ASAP7_75t_R)
+ 327.5645 1336.3372 v _06641_/Y (NAND2xp33_ASAP7_75t_R)
+  67.4453 1403.7825 ^ _06642_/Y (NAND2xp33_ASAP7_75t_R)
+  23.2498 1427.0322 v _06643_/Y (OAI21xp33_ASAP7_75t_R)
+   0.0000 1427.0322 v _09598_/D (DFFHQNx1_ASAP7_75t_R)
+          1427.0322   data arrival time
+
+100000.0000 100000.0000   clock cpu (rise edge)
+   0.0000 100000.0000   clock network delay (ideal)
+   0.0000 100000.0000   clock reconvergence pessimism
+          100000.0000 ^ _09598_/CLK (DFFHQNx1_ASAP7_75t_R)
+ -18.6157 99981.3828   library setup time
+          99981.3828   data required time
+-------------------------------------------------------------
+          99981.3828   data required time
+          -1427.0322   data arrival time
+-------------------------------------------------------------
+          98554.3516   slack (MET)
+
+
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power
+----------------------------------------------------------------
+Sequential             1.02e-05   4.38e-07   7.39e-07   1.14e-05  77.1%
+Combinational          1.83e-06   1.06e-06   4.97e-07   3.39e-06  22.9%
+Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  1.21e-05   1.50e-06   1.24e-06   1.48e-05 100.0%
+                          81.5%      10.1%       8.3%

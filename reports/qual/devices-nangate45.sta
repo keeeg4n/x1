@@ -1,0 +1,76 @@
+OpenSTA 2.0.17 GITDIR-NOT Copyright (c) 2019, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details.
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+Startpoint: _9451_ (rising edge-triggered flip-flop clocked by cpu)
+Endpoint: _9400_ (rising edge-triggered flip-flop clocked by cpu)
+Path Group: cpu
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock cpu (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 ^ _9451_/CK (DFF_X1)
+   0.1955    0.1955 ^ _9451_/Q (DFF_X1)
+   0.0992    0.2947 ^ _5557_/ZN (AND4_X1)
+   0.0766    0.3713 ^ _5559_/ZN (AND4_X1)
+   0.0791    0.4504 ^ _5561_/ZN (AND4_X1)
+   0.0498    0.5001 v _5564_/ZN (NAND4_X1)
+   0.1365    0.6366 v _5567_/ZN (OR4_X1)
+   0.0663    0.7029 ^ _5568_/ZN (NOR2_X1)
+   0.0726    0.7755 ^ _5571_/ZN (AND4_X1)
+   0.0737    0.8492 ^ _5573_/ZN (AND4_X1)
+   0.0847    0.9339 ^ _5575_/ZN (AND4_X1)
+   0.0772    1.0111 ^ _5577_/ZN (AND4_X1)
+   0.0324    1.0435 v _5579_/ZN (NAND3_X1)
+   0.0764    1.1199 ^ _5580_/ZN (NOR2_X1)
+   0.0838    1.2036 ^ _5583_/ZN (AND4_X1)
+   0.0774    1.2811 ^ _5586_/ZN (AND4_X1)
+   0.0326    1.3136 v _5588_/ZN (NAND3_X1)
+   0.0749    1.3885 ^ _5589_/ZN (NOR2_X1)
+   0.0797    1.4682 ^ _5592_/ZN (AND4_X1)
+   0.0326    1.5009 v _5594_/ZN (NAND3_X1)
+   0.0682    1.5690 ^ _5595_/ZN (NOR2_X1)
+   0.0351    1.6041 v _5597_/ZN (NAND3_X1)
+   0.0684    1.6725 ^ _5598_/ZN (NOR2_X1)
+   0.0351    1.7076 v _5600_/ZN (NAND3_X1)
+   0.0679    1.7755 ^ _5601_/ZN (NOR2_X1)
+   0.0351    1.8106 v _5603_/ZN (NAND3_X1)
+   0.0669    1.8775 ^ _5604_/ZN (NOR2_X1)
+   0.0351    1.9125 v _5616_/ZN (NAND3_X1)
+   0.0683    1.9808 ^ _5622_/ZN (NOR2_X1)
+   0.0351    2.0159 v _5634_/ZN (NAND3_X1)
+   0.0556    2.0715 ^ _5640_/ZN (NOR2_X1)
+   0.0206    2.0921 v _5646_/ZN (NAND2_X1)
+   0.0635    2.1556 v _5652_/Z (XOR2_X1)
+   0.0647    2.2203 v _5654_/Z (MUX2_X1)
+   0.0251    2.2454 ^ _5656_/ZN (AOI21_X1)
+   0.0000    2.2454 ^ _9400_/D (DFF_X1)
+             2.2454   data arrival time
+
+ 100.0000  100.0000   clock cpu (rise edge)
+   0.0000  100.0000   clock network delay (ideal)
+   0.0000  100.0000   clock reconvergence pessimism
+           100.0000 ^ _9400_/CK (DFF_X1)
+  -0.0348   99.9652   library setup time
+            99.9652   data required time
+-------------------------------------------------------------
+            99.9652   data required time
+            -2.2454   data arrival time
+-------------------------------------------------------------
+            97.7198   slack (MET)
+
+
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power
+----------------------------------------------------------------
+Sequential             7.34e-05   5.83e-06   6.36e-05   1.43e-04  47.9%
+Combinational          3.09e-05   1.01e-05   1.15e-04   1.56e-04  52.1%
+Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  1.04e-04   1.60e-05   1.78e-04   2.98e-04 100.0%
+                          34.9%       5.3%      59.7%

@@ -1,0 +1,25 @@
+bash scripts/clockgate-study.sh
+Warning: Replacing memory \region with list of registers. See rtl/core/pmp.sv:40
+Warning: Replacing memory \cfg with list of registers. See rtl/core/pmp.sv:39
+sky130hd
+-- Running command `read_verilog -sv rtl/core/*.sv; chparam -set SERVER 1 -set RESET_PC 4096 -set PRIV 1 -set EXT 1 -set C 1 core; synth -top core -run :fine; memory_map; opt -full; techmap; opt -full; flatten; opt_clean; clockgate -liberty build/qual/orfs/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib -min_net_size 16; stat' --
+Converted 0 switches.
+Selected rising edge ICG \sky130_fd_sc_hd__dlclkp_1 from Liberty file
+Converted 6979 FFs.
+     sky130_fd_sc_hd__dlclkp_1      94
+Warning: Replacing memory \region with list of registers. See rtl/core/pmp.sv:40
+Warning: Replacing memory \cfg with list of registers. See rtl/core/pmp.sv:39
+nangate45
+-- Running command `read_verilog -sv rtl/core/*.sv; chparam -set SERVER 1 -set RESET_PC 4096 -set PRIV 1 -set EXT 1 -set C 1 core; synth -top core -run :fine; memory_map; opt -full; techmap; opt -full; flatten; opt_clean; clockgate -liberty build/qual/orfs/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib -min_net_size 16; stat' --
+Converted 0 switches.
+Selected rising edge ICG \CLKGATE_X1 from Liberty file
+Converted 6979 FFs.
+     CLKGATE_X1                     94
+Warning: Replacing memory \region with list of registers. See rtl/core/pmp.sv:40
+Warning: Replacing memory \cfg with list of registers. See rtl/core/pmp.sv:39
+asap7
+-- Running command `read_verilog -sv rtl/core/*.sv; chparam -set SERVER 1 -set RESET_PC 4096 -set PRIV 1 -set EXT 1 -set C 1 core; synth -top core -run :fine; memory_map; opt -full; techmap; opt -full; flatten; opt_clean; clockgate -liberty build/qual/asap7.lib -min_net_size 16; stat' --
+Converted 0 switches.
+Selected rising edge ICG \ICGx1_ASAP7_75t_R from Liberty file
+Converted 6979 FFs.
+     ICGx1_ASAP7_75t_R              94

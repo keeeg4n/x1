@@ -1,3 +1,15 @@
+# v0.5.0 optimization gates
+
+- [x] Tag the v0.4.0 baseline at `2d07219`. Record arithmetic-only, cache and control measurements in the [optimization study](reports/v5/README.md).
+- [x] Validate staged RV64M against Spike, blocking handshake and flush tests. Verify synchronous storage, XC7 block RAM inference, PMP equivalence and both server boot sizes.
+- [x] Repeat three-library maps, gate activity, core global routing, 100 MHz min/max checks and peripheral routing. Evaluate integrated gating candidates separately.
+
+## Next verification and implementation work
+
+- [ ] Resolve the 16 SKY130 peripheral violations and confirm extraction, DRC and LVS. Recheck setup and hold across corners before claiming a closed clock.
+- [ ] Address measured IPC losses on multiplication and changed cache sets. Preserve the current cycle and workload data for subsequent comparisons.
+- [ ] Bind characterized SRAM and constrain real translation ports. Repair hold, measure full hierarchy timing, close clock and power distribution, and verify wake-up and DFT before enabling clock gating.
+
 # v0.4.0 qualification gates
 
 - [x] Preserve v0.3.0 and repeat verify-all. Extend Spike traces and signature comparisons, seeded SMP stress and RAM edge tests.

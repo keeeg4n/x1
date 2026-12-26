@@ -14,12 +14,12 @@ module sv39 #(parameter FETCH=0)(
     output [63:0] pa
 );
     reg [7:0] present;
-    reg [42:0] tags[0:7];
+    reg [39:0] tags[0:7];
     reg [35:0] pages[0:7];
     reg [7:0] flags[0:7];
     wire [2:0] slot = va[14:12];
     wire [42:0] tag = {satp[59:44],va[38:12]};
-    wire hit = present[slot] && tags[slot]==tag;
+    wire hit = present[slot] && tags[slot]==tag[42:3]; // slot already selects VPN[2:0]
     wire translate = valid && mode!=3 && satp[63:60]==8;
     wire canonical = va[63:39]=={25{va[38]}};
     reg [1:0] depth;
@@ -58,7 +58,7 @@ module sv39 #(parameter FETCH=0)(
             depth <= 0;
             if(walk && !access_fault && !page_fault) begin
                 present[slot] <= 1;
-                tags[slot] <= tag;
+                tags[slot] <= tag[42:3];
                 flags[slot] <= pte[7:0];
                 pages[slot] <= ppn;
             end

@@ -27,6 +27,16 @@ __pycache__/
 *.dtb
 *.bit
 *.gds
+*.gds.gz
+*.oas
+*.odb
+*.lib
+*.lib.gz
+*.lef
+*.tlef
+*.cdl
+*.def
+*.fsdb
 *.spef
 *.sdf
 *.log

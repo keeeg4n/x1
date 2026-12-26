@@ -43,16 +43,16 @@ module fabric #(parameter N=1,L3_LINES=1024,CACHE=1,DIV=8)(
     wire io_done,io_err;
     devices #(N,DIV) io(clk,reset,rx,tx,active && mmio,mem_write,mem_addr,
         mem_wdata,mem_sel,io_data,io_done,io_err,ticks,timer_irq,software_irq);
-    wire hit;
+    wire hit,lookup_ready;
     wire [511:0] line;
     wire cached=hit && !mem_write && !mmio;
-    assign mem_valid=active && !mmio && !cached;
-    wire ok=active && (mmio ? io_done : cached || (mem_ready && !mem_error));
-    wire bad=active && (mmio ? io_err : !cached && mem_error);
+    assign mem_valid=active && !mmio && !cached && (mem_write || lookup_ready);
+    wire ok=active && (mmio ? io_done : cached || (mem_valid && mem_ready && !mem_error));
+    wire bad=active && (mmio ? io_err : mem_valid && mem_error);
     assign snoop=mem_addr;
     assign invalidate=ok && mem_write && !mmio;
     line_cache #(L3_LINES,CACHE) llc(clk,reset,mem_addr,ok && !mmio && !mem_write,
-        mem_valid && ok && !mem_write,mem_line,invalidate,snoop,hit,line,l3hits,l3misses);
+        mem_valid && ok && !mem_write,mem_line,invalidate,snoop,hit,line,l3hits,l3misses,lookup_ready);
     assign response=mmio ? {8{io_data}} : cached ? line : mem_line;
     wire match=valid[choice] && current==mem_addr && write[choice]==mem_write &&
                lock[choice]==atomic;

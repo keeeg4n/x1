@@ -1,0 +1,14 @@
+[INFO CTS-0028]  Total number of sinks: 7361.
+[INFO CTS-0018]     Created 1103 clock buffers.
+Design area 13796 um^2 40% utilization.
+Startpoint: _256494_ (rising edge-triggered flip-flop clocked by cpu)
+Endpoint: _255582_ (rising edge-triggered flip-flop clocked by cpu)
+           994684.12500   slack (MET)
+[WARNING STA-2402] power activity propagation through registers did not converge after 50 passes.
+Clock                1.340027e-05 5.242812e-06 2.009835e-06 2.065292e-05  47.0%
+Total                2.277887e-05 6.609765e-06 1.455634e-05 4.394498e-05 100.0%
+Startpoint: _256494_ (rising edge-triggered flip-flop clocked by cpu)
+Endpoint: _255582_ (rising edge-triggered flip-flop clocked by cpu)
+           994552.37500   slack (MET)
+Clock                1.343282e-05 5.437492e-06 2.009835e-06 2.088015e-05  47.2%
+Total                2.279803e-05 6.846751e-06 1.455634e-05 4.420112e-05 100.0%

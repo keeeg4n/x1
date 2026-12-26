@@ -1,0 +1,144 @@
+[WARNING STA-1212] build/qual/asap7.lib line 865759, timing group from output port.
+[WARNING STA-1212] build/qual/asap7.lib line 865792, timing group from output port.
+[WARNING STA-1212] build/qual/asap7.lib line 865825, timing group from output port.
+[WARNING STA-1212] build/qual/asap7.lib line 865858, timing group from output port.
+[WARNING STA-1212] build/qual/asap7.lib line 865891, timing group from output port.
+[WARNING STA-1212] build/qual/asap7.lib line 865924, timing group from output port.
+[WARNING STA-1212] build/qual/asap7.lib line 865957, timing group from output port.
+[WARNING STA-1212] build/qual/asap7.lib line 867353, timing group from output port.
+[WARNING STA-1212] build/qual/asap7.lib line 867386, timing group from output port.
+[WARNING STA-1212] build/qual/asap7.lib line 867419, timing group from output port.
+Startpoint: _256494_ (rising edge-triggered flip-flop clocked by cpu)
+Endpoint: _255582_ (rising edge-triggered flip-flop clocked by cpu)
+Path Group: cpu
+Path Type: max
+
+     Delay       Time   Description
+---------------------------------------------------------------
+   0.00000    0.00000   clock cpu (rise edge)
+ 272.06625  272.06625   clock network delay (propagated)
+   0.00000  272.06625 ^ _256494_/CLK (DFFHQNx1_ASAP7_75t_R)
+  49.32985  321.39612 ^ _256494_/QN (DFFHQNx1_ASAP7_75t_R)
+  72.63165  394.02777 ^ fanout10067/Y (HB3xp67_ASAP7_75t_R)
+  47.46378  441.49155 ^ wire10071/Y (BUFx5_ASAP7_75t_R)
+  99.32352  540.81506 ^ fanout10058/Y (HB3xp67_ASAP7_75t_R)
+  47.51577  588.33081 ^ wire10059/Y (BUFx3_ASAP7_75t_R)
+  25.25519  613.58600 v _132742_/Y (INVx1_ASAP7_75t_R)
+  60.82867  674.41467 v fanout8732/Y (HB3xp67_ASAP7_75t_R)
+  90.87820  765.29291 v fanout8729/Y (HB3xp67_ASAP7_75t_R)
+  90.35622  855.64911 v fanout8725/Y (HB3xp67_ASAP7_75t_R)
+ 101.79790  957.44702 v fanout8720/Y (HB3xp67_ASAP7_75t_R)
+  52.72116 1010.16815 v wire8724/Y (BUFx3_ASAP7_75t_R)
+  36.74894 1046.91711 v wire8723/Y (BUFx3_ASAP7_75t_R)
+  25.74574 1072.66284 ^ _134494_/Y (NAND2xp33_ASAP7_75t_R)
+  28.55127 1101.21411 v _134496_/Y (NAND5xp2_ASAP7_75t_R)
+  66.63836 1167.85254 ^ _134515_/Y (NOR4xp25_ASAP7_75t_R)
+  95.71510 1263.56763 ^ _134553_/Y (AND3x1_ASAP7_75t_R)
+  38.47378 1302.04138 v _134554_/Y (OAI21xp33_ASAP7_75t_R)
+  87.76968 1389.81104 v fanout7172/Y (HB3xp67_ASAP7_75t_R)
+ 109.43868 1499.24976 v fanout7167/Y (HB3xp67_ASAP7_75t_R)
+  53.74290 1552.99268 v load_slew7169/Y (BUFx2_ASAP7_75t_R)
+  67.15540 1620.14807 ^ _156083_/Y (A2O1A1Ixp33_ASAP7_75t_R)
+  44.06509 1664.21313 v _156084_/Y (OAI31xp33_ASAP7_75t_R)
+  69.13814 1733.35120 ^ _156100_/Y (A2O1A1Ixp33_ASAP7_75t_R)
+ 105.08816 1838.43945 ^ fanout5463/Y (HB4xp67_ASAP7_75t_R)
+  37.27530 1875.71472 ^ wire5472/Y (BUFx3_ASAP7_75t_R)
+  40.79559 1916.51025 ^ wire5471/Y (BUFx3_ASAP7_75t_R)
+  41.52057 1958.03088 ^ load_slew5469/Y (BUFx3_ASAP7_75t_R)
+  36.89582 1994.92664 ^ load_slew5468/Y (BUFx3_ASAP7_75t_R)
+  63.95395 2058.88062 v _156643_/Y (NAND4xp25_ASAP7_75t_R)
+  81.63048 2140.51123 ^ _156718_/Y (NOR4xp75_ASAP7_75t_R)
+  54.70158 2195.21265 ^ wire3657/Y (BUFx4f_ASAP7_75t_R)
+  40.49228 2235.70508 v _156907_/Y (NAND2xp33_ASAP7_75t_R)
+  94.41914 2330.12402 ^ _156919_/Y (NOR2xp33_ASAP7_75t_R)
+  81.01608 2411.14014 v _157018_/Y (AOI21xp33_ASAP7_75t_R)
+  66.01786 2477.15796 ^ _157019_/Y (NOR4xp75_ASAP7_75t_R)
+  42.40075 2519.55884 ^ wire3011/Y (BUFx4f_ASAP7_75t_R)
+  43.51342 2563.07227 ^ wire3008/Y (BUFx4f_ASAP7_75t_R)
+ 159.06943 2722.14160 v _158714_/Y (NAND4xp25_ASAP7_75t_R)
+ 177.75693 2899.89844 ^ _158801_/Y (AOI311xp33_ASAP7_75t_R)
+  46.55432 2946.45288 v _158802_/Y (OAI21xp33_ASAP7_75t_R)
+  27.71006 2974.16284 ^ _158803_/Y (A2O1A1O1Ixp25_ASAP7_75t_R)
+  55.65726 3029.82007 v _158804_/Y (OAI31xp33_ASAP7_75t_R)
+  94.57435 3124.39453 ^ _161681_/Y (NAND4xp25_ASAP7_75t_R)
+  38.64353 3163.03809 v _165794_/Y (NOR5xp2_ASAP7_75t_R)
+  36.67400 3199.71216 ^ _166626_/Y (AOI211xp5_ASAP7_75t_R)
+ 103.46413 3303.17627 v _169645_/Y (NAND5xp2_ASAP7_75t_R)
+ 163.34001 3466.51611 ^ _169686_/Y (OAI31xp33_ASAP7_75t_R)
+ 101.22725 3567.74341 v _169834_/Y (NAND5xp2_ASAP7_75t_R)
+ 108.39685 3676.14038 ^ _169874_/Y (AOI21xp33_ASAP7_75t_R)
+  51.47793 3727.61816 v _170054_/Y (NOR5xp2_ASAP7_75t_R)
+  46.39400 3774.01221 v load_slew1159/Y (HB1xp67_ASAP7_75t_R)
+  46.96066 3820.97290 ^ _170097_/Y (NAND2x1_ASAP7_75t_R)
+  49.80061 3870.77344 ^ wire1017/Y (BUFx5_ASAP7_75t_R)
+  46.09024 3916.86377 ^ _170310_/Y (AND4x2_ASAP7_75t_R)
+  17.43006 3934.29370 v _170315_/Y (OAI211xp5_ASAP7_75t_R)
+  40.88596 3975.17969 v _170316_/Y (OR2x4_ASAP7_75t_R)
+  72.51666 4047.69653 ^ _170317_/Y (INVx1_ASAP7_75t_R)
+  81.11201 4128.80859 v _170318_/Y (A2O1A1Ixp33_ASAP7_75t_R)
+  56.54766 4185.35596 ^ _170319_/Y (NAND2xp33_ASAP7_75t_R)
+ 105.92815 4291.28418 ^ fanout666/Y (HB3xp67_ASAP7_75t_R)
+  98.75789 4390.04199 ^ fanout656/Y (HB3xp67_ASAP7_75t_R)
+  39.60432 4429.64648 ^ load_slew660/Y (BUFx3_ASAP7_75t_R)
+  37.00684 4466.65332 v _170322_/Y (NOR3x1_ASAP7_75t_R)
+  91.34560 4557.99902 v fanout617/Y (HB3xp67_ASAP7_75t_R)
+  43.56027 4601.55908 v load_slew622/Y (BUFx3_ASAP7_75t_R)
+  30.66036 4632.21973 ^ _170373_/Y (NAND2xp33_ASAP7_75t_R)
+  16.66978 4648.88916 v _170374_/Y (INVx1_ASAP7_75t_R)
+  40.50715 4689.39648 ^ _177476_/Y (NAND2xp5_ASAP7_75t_R)
+  42.95542 4732.35205 ^ wire342/Y (BUFx3_ASAP7_75t_R)
+  34.00969 4766.36133 v _196360_/Y (NOR2xp33_ASAP7_75t_R)
+ 171.69022 4938.05176 v fanout20/Y (HB3xp67_ASAP7_75t_R)
+ 140.79005 5078.84180 v fanout16/Y (HB3xp67_ASAP7_75t_R)
+  44.86900 5123.71094 v load_slew19/Y (BUFx3_ASAP7_75t_R)
+ 164.68294 5288.39355 v fanout15/Y (HB3xp67_ASAP7_75t_R)
+ 166.84654 5455.24023 v fanout12/Y (HB3xp67_ASAP7_75t_R)
+  53.99281 5509.23291 v wire14/Y (BUFx3_ASAP7_75t_R)
+  70.60619 5579.83936 ^ _202485_/Y (INVx1_ASAP7_75t_R)
+  49.63363 5629.47314 v _254164_/Y (OAI21xp5_ASAP7_75t_R)
+  45.60308 5675.07617 v wire8/Y (BUFx5_ASAP7_75t_R)
+  18.19789 5693.27393 v _255582_/D (DFFHQNx2_ASAP7_75t_R)
+           5693.27393   data arrival time
+
+10000.00000 10000.00000   clock cpu (rise edge)
+ 256.74878 10256.74805   clock network delay (propagated)
+   2.33871 10259.08691   clock reconvergence pessimism
+           10259.08691 ^ _255582_/CLK (DFFHQNx2_ASAP7_75t_R)
+ -13.37384 10245.71289   library setup time
+           10245.71289   data required time
+---------------------------------------------------------------
+           10245.71289   data required time
+           -5693.27393   data arrival time
+---------------------------------------------------------------
+           4552.43896   slack (MET)
+
+
+Startpoint: ipte[34] (input port clocked by cpu)
+Endpoint: _261497_ (rising edge-triggered flip-flop clocked by cpu)
+Path Group: cpu
+Path Type: min
+
+     Delay       Time   Description
+---------------------------------------------------------------
+   0.00000    0.00000   clock cpu (rise edge)
+   0.00000    0.00000   clock network delay (propagated)
+   0.00000    0.00000 v input external delay
+   0.00000    0.00000 v ipte[34] (in)
+   5.00652    5.00652 ^ _251930_/Y (INVx1_ASAP7_75t_R)
+  11.27041   16.27693 v _251933_/Y (OAI21xp33_ASAP7_75t_R)
+   0.02825   16.30518 v _261497_/D (DFFHQNx1_ASAP7_75t_R)
+             16.30518   data arrival time
+
+   0.00000    0.00000   clock cpu (rise edge)
+ 297.02859  297.02859   clock network delay (propagated)
+   0.00000  297.02859   clock reconvergence pessimism
+            297.02859 ^ _261497_/CLK (DFFHQNx1_ASAP7_75t_R)
+  13.39828  310.42688   library hold time
+            310.42688   data required time
+---------------------------------------------------------------
+            310.42688   data required time
+            -16.30518   data arrival time
+---------------------------------------------------------------
+           -294.12170   slack (VIOLATED)
+
+

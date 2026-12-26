@@ -1,0 +1,48 @@
+violation type: Metal Spacing
+	srcs: net:_1875_
+	bbox = (68.5300, 134.6800) - (68.6100, 134.8800) on Layer met1
+violation type: Metal Spacing
+	srcs: net:ticks[29] net:net35
+	bbox = (69.4450, 134.2000) - (69.7350, 134.3300) on Layer met1
+violation type: Metal Spacing
+	srcs: net:net35
+	bbox = (69.5300, 134.5600) - (69.7350, 134.6800) on Layer met1
+violation type: Metal Spacing
+	srcs: net:compare\[6\][34]
+	bbox = (125.6250, 93.8000) - (125.6500, 93.8950) on Layer met1
+violation type: Metal Spacing
+	srcs: net:compare\[6\][35]
+	bbox = (130.0350, 90.6800) - (130.1900, 90.7300) on Layer met1
+violation type: Metal Spacing
+	srcs: net:_1955_
+	bbox = (201.9300, 153.5800) - (202.0850, 153.6800) on Layer met1
+violation type: Metal Spacing
+	srcs: net:_1955_
+	bbox = (201.9300, 153.6700) - (202.0850, 153.6800) on Layer met1
+violation type: Metal Spacing
+	srcs: net:compare\[0\][45]
+	bbox = (202.2650, 154.0700) - (202.4700, 154.1200) on Layer met1
+violation type: Metal Spacing
+	srcs: net:_0912_
+	bbox = (222.4950, 177.7200) - (222.7000, 177.7700) on Layer met1
+violation type: Metal Spacing
+	srcs: net:_0912_
+	bbox = (234.9000, 178.1600) - (234.9050, 178.1700) on Layer met1
+violation type: Metal Spacing
+	srcs: net:_0912_
+	bbox = (234.9050, 178.1600) - (235.0500, 178.1700) on Layer met1
+violation type: Metal Spacing
+	srcs: net:_0912_
+	bbox = (234.9050, 178.1600) - (235.0500, 178.2600) on Layer met1
+violation type: Metal Spacing
+	srcs: net:compare\[2\][56]
+	bbox = (279.5300, 189.0400) - (279.8250, 189.1400) on Layer met1
+violation type: Metal Spacing
+	srcs: net:compare\[2\][56]
+	bbox = (279.5350, 189.0400) - (279.8250, 189.1400) on Layer met1
+violation type: Short
+	srcs: net:ticks[29] net:net35
+	bbox = (69.4450, 134.3300) - (69.5300, 134.4350) on Layer met1
+violation type: Short
+	srcs: net:ticks[29] net:net35
+	bbox = (69.4450, 134.3750) - (69.5300, 134.4350) on Layer met1

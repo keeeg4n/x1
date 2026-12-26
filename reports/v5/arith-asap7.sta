@@ -1,0 +1,85 @@
+OpenSTA 2.0.17 GITDIR-NOT Copyright (c) 2019, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+Startpoint: _253616_ (rising edge-triggered flip-flop clocked by cpu)
+Endpoint: _253309_ (rising edge-triggered flip-flop clocked by cpu)
+Path Group: cpu
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock cpu (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 ^ _253616_/CLK (DFFHQNx1_ASAP7_75t_R)
+1286.2942 1286.2942 ^ _253616_/QN (DFFHQNx1_ASAP7_75t_R)
+ 270.5873 1556.8815 ^ _131313_/Y (XNOR2x2_ASAP7_75t_R)
+  34.4464 1591.3280 v _131320_/Y (NAND5xp2_ASAP7_75t_R)
+  45.7624 1637.0903 ^ _131339_/Y (NOR4xp25_ASAP7_75t_R)
+  72.1275 1709.2179 ^ _131386_/Y (AND3x1_ASAP7_75t_R)
+ 356.1396 2065.3574 v _131387_/Y (OAI21xp33_ASAP7_75t_R)
+ 164.0885 2229.4460 ^ _154234_/Y (A2O1A1Ixp33_ASAP7_75t_R)
+  50.1470 2279.5930 v _154235_/Y (OAI31xp33_ASAP7_75t_R)
+ 388.4859 2668.0789 ^ _154251_/Y (A2O1A1Ixp33_ASAP7_75t_R)
+ 285.6766 2953.7554 v _154512_/Y (NAND5xp2_ASAP7_75t_R)
+ 134.3621 3088.1174 ^ _154639_/Y (NOR4xp25_ASAP7_75t_R)
+  34.2670 3122.3845 v _154656_/Y (AOI31xp33_ASAP7_75t_R)
+ 472.3697 3594.7544 ^ _155436_/Y (NOR2xp33_ASAP7_75t_R)
+ 139.5137 3734.2681 v _155437_/Y (NOR2xp33_ASAP7_75t_R)
+  67.3155 3801.5835 v _155563_/Y (OA211x2_ASAP7_75t_R)
+  22.0513 3823.6348 ^ _155566_/Y (AOI221xp5_ASAP7_75t_R)
+  20.8700 3844.5046 v _155567_/Y (OAI21xp33_ASAP7_75t_R)
+  23.8018 3868.3066 ^ _155599_/Y (OAI311xp33_ASAP7_75t_R)
+  25.6946 3894.0012 v _155602_/Y (NAND5xp2_ASAP7_75t_R)
+  19.1842 3913.1853 ^ _155603_/Y (OAI311xp33_ASAP7_75t_R)
+  19.0612 3932.2466 v _156351_/Y (A2O1A1Ixp33_ASAP7_75t_R)
+  22.4487 3954.6953 ^ _157819_/Y (A2O1A1O1Ixp25_ASAP7_75t_R)
+  17.3905 3972.0857 v _158554_/Y (OAI21xp33_ASAP7_75t_R)
+  21.3669 3993.4526 ^ _160014_/Y (A2O1A1O1Ixp25_ASAP7_75t_R)
+  17.3905 4010.8433 v _160746_/Y (OAI21xp33_ASAP7_75t_R)
+  21.7040 4032.5471 ^ _162203_/Y (A2O1A1O1Ixp25_ASAP7_75t_R)
+  18.0229 4050.5701 v _162934_/Y (OAI21xp33_ASAP7_75t_R)
+  21.7040 4072.2742 ^ _164397_/Y (A2O1A1O1Ixp25_ASAP7_75t_R)
+  18.0229 4090.2971 v _165124_/Y (OAI21xp33_ASAP7_75t_R)
+  34.5892 4124.8862 ^ _166594_/Y (A2O1A1O1Ixp25_ASAP7_75t_R)
+  35.3366 4160.2227 v _166814_/Y (AOI31xp33_ASAP7_75t_R)
+  27.2782 4187.5010 ^ _166815_/Y (OAI311xp33_ASAP7_75t_R)
+  31.7009 4219.2017 v _166817_/Y (AOI21xp33_ASAP7_75t_R)
+  39.0235 4258.2256 ^ _166818_/Y (AOI21xp33_ASAP7_75t_R)
+  30.9677 4289.1929 v _166829_/Y (NAND3xp33_ASAP7_75t_R)
+ 455.2323 4744.4253 ^ _166866_/Y (NOR2xp33_ASAP7_75t_R)
+ 193.3023 4937.7275 v _166867_/Y (INVx1_ASAP7_75t_R)
+ 865.4020 5803.1294 ^ _167095_/Y (NAND2xp33_ASAP7_75t_R)
+1193.7616 6996.8911 v _167096_/Y (AOI211xp5_ASAP7_75t_R)
+1147.7876 8144.6787 ^ _167163_/Y (NAND2xp33_ASAP7_75t_R)
+3450.5234 11595.2021 v _188719_/Y (NOR2xp33_ASAP7_75t_R)
+ 552.8467 12148.0488 ^ _193805_/Y (NAND2xp33_ASAP7_75t_R)
+  56.2546 12204.3037 v _193806_/Y (OAI21xp33_ASAP7_75t_R)
+   0.0000 12204.3037 v _253309_/D (DFFHQNx1_ASAP7_75t_R)
+          12204.3037   data arrival time
+
+1000000.0000 1000000.0000   clock cpu (rise edge)
+   0.0000 1000000.0000   clock network delay (ideal)
+   0.0000 1000000.0000   clock reconvergence pessimism
+          1000000.0000 ^ _253309_/CLK (DFFHQNx1_ASAP7_75t_R)
+ -77.5537 999922.4375   library setup time
+          999922.4375   data required time
+-------------------------------------------------------------
+          999922.4375   data required time
+          -12204.3037   data arrival time
+-------------------------------------------------------------
+          987718.1875   slack (MET)
+
+
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power
+----------------------------------------------------------------
+Sequential             9.44e-06   4.43e-07   6.81e-06   1.67e-05  36.2%
+Combinational          8.72e-06   3.50e-06   1.72e-05   2.94e-05  63.8%
+Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  1.82e-05   3.95e-06   2.40e-05   4.61e-05 100.0%
+                          39.4%       8.6%      52.0%

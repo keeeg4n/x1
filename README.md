@@ -1,10 +1,16 @@
-# x1 v0.3.0
+# x1 v0.5.0
 
-The [eight-hart x1 RTL](reports/server-8.txt) boots Linux 6.12.107 and an interactive BusyBox shell under Verilator. The original single-hart x1 RTL boots OpenSBI, Linux and a minimal Buildroot initramfs under Verilator. It also runs the original bare-metal C and serial-pin tests under Icarus. These configurations share a five-stage integer core. See [status](STATUS.md), [architecture](docs/architecture.md), [boot path](docs/boot-process.md), [memory maps](docs/memory-map.md) and [roadmap](ROADMAP.md).
+This release adds iterative RV64M division, staged multiplication and synchronous cache storage. Compared with [v0.4.0](reports/x1-physical-characterization.md), standalone CPU cell area fell 19.8–24.2%. The largest estimated clock improvement was 11.0× on predictive ASAP7, from 16.66 to 183.57 MHz. These are setup estimates after global routing.
+
+**Timing remains open.** All three 100 MHz experiments have hold violations. SKY130 also misses setup and has 16 unresolved peripheral routing violations. Eight-hart Linux boot used 23.95% more cycles with matched images. Energy per instruction varies with workload and library.
+
+[Engineering report and reproduction instructions](reports/v5/README.md) · [Comparison CSV](reports/v5/comparison.csv) · [Physical characterization CSV](reports/v5/physical.csv)
+
+The [eight-hart x1 RTL](reports/v5/console-8-1-64-0.txt) boots Linux 6.12.107 and an interactive BusyBox shell under Verilator. The original single-hart x1 RTL boots OpenSBI, Linux and a minimal Buildroot initramfs under Verilator. It also runs the original bare-metal C and serial-pin tests under Icarus. These configurations share a five-stage integer core. See [status](STATUS.md), [architecture](docs/architecture.md), [boot path](docs/boot-process.md), [memory maps](docs/memory-map.md) and [roadmap](ROADMAP.md).
 
 ## Architecture
 
-| Component | v0.3.0 configuration |
+| Component | v0.5.0 configuration |
 |---|---|
 | Cores | 1, 2, 4 or 8 homogeneous RV64 harts, five-stage in-order, little-endian |
 | Linux ISA | RV64IMAC with Zicsr, Zifencei and Zicntr, LP64 ABI |
@@ -16,22 +22,22 @@ The [eight-hart x1 RTL](reports/server-8.txt) boots Linux 6.12.107 and an intera
 
 ## Release evidence
 
-The [eight-hart console](reports/server-8.txt) records OpenSBI 1.6, Linux SMP startup and BusyBox 1.37.0 on 64 MiB of simulated RAM. The shell reported `riscv64`, online CPUs `0-7` and eight processor entries. All eight retirement counters advanced. The [one-hart console](reports/server-1.txt) and [original Buildroot regression](reports/linux-console.txt) provide independent checks.
+The [eight-hart console](reports/v5/console-8-1-64-0.txt) records OpenSBI 1.6, Linux SMP startup and BusyBox 1.37.0 on 64 MiB of simulated RAM. The shell reported `riscv64`, online CPUs `0-7` and eight processor entries. All eight retirement counters advanced. The [one-hart console](reports/v5/console-1-1-64-0.txt) and [original Buildroot regression](reports/v5/reference-linux.txt) provide independent checks.
 
-- [Integer differential tests](reports/spike.txt) matched Spike across 137 programs and 229,390 retirements. [F/D tests](reports/fp-tests.txt) matched 6,483 retirements across 23 upstream programs and one seeded sequence.
+- [Integer differential tests](reports/v5/verify.txt) matched Spike across 204 programs and 485,102 retirements. [RV64M corner tests](reports/v5/corners.txt) added 4,905 retirements. [F/D tests](reports/v5/verify.txt) matched 6,483 retirements across 23 upstream programs and one seeded sequence.
 - [Server tests](docs/verification-plan.md) cover delayed memory, interrupts, atomic contention and message passing. A bounded eight-step SAT check covers two small cache instances.
-- [Coarse Yosys synthesis](reports/server-8-yosys.txt) counted 27,952 cells for the eight-hart integer server. The [separate F/D core](reports/fp-yosys.txt) counted 7,794. These counts include abstract operators and memories.
+- [Coarse synthesis](reports/v5/stat-8.txt) counted 28,877 cells including abstract operators and memories. [XC7 synthesis](reports/v5/xc7.txt) estimated 18,803 logic cells per CPU, down from 37,247. The cache data arrays now infer block RAM.
 
 ### Cache benchmark
 
-Run `make benchmark-server` to repeat the [shared-memory workload](reports/server-benchmark.txt). With one hart, 64 MiB RAM and three additional wait clocks per external transfer, both configurations reached the same mailbox update after 736 WB retirements.
+Run `make benchmark-server` to repeat the [shared-memory workload](reports/v5/server.txt). With one hart, 64 MiB RAM and three additional wait clocks per external transfer, both configurations reached the same mailbox update after 736 WB retirements.
 
 | Cache setting | Simulated clocks | Stall clocks |
 |---|---:|---:|
 | Bypassed | 6,079 | 5,339 |
-| Enabled | 1,884 | 814 |
+| Enabled | 2,149 | 1,142 |
 
-The 3.23× cycle ratio applies to this synthetic workload only. DDR, FPGA timing, silicon power, server workload throughput and LP64D Linux remain unverified.
+The 2.83× cycle ratio applies to this synthetic workload only. DDR, FPGA timing, silicon power, server workload throughput and LP64D Linux remain unverified.
 
 ## Reproduce on Debian 13 amd64
 
@@ -81,10 +87,10 @@ The server build uses a separate top with 1, 2, 4 or 8 Verilated harts, coherent
     make test-fp server-fp
     make synth-server HARTS=8
     make synth-fp
-    sha256sum -c reports/server.sha256
+    sha256sum -c reports/v5/linux.sha256
 
 Use `X1_INTERACTIVE=1 make run-server HARTS=1` for line-oriented stdin after the BusyBox prompt. The simulation still has a cycle bound. Use Ctrl-C to leave. Logs and generated images live under build/server. Multi-hart boot can take a long time.
 
-## v0.4.0 qualification in progress
+## Qualification and baseline
 
-The [engineering report](reports/qual/README.md) records tests on the v0.3.0 design, including fixed-work scaling, RTL counters, the Linux userspace interval, technology mapping and FPGA estimates. After the setup steps above, use `make qual-matrix` for the short local sweep. Run `make qualify` for the serial campaign, including external input downloads, verification, workloads and block synthesis. It leaves the two long `check-server` boots as separate commands. Keep builds sharing build/server or build/arch serial.
+The [v0.4.0 engineering report](reports/qual/README.md) records tests on the v0.3.0 design, including fixed-work scaling, RTL counters, the Linux userspace interval, technology mapping and FPGA estimates. After the setup steps above, use `make qual-matrix` for the short local sweep. Run `make qualify` for the serial campaign, including external input downloads, verification, workloads and block synthesis. It leaves the two long `check-server` boots as separate commands. Keep builds sharing build/server or build/arch serial.

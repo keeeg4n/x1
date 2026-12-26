@@ -4,7 +4,7 @@ module cache_test;
     reg [511:0] incoming;
     wire [511:0] line;
     wire [63:0] hits,misses;
-    wire hit;
+    wire hit,ready;
     always #5 clk=!clk;
     line_cache #(.LINES(4)) dut(.*);
     initial begin

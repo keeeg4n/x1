@@ -32,6 +32,19 @@ switch $tech {
         set period 1000000
     }
 }
+if {[info exists ::env(TARGET100)]} {
+    read_db $out.gr.odb
+    read_liberty $lib
+    create_clock -period [expr {$period / 100.0}] -name cpu [get_ports clk]
+    set_input_delay 0 -clock cpu [all_inputs -no_clock]
+    set_output_delay 0 -clock cpu [all_outputs]
+    set_propagated_clock [all_clocks]
+    source $p/setRC.tcl
+    estimate_parasitics -global_routing
+    report_checks -path_delay max -digits 5
+    report_checks -path_delay min -digits 5
+    exit
+}
 if {[info exists ::env(PLACED)]} {
     read_db $out.gr.odb
     read_liberty $lib

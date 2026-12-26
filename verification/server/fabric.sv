@@ -16,6 +16,14 @@ module fabric_test;
     fabric #(.N(2),.L3_LINES(4)) dut(.*);
     localparam [63:0] A='h80000000, B=A+64, C=A+128;
     integer i;
+    task lookup;
+        begin
+            #1;
+            if(done!==0 || error!==0 || mem_valid!==0)
+                $fatal(1,"completion before synchronous set read");
+            @(negedge clk);
+        end
+    endtask
     initial begin
         repeat(2) @(negedge clk);
         reset=0; valid=3; address={B,A};
@@ -29,9 +37,11 @@ module fabric_test;
         mem_line=42; mem_ready=1;
         #1; if(done!==0) $fatal(1,"stale response");
         @(negedge clk); mem_error=1;
+        lookup();
         #1; if(error!==2 || done!==0 || mem_addr!==B) $fatal(1,"bus error");
         @(negedge clk); mem_error=0; mem_ready=0;
         address={B,A}; lock=1;
+        lookup();
         #1; if(done!==1 || response!==42 || mem_valid) $fatal(1,"LLC read");
         @(negedge clk); lock=0; write=1; payload=37;
         repeat(3) begin
@@ -42,11 +52,14 @@ module fabric_test;
         mem_ready=1;
         #1; if(!invalidate || snoop!==A || done!==1) $fatal(1,"broadcast");
         @(negedge clk); write=0;
+        lookup();
         #1; if(mem_addr!==B || !mem_valid || done!==2) $fatal(1,"fairness");
         @(negedge clk); mem_line=37;
+        lookup();
         #1; if(!mem_valid || response!==37 || done!==1) $fatal(1,"stale line");
         @(negedge clk);
         for(i=0;i<100;i=i+1) begin
+            lookup();
             #1; if(done!==(i%2==0 ? 2 : 1) || mem_valid) $fatal(1,"round robin");
             @(negedge clk);
         end

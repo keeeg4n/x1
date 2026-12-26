@@ -1,0 +1,13 @@
+bash scripts/check-pmp-v5.sh
+Warning: Replacing memory \region with list of registers. See build/v5/pmp-reference.sv:40
+Warning: Replacing memory \cfg with list of registers. See build/v5/pmp-reference.sv:39
+Warning: Replacing memory \region with list of registers. See rtl/core/pmp.sv:40
+Warning: Replacing memory \cfg with list of registers. See rtl/core/pmp.sv:39
+Found 950 $equiv cells in compare:
+  Of those cells 950 are proven and 0 are unproven.
+  Equivalence successfully proven!
+
+Warnings: 4 unique messages, 4 total
+End of script. Logfile hash: 04cbc601a3, CPU: user 1.21s system 0.04s, MEM: 58.07 MB peak
+Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+Time spent: 35% 2x opt_clean (0 sec), 18% 4x read_verilog (0 sec), ...

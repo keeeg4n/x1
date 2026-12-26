@@ -70,12 +70,10 @@ module core #(parameter [63:0] RESET_PC=0, parameter PRIV=0, parameter EXT=0, pa
     reg [63:0] bad_target;
     wire write_rd, redirect, load, store;
     wire [4:0] xcause;
-    wire multiply_divide = EXT!=0 && xi[31:25]==1 &&
-        (xi[6:0]==7'h33 || (xi[6:0]==7'h3b && (xi[14] || xi[14:12]==0)));
-    generate if (EXT!=0) begin: arithmetic
-        muldiv md_unit(a,b,xi[14:12],xi[3],md_result);
-    end else assign md_result=0;
-    endgenerate
+    reg multiply_divide;
+    wire decode_m=EXT!=0 && di[31:25]==7'd1 &&
+        (di[6:0]==7'h33 || (di[6:0]==7'h3b && (di[14] || di[14:12]==0)));
+    wire md_hold;
     function automatic is_fp(input [6:0] op);
 `ifdef X1_FP
         is_fp=op==7'h07 || op==7'h27 || op==7'h53 || (op & 7'h73)==7'h43;
@@ -187,6 +185,18 @@ module core #(parameter [63:0] RESET_PC=0, parameter PRIV=0, parameter EXT=0, pa
     assign fp_legal=0;
 `endif
 
+    generate if (EXT!=0) begin: arithmetic
+        wire busy,ready;
+        wire kill=trap || enter_irq || (mv && mret) || serialize;
+        wire active=xv && multiply_divide;
+        assign md_hold=active && !ready;
+        muldiv md_unit(clk,reset,kill,active && !waiting && !busy,
+            active && !waiting,a,b,xi[14:12],xi[3],busy,ready,md_result);
+    end else begin: no_arithmetic
+        assign md_result=0;
+        assign md_hold=0;
+    end endgenerate
+
     integer i;
     always @(posedge clk) begin
         rvfi_valid <= 0;
@@ -261,55 +271,61 @@ module core #(parameter [63:0] RESET_PC=0, parameter PRIV=0, parameter EXT=0, pa
                 wd <= fp_m ? fp_result : sc ? {63'b0,sc_failed} : rmw ? original :
                       mload ? data : csr ? csr_value : ea;
 
-                mv <= xv;
-                mp <= xp;
-                mi <= xi;
-                mraw <= xraw;
-                ea <= result;
-                msplit <= xsplit;
-                bad_target <= target;
-                mb <= b;
-                md <= (fp_x ? fp_int : write_rd) ? dest : 0;
-                mload <= load || (atomic_x && fun!=3);
-                mstore <= store || (atomic_x && fun!=2);
-                exception <= xpage ? 12 : xfault ? 1 :
-                    atomic_x ? (!legal_amo ? 2 : (|a[1:0] || (xi[12] && a[2])) ?
-                                 (fun==2 ? 4 : 6) : 31) :
-                    (fp_x && !fp_mem) || multiply_divide || fence_i || (C!=0 && xcause==0 && !target[0]) ? 31 : xcause;
-
-                if (xv && (redirect || fence_i)) begin
-                    split <= 0;
-                    vpc <= fence_i ? xp+4 : target;
-                    dv <= 0;
-                    xv <= 0;
-                end else if (hazard) begin
-                    xv <= 0;
+                if (md_hold) begin
+                    // Drain the older MEM slot once. EX operands were latched at issue.
+                    mv <= 0;
                 end else begin
-                    xv <= dv;
-                    xi <= di;
-                    xraw <= draw;
-                    xp <= dp;
-                    xfault <= dfault;
-                    xa <= wv && rd_w != 0 && rd_w == s ? wd : regs[s];
-                    xb <= wv && rd_w != 0 && rd_w == t ? wd : regs[t];
-                    xpage <= dpage;
-                    xsplit <= dsplit;
-                    dv <= 0;
-                    if (iready && !sleeping && !(server && fetch_wait && !ipage && !iaf)) begin
-                        if (!split && (vpc[11:0]==12'hffe || (server && vpc[5:0]==62)) && !short_insn &&
-                            !ipage && !iaf && !fetch_error && !deny_fetch) begin
-                            low_half <= instruction[15:0];
-                            split <= 1;
-                        end else begin
-                            split <= 0;
-                            dv <= 1;
-                            di <= short_insn ? expanded : fetched;
-                            draw <= short_insn ? {16'b0,fetched[15:0]} : fetched;
-                            dp <= vpc;
-                            dsplit <= split;
-                            dpage <= ipage;
-                            dfault <= fetch_error || iaf || deny_fetch;
-                            vpc <= vpc + (short_insn ? 2 : 4);
+                    mv <= xv;
+                    mp <= xp;
+                    mi <= xi;
+                    mraw <= xraw;
+                    ea <= result;
+                    msplit <= xsplit;
+                    bad_target <= target;
+                    mb <= b;
+                    md <= (fp_x ? fp_int : write_rd) ? dest : 0;
+                    mload <= load || (atomic_x && fun!=3);
+                    mstore <= store || (atomic_x && fun!=2);
+                    exception <= xpage ? 12 : xfault ? 1 :
+                        atomic_x ? (!legal_amo ? 2 : (|a[1:0] || (xi[12] && a[2])) ?
+                                     (fun==2 ? 4 : 6) : 31) :
+                        (fp_x && !fp_mem) || multiply_divide || fence_i || (C!=0 && xcause==0 && !target[0]) ? 31 : xcause;
+
+                    if (xv && (redirect || fence_i)) begin
+                        split <= 0;
+                        vpc <= fence_i ? xp+4 : target;
+                        dv <= 0;
+                        xv <= 0;
+                    end else if (hazard) begin
+                        xv <= 0;
+                    end else begin
+                        xv <= dv;
+                        xi <= di;
+                        multiply_divide <= decode_m;
+                        xraw <= draw;
+                        xp <= dp;
+                        xfault <= dfault;
+                        xa <= wv && rd_w != 0 && rd_w == s ? wd : regs[s];
+                        xb <= wv && rd_w != 0 && rd_w == t ? wd : regs[t];
+                        xpage <= dpage;
+                        xsplit <= dsplit;
+                        dv <= 0;
+                        if (iready && !sleeping && !(server && fetch_wait && !ipage && !iaf)) begin
+                            if (!split && (vpc[11:0]==12'hffe || (server && vpc[5:0]==62)) && !short_insn &&
+                                !ipage && !iaf && !fetch_error && !deny_fetch) begin
+                                low_half <= instruction[15:0];
+                                split <= 1;
+                            end else begin
+                                split <= 0;
+                                dv <= 1;
+                                di <= short_insn ? expanded : fetched;
+                                draw <= short_insn ? {16'b0,fetched[15:0]} : fetched;
+                                dp <= vpc;
+                                dsplit <= split;
+                                dpage <= ipage;
+                                dfault <= fetch_error || iaf || deny_fetch;
+                                vpc <= vpc + (short_insn ? 2 : 4);
+                            end
                         end
                     end
                 end

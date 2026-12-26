@@ -51,9 +51,10 @@ module pmp(
                               input [127:0] rules, input [735:0] bounds);
         integer i;
         reg [63:0] last,lo,hi,mask,base,previous;
+        reg [15:0] match_bits, rejects, winner;
         begin
             last = first + {61'b0,span};
-            denied = !privileged;
+
             previous = 0;
             for (i=15;i>=0;i=i-1) begin
                 base = {16'b0,bounds[46*i+:46],2'b0};
@@ -67,10 +68,13 @@ module pmp(
                     default: begin lo=0; hi=0; end
                 endcase
                 // Lower numbered regions override any later match.
-                if (lo<hi && first<hi && last>=lo)
-                    denied = first<lo || last>=hi ||
+                match_bits[i] = lo<hi && first<hi && last>=lo;
+                rejects[i] = first<lo || last>=hi ||
                         ((!privileged || rules[8*i+7]) && (permissions & ~rules[8*i+:3])!=0);
             end
+            // Select the lowest matching rule in parallel with permissions.
+            winner = match_bits & (~match_bits + 16'd1);
+            denied = (|(winner & rejects)) || (!privileged && !(|match_bits));
             if (|first[63:48] || |last[63:48]) denied=1;
         end
     endfunction

@@ -1,0 +1,30 @@
+
+5. Printing statistics.
+
+=== line_cache ===
+
+   Number of wires:               1415
+   Number of wire bits:          15489
+   Number of public wires:          27
+   Number of public wire bits:    3570
+   Number of ports:                 13
+   Number of port bits:           1287
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               5316
+     CARRY4                         38
+     FDRE                         1831
+     INV                            23
+     LUT1                            2
+     LUT2                          249
+     LUT3                          826
+     LUT4                          275
+     LUT5                          236
+     LUT6                         1575
+     MUXF7                         219
+     MUXF8                          10
+     RAMB18E1                       32
+
+   Estimated number of LCs:       2912
+

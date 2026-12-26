@@ -18,20 +18,20 @@ module tile #(parameter [63:0] ID=0, parameter I_LINES=64,D_LINES=64,L2_LINES=25
 );
     wire [63:0] pc,addr;
     wire request,we,fetch_valid,lock_read;
-    wire i_hit,d_hit,l_hit;
+    wire i_hit,d_hit,l_hit,i_ready,d_ready,l_ready;
     wire [511:0] i_line,d_line,l_line;
     wire ram=addr>=64'h80000000;
     wire data_hit=request && ram && !we && d_hit && !lock_read;
     wire data=request && !data_hit;
     wire io_pc=pc>=64'h2000000 && pc<64'h80000000;
-    wire instruction_miss=fetch_valid && !io_pc && !i_hit;
+    wire instruction_miss=fetch_valid && !io_pc && i_ready && !i_hit;
     assign address=data ? addr : pc;
     assign write=data && we;
     assign lock=data && lock_read;
-    wire probe=data || instruction_miss;
+    wire probe=data ? (d_ready || !ram || we || lock_read) : instruction_miss;
     wire cacheable=!data || ram;
     wire local_hit=probe && cacheable && !write && !lock && l_hit;
-    assign valid=probe && !local_hit;
+    assign valid=probe && !local_hit && (l_ready || !cacheable || write || lock);
     wire complete=local_hit || (valid && done);
     wire failed=valid && error;
     wire [511:0] returned=local_hit ? l_line : response;
@@ -51,11 +51,11 @@ module tile #(parameter [63:0] ID=0, parameter I_LINES=64,D_LINES=64,L2_LINES=25
         else if((fetch_valid && fetch_wait) || (request && !ack)) stalls<=stalls+1;
 
     line_cache #(I_LINES,CACHE) ic(clk,reset,pc,accepted_fetch,i_refill,
-        returned,invalidate,snoop,i_hit,i_line,ih,im);
+        returned,invalidate,snoop,i_hit,i_line,ih,im,i_ready);
     line_cache #(D_LINES,CACHE) dc(clk,reset,addr,ack && !we && ram,d_refill,
-        returned,invalidate,snoop,d_hit,d_line,dh,dm);
+        returned,invalidate,snoop,d_hit,d_line,dh,dm,d_ready);
     line_cache #(L2_LINES,CACHE) l2(clk,reset,address,complete && cacheable && !write,
-        valid && done && cacheable && !write,response,invalidate,snoop,l_hit,l_line,lh,lm);
+        valid && done && cacheable && !write,response,invalidate,snoop,l_hit,l_line,lh,lm,l_ready);
 
     core #(.RESET_PC(64'h1000),.PRIV(1),.EXT(1),.C(1),.SERVER(1),.HART(ID)) cpu(
         .clk(clk),.reset(reset),.timer_irq(timer_irq),.time_value(ticks),

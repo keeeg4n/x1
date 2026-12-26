@@ -1,0 +1,343 @@
+case=scale n=1 ram=64 delay=3 seed=fixed
+
+cycles=84935 l3=0/1028
+hart=0 retired=49177 stalls=27551 I=68536/3 D=7168/1025 L2=0/1028
+waiting=11159 hazards=0
+read_bytes=65728 write_bytes=8 contended=0 busy=4116
+case=scale n=2 ram=64 delay=3 seed=fixed
+
+cycles=42503 l3=3/1029
+hart=0 retired=24603 stalls=13783 I=34289/3 D=3584/513 L2=0/516
+hart=1 retired=24601 stalls=13791 I=34298/3 D=3584/513 L2=0/516
+waiting=11176 hazards=0
+read_bytes=65792 write_bytes=16 contended=17 busy=4124
+case=scale n=4 ram=64 delay=3 seed=fixed
+
+cycles=21297 l3=12/1031
+hart=0 retired=12316 stalls=6900 I=17162/3 D=1792/257 L2=0/260
+hart=1 retired=12316 stalls=6907 I=17170/3 D=1792/257 L2=0/260
+hart=2 retired=12316 stalls=6913 I=17179/3 D=1792/257 L2=0/260
+hart=3 retired=12314 stalls=6922 I=17184/3 D=1792/257 L2=0/260
+waiting=11222 hazards=0
+read_bytes=65920 write_bytes=32 contended=45 busy=4140
+case=scale n=8 ram=64 delay=3 seed=fixed
+
+cycles=10809 l3=21/1035
+hart=0 retired=6171 stalls=3528 I=8674/3 D=896/129 L2=0/132
+hart=1 retired=6171 stalls=3536 I=8684/3 D=896/129 L2=0/132
+hart=2 retired=6171 stalls=3544 I=8691/3 D=896/129 L2=0/132
+hart=3 retired=6171 stalls=3552 I=8698/3 D=896/129 L2=0/132
+hart=4 retired=6171 stalls=3577 I=8691/3 D=896/129 L2=0/132
+hart=5 retired=6171 stalls=3585 I=8702/3 D=896/129 L2=0/132
+hart=6 retired=6171 stalls=3593 I=8713/3 D=896/129 L2=0/132
+hart=7 retired=6169 stalls=3601 I=8723/3 D=896/129 L2=0/132
+waiting=11961 hazards=0
+read_bytes=66176 write_bytes=64 contended=157 busy=4172
+case=contended n=1 ram=64 delay=3 seed=fixed
+
+cycles=16485 l3=2/1036
+hart=0 retired=5664 stalls=8758 I=15424/5 D=0/2053 L2=1022/1036
+waiting=8232 hazards=4098
+read_bytes=66240 write_bytes=8208 contended=0 busy=8248
+case=contended n=2 ram=64 delay=3 seed=fixed
+
+cycles=10387 l3=14/1038
+hart=0 retired=2862 stalls=6477 I=9835/5 D=0/1030 L2=510/525
+hart=1 retired=2860 stalls=6465 I=9828/5 D=3/1030 L2=510/525
+waiting=12400 hazards=5378
+read_bytes=66368 write_bytes=8224 contended=3637 busy=8264
+case=contended n=4 ram=64 delay=3 seed=fixed
+
+cycles=10795 l3=450/1044
+hart=0 retired=2548 stalls=6363 I=10299/5 D=350/614 L2=254/365
+hart=1 retired=2092 stalls=7678 I=10150/5 D=0/678 L2=254/429
+hart=2 retired=2532 stalls=6374 I=10285/5 D=350/615 L2=254/366
+hart=3 retired=2411 stalls=6575 I=10324/5 D=348/583 L2=254/334
+waiting=25515 hazards=6878
+read_bytes=66752 write_bytes=8256 contended=7111 busy=8304
+case=contended n=8 ram=64 delay=3 seed=fixed
+
+cycles=11041 l3=1588/1062
+hart=0 retired=1629 stalls=8406 I=10459/5 D=39/452 L2=126/331
+hart=1 retired=1610 stalls=8475 I=10412/5 D=3/474 L2=126/353
+hart=2 retired=1540 stalls=8601 I=10449/5 D=0/458 L2=126/337
+hart=3 retired=1857 stalls=7748 I=10462/5 D=190/446 L2=126/325
+hart=4 retired=1558 stalls=8506 I=10400/5 D=23/454 L2=126/333
+hart=5 retired=1594 stalls=8455 I=10312/5 D=11/469 L2=126/348
+hart=6 retired=1630 stalls=8251 I=10363/5 D=90/441 L2=126/320
+hart=7 retired=2012 stalls=7219 I=10392/5 D=307/424 L2=126/303
+waiting=61718 hazards=9055
+read_bytes=67904 write_bytes=8320 contended=10072 busy=8408
+case=edge n=8 ram=64 delay=3 seed=fixed
+
+cycles=196 l3=35/13
+hart=0 retired=48 stalls=101 I=140/3 D=0/3 L2=0/6
+hart=1 retired=45 stalls=109 I=142/3 D=0/3 L2=0/6
+hart=2 retired=42 stalls=117 I=144/3 D=0/3 L2=0/6
+hart=3 retired=40 stalls=125 I=146/3 D=0/3 L2=0/6
+hart=4 retired=37 stalls=133 I=148/3 D=0/3 L2=0/6
+hart=5 retired=34 stalls=141 I=150/3 D=0/3 L2=0/6
+hart=6 retired=32 stalls=149 I=152/3 D=0/3 L2=0/6
+hart=7 retired=28 stalls=157 I=154/3 D=0/3 L2=0/6
+waiting=852 hazards=16
+read_bytes=768 write_bytes=192 contended=174 busy=148
+case=scale n=8 ram=64 delay=0 seed=fixed
+
+cycles=10348 l3=21/1035
+hart=0 retired=6171 stalls=3126 I=8281/3 D=896/129 L2=0/132
+hart=1 retired=6171 stalls=3128 I=8282/3 D=896/129 L2=0/132
+hart=2 retired=6171 stalls=3130 I=8283/3 D=896/129 L2=0/132
+hart=3 retired=6171 stalls=3132 I=8284/3 D=896/129 L2=0/132
+hart=4 retired=6171 stalls=3134 I=8285/3 D=896/129 L2=0/132
+hart=5 retired=6171 stalls=3136 I=8286/3 D=896/129 L2=0/132
+hart=6 retired=6171 stalls=3138 I=8287/3 D=896/129 L2=0/132
+hart=7 retired=6169 stalls=3140 I=8287/3 D=896/129 L2=0/132
+waiting=8660 hazards=0
+read_bytes=66176 write_bytes=64 contended=40 busy=1043
+case=scale n=8 ram=64 delay=12 seed=fixed
+
+cycles=14639 l3=21/1035
+hart=0 retired=6171 stalls=7232 I=12326/3 D=896/129 L2=0/132
+hart=1 retired=6171 stalls=7258 I=12364/3 D=896/129 L2=0/132
+hart=2 retired=6171 stalls=7284 I=12402/3 D=896/129 L2=0/132
+hart=3 retired=6171 stalls=7310 I=12438/3 D=896/129 L2=0/132
+hart=4 retired=6171 stalls=7353 I=12379/3 D=896/129 L2=0/132
+hart=5 retired=6171 stalls=7379 I=12417/3 D=896/129 L2=0/132
+hart=6 retired=6171 stalls=7405 I=12455/3 D=896/129 L2=0/132
+hart=7 retired=6169 stalls=7431 I=12492/3 D=896/129 L2=0/132
+waiting=41658 hazards=0
+read_bytes=66176 write_bytes=64 contended=14570 busy=13559
+case=scale n=8 ram=64 delay=40 seed=fixed
+
+cycles=43843 l3=21/1035
+hart=0 retired=6171 stalls=36044 I=40858/3 D=896/129 L2=0/132
+hart=1 retired=6171 stalls=36126 I=40980/3 D=896/129 L2=0/132
+hart=2 retired=6171 stalls=36208 I=41102/3 D=896/129 L2=0/132
+hart=3 retired=6171 stalls=36290 I=41224/3 D=896/129 L2=0/132
+hart=4 retired=6171 stalls=36372 I=41346/3 D=896/129 L2=0/132
+hart=5 retired=6171 stalls=36454 I=41468/3 D=896/129 L2=0/132
+hart=6 retired=6171 stalls=36536 I=41590/3 D=896/129 L2=0/132
+hart=7 retired=6169 stalls=36635 I=41145/3 D=896/129 L2=0/132
+waiting=272098 hazards=0
+read_bytes=66176 write_bytes=64 contended=43718 busy=42763
+case=edge n=8 ram=128 delay=3 seed=fixed
+
+cycles=196 l3=35/13
+hart=0 retired=48 stalls=101 I=140/3 D=0/3 L2=0/6
+hart=1 retired=45 stalls=109 I=142/3 D=0/3 L2=0/6
+hart=2 retired=42 stalls=117 I=144/3 D=0/3 L2=0/6
+hart=3 retired=40 stalls=125 I=146/3 D=0/3 L2=0/6
+hart=4 retired=37 stalls=133 I=148/3 D=0/3 L2=0/6
+hart=5 retired=34 stalls=141 I=150/3 D=0/3 L2=0/6
+hart=6 retired=32 stalls=149 I=152/3 D=0/3 L2=0/6
+hart=7 retired=28 stalls=157 I=154/3 D=0/3 L2=0/6
+waiting=852 hazards=16
+read_bytes=768 write_bytes=192 contended=174 busy=148
+case=scale n=8 ram=128 delay=0 seed=fixed
+
+cycles=10348 l3=21/1035
+hart=0 retired=6171 stalls=3126 I=8281/3 D=896/129 L2=0/132
+hart=1 retired=6171 stalls=3128 I=8282/3 D=896/129 L2=0/132
+hart=2 retired=6171 stalls=3130 I=8283/3 D=896/129 L2=0/132
+hart=3 retired=6171 stalls=3132 I=8284/3 D=896/129 L2=0/132
+hart=4 retired=6171 stalls=3134 I=8285/3 D=896/129 L2=0/132
+hart=5 retired=6171 stalls=3136 I=8286/3 D=896/129 L2=0/132
+hart=6 retired=6171 stalls=3138 I=8287/3 D=896/129 L2=0/132
+hart=7 retired=6169 stalls=3140 I=8287/3 D=896/129 L2=0/132
+waiting=8660 hazards=0
+read_bytes=66176 write_bytes=64 contended=40 busy=1043
+case=scale n=8 ram=128 delay=12 seed=fixed
+
+cycles=14639 l3=21/1035
+hart=0 retired=6171 stalls=7232 I=12326/3 D=896/129 L2=0/132
+hart=1 retired=6171 stalls=7258 I=12364/3 D=896/129 L2=0/132
+hart=2 retired=6171 stalls=7284 I=12402/3 D=896/129 L2=0/132
+hart=3 retired=6171 stalls=7310 I=12438/3 D=896/129 L2=0/132
+hart=4 retired=6171 stalls=7353 I=12379/3 D=896/129 L2=0/132
+hart=5 retired=6171 stalls=7379 I=12417/3 D=896/129 L2=0/132
+hart=6 retired=6171 stalls=7405 I=12455/3 D=896/129 L2=0/132
+hart=7 retired=6169 stalls=7431 I=12492/3 D=896/129 L2=0/132
+waiting=41658 hazards=0
+read_bytes=66176 write_bytes=64 contended=14570 busy=13559
+case=scale n=8 ram=128 delay=40 seed=fixed
+
+cycles=43843 l3=21/1035
+hart=0 retired=6171 stalls=36044 I=40858/3 D=896/129 L2=0/132
+hart=1 retired=6171 stalls=36126 I=40980/3 D=896/129 L2=0/132
+hart=2 retired=6171 stalls=36208 I=41102/3 D=896/129 L2=0/132
+hart=3 retired=6171 stalls=36290 I=41224/3 D=896/129 L2=0/132
+hart=4 retired=6171 stalls=36372 I=41346/3 D=896/129 L2=0/132
+hart=5 retired=6171 stalls=36454 I=41468/3 D=896/129 L2=0/132
+hart=6 retired=6171 stalls=36536 I=41590/3 D=896/129 L2=0/132
+hart=7 retired=6169 stalls=36635 I=41145/3 D=896/129 L2=0/132
+waiting=272098 hazards=0
+read_bytes=66176 write_bytes=64 contended=43718 busy=42763
+case=edge n=8 ram=512 delay=3 seed=fixed
+
+cycles=196 l3=35/13
+hart=0 retired=48 stalls=101 I=140/3 D=0/3 L2=0/6
+hart=1 retired=45 stalls=109 I=142/3 D=0/3 L2=0/6
+hart=2 retired=42 stalls=117 I=144/3 D=0/3 L2=0/6
+hart=3 retired=40 stalls=125 I=146/3 D=0/3 L2=0/6
+hart=4 retired=37 stalls=133 I=148/3 D=0/3 L2=0/6
+hart=5 retired=34 stalls=141 I=150/3 D=0/3 L2=0/6
+hart=6 retired=32 stalls=149 I=152/3 D=0/3 L2=0/6
+hart=7 retired=28 stalls=157 I=154/3 D=0/3 L2=0/6
+waiting=852 hazards=16
+read_bytes=768 write_bytes=192 contended=174 busy=148
+case=scale n=8 ram=512 delay=0 seed=fixed
+
+cycles=10348 l3=21/1035
+hart=0 retired=6171 stalls=3126 I=8281/3 D=896/129 L2=0/132
+hart=1 retired=6171 stalls=3128 I=8282/3 D=896/129 L2=0/132
+hart=2 retired=6171 stalls=3130 I=8283/3 D=896/129 L2=0/132
+hart=3 retired=6171 stalls=3132 I=8284/3 D=896/129 L2=0/132
+hart=4 retired=6171 stalls=3134 I=8285/3 D=896/129 L2=0/132
+hart=5 retired=6171 stalls=3136 I=8286/3 D=896/129 L2=0/132
+hart=6 retired=6171 stalls=3138 I=8287/3 D=896/129 L2=0/132
+hart=7 retired=6169 stalls=3140 I=8287/3 D=896/129 L2=0/132
+waiting=8660 hazards=0
+read_bytes=66176 write_bytes=64 contended=40 busy=1043
+case=scale n=8 ram=512 delay=12 seed=fixed
+
+cycles=14639 l3=21/1035
+hart=0 retired=6171 stalls=7232 I=12326/3 D=896/129 L2=0/132
+hart=1 retired=6171 stalls=7258 I=12364/3 D=896/129 L2=0/132
+hart=2 retired=6171 stalls=7284 I=12402/3 D=896/129 L2=0/132
+hart=3 retired=6171 stalls=7310 I=12438/3 D=896/129 L2=0/132
+hart=4 retired=6171 stalls=7353 I=12379/3 D=896/129 L2=0/132
+hart=5 retired=6171 stalls=7379 I=12417/3 D=896/129 L2=0/132
+hart=6 retired=6171 stalls=7405 I=12455/3 D=896/129 L2=0/132
+hart=7 retired=6169 stalls=7431 I=12492/3 D=896/129 L2=0/132
+waiting=41658 hazards=0
+read_bytes=66176 write_bytes=64 contended=14570 busy=13559
+case=scale n=8 ram=512 delay=40 seed=fixed
+
+cycles=43843 l3=21/1035
+hart=0 retired=6171 stalls=36044 I=40858/3 D=896/129 L2=0/132
+hart=1 retired=6171 stalls=36126 I=40980/3 D=896/129 L2=0/132
+hart=2 retired=6171 stalls=36208 I=41102/3 D=896/129 L2=0/132
+hart=3 retired=6171 stalls=36290 I=41224/3 D=896/129 L2=0/132
+hart=4 retired=6171 stalls=36372 I=41346/3 D=896/129 L2=0/132
+hart=5 retired=6171 stalls=36454 I=41468/3 D=896/129 L2=0/132
+hart=6 retired=6171 stalls=36536 I=41590/3 D=896/129 L2=0/132
+hart=7 retired=6169 stalls=36635 I=41145/3 D=896/129 L2=0/132
+waiting=272098 hazards=0
+read_bytes=66176 write_bytes=64 contended=43718 busy=42763
+case=shared n=8 ram=64 delay=11 seed=17
+
+cycles=17016 l3=2254/1062
+hart=0 retired=2625 stalls=11980 I=16360/5 D=484/483 L2=126/362
+hart=1 retired=1948 stalls=13881 I=16207/5 D=0/563 L2=126/442
+hart=2 retired=1984 stalls=13731 I=16239/5 D=26/551 L2=126/430
+hart=3 retired=2045 stalls=13509 I=16255/5 D=99/534 L2=126/413
+hart=4 retired=2050 stalls=13480 I=16178/5 D=100/536 L2=126/415
+hart=5 retired=1992 stalls=13648 I=16092/5 D=57/543 L2=126/422
+hart=6 retired=1973 stalls=13653 I=16105/5 D=66/535 L2=126/414
+hart=7 retired=1942 stalls=13729 I=16095/5 D=42/539 L2=126/418
+waiting=102204 hazards=15414
+read_bytes=67904 write_bytes=8320 contended=14868 busy=13487
+case=message n=8 ram=64 delay=11 seed=17
+
+cycles=12121 l3=1834/533
+hart=0 retired=3406 stalls=4164 I=12001/4 D=1247/291 L2=0/295
+hart=1 retired=3441 stalls=4062 I=12005/4 D=1248/291 L2=0/295
+hart=2 retired=3444 stalls=4058 I=12011/4 D=1251/291 L2=0/295
+hart=3 retired=3441 stalls=4068 I=11999/4 D=1252/291 L2=0/295
+hart=4 retired=3416 stalls=4133 I=11997/4 D=1242/291 L2=0/295
+hart=5 retired=3426 stalls=4109 I=12000/4 D=1249/291 L2=0/295
+hart=6 retired=3414 stalls=4141 I=11999/4 D=1244/291 L2=0/295
+hart=7 retired=3397 stalls=4185 I=11998/4 D=1239/291 L2=0/295
+waiting=32065 hazards=12292
+read_bytes=34048 write_bytes=4416 contended=3369 busy=8331
+case=fenced n=8 ram=64 delay=11 seed=17
+
+cycles=91797 l3=1052/7180
+hart=0 retired=4659 stalls=85796 I=90866/4 D=0/1025 L2=0/1029
+hart=1 retired=4654 stalls=85809 I=90874/4 D=0/1025 L2=0/1029
+hart=2 retired=4651 stalls=85818 I=90885/4 D=0/1025 L2=0/1029
+hart=3 retired=4647 stalls=85831 I=90887/4 D=0/1025 L2=0/1029
+hart=4 retired=4641 stalls=85848 I=90896/4 D=0/1025 L2=0/1029
+hart=5 retired=4637 stalls=85861 I=90900/4 D=0/1025 L2=0/1029
+hart=6 retired=4633 stalls=85874 I=90903/4 D=0/1025 L2=0/1029
+hart=7 retired=4630 stalls=85879 I=90913/4 D=0/1025 L2=0/1029
+waiting=684004 hazards=6136
+read_bytes=459456 write_bytes=49216 contended=91776 busy=86634
+case=shared n=8 ram=64 delay=11 seed=983
+
+cycles=17274 l3=2190/1063
+hart=0 retired=2207 stalls=13426 I=16516/5 D=171/530 L2=126/409
+hart=1 retired=1996 stalls=13971 I=16481/5 D=40/551 L2=126/430
+hart=2 retired=2292 stalls=13087 I=16585/5 D=281/508 L2=126/387
+hart=3 retired=2057 stalls=13778 I=16471/5 D=96/542 L2=126/421
+hart=4 retired=1941 stalls=14108 I=16404/5 D=0/560 L2=126/439
+hart=5 retired=2018 stalls=13825 I=16338/5 D=83/540 L2=126/419
+hart=6 retired=2415 stalls=12663 I=16412/5 D=351/500 L2=126/379
+hart=7 retired=2447 stalls=12531 I=16437/5 D=389/490 L2=126/369
+waiting=102088 hazards=15846
+read_bytes=67968 write_bytes=8320 contended=14911 busy=13748
+case=message n=8 ram=64 delay=11 seed=983
+
+cycles=12357 l3=1835/533
+hart=0 retired=3526 stalls=4092 I=12247/4 D=1296/291 L2=0/295
+hart=1 retired=3515 stalls=4122 I=12238/4 D=1293/291 L2=0/295
+hart=2 retired=3508 stalls=4142 I=12238/4 D=1292/291 L2=0/295
+hart=3 retired=3483 stalls=4207 I=12228/4 D=1282/291 L2=0/295
+hart=4 retired=3508 stalls=4145 I=12243/4 D=1295/291 L2=0/295
+hart=5 retired=3494 stalls=4180 I=12231/4 D=1291/291 L2=0/295
+hart=6 retired=3545 stalls=4041 I=12233/4 D=1301/291 L2=0/295
+hart=7 retired=3505 stalls=4142 I=12224/4 D=1283/291 L2=0/295
+waiting=32260 hazards=12653
+read_bytes=34048 write_bytes=4416 contended=3265 busy=8557
+case=fenced n=8 ram=64 delay=11 seed=983
+
+cycles=92757 l3=1052/7180
+hart=0 retired=4664 stalls=86740 I=91824/4 D=0/1025 L2=0/1029
+hart=1 retired=4660 stalls=86753 I=91830/4 D=0/1025 L2=0/1029
+hart=2 retired=4657 stalls=86762 I=91831/4 D=0/1025 L2=0/1029
+hart=3 retired=4654 stalls=86771 I=91831/4 D=0/1025 L2=0/1029
+hart=4 retired=4649 stalls=86784 I=91834/4 D=0/1025 L2=0/1029
+hart=5 retired=4644 stalls=86801 I=91836/4 D=0/1025 L2=0/1029
+hart=6 retired=4637 stalls=86822 I=91845/4 D=0/1025 L2=0/1029
+hart=7 retired=4630 stalls=86839 I=91853/4 D=0/1025 L2=0/1029
+waiting=691640 hazards=6136
+read_bytes=459456 write_bytes=49216 contended=92724 busy=87594
+case=shared n=8 ram=64 delay=11 seed=2026
+
+cycles=16816 l3=2119/1062
+hart=0 retired=2662 stalls=11636 I=16168/5 D=515/470 L2=126/349
+hart=1 retired=2187 stalls=12888 I=16097/5 D=221/508 L2=126/387
+hart=2 retired=1956 stalls=13572 I=16027/5 D=38/541 L2=126/420
+hart=3 retired=1913 stalls=13700 I=15986/5 D=0/549 L2=126/428
+hart=4 retired=2012 stalls=13337 I=15970/5 D=102/526 L2=126/405
+hart=5 retired=1966 stalls=13447 I=15885/5 D=72/530 L2=126/409
+hart=6 retired=1939 stalls=13492 I=15857/5 D=65/528 L2=126/407
+hart=7 retired=2134 stalls=12875 I=15941/5 D=231/497 L2=126/376
+waiting=99759 hazards=15776
+read_bytes=67904 write_bytes=8320 contended=14766 busy=13381
+case=message n=8 ram=64 delay=11 seed=2026
+
+cycles=12139 l3=1835/533
+hart=0 retired=3479 stalls=3986 I=12010/4 D=1268/291 L2=0/295
+hart=1 retired=3490 stalls=3963 I=12013/4 D=1276/291 L2=0/295
+hart=2 retired=3482 stalls=3985 I=12017/4 D=1275/291 L2=0/295
+hart=3 retired=3494 stalls=3958 I=12007/4 D=1283/291 L2=0/295
+hart=4 retired=3465 stalls=4031 I=12014/4 D=1271/291 L2=0/295
+hart=5 retired=3446 stalls=4081 I=12009/4 D=1262/291 L2=0/295
+hart=6 retired=3471 stalls=4020 I=12012/4 D=1276/291 L2=0/295
+hart=7 retired=3444 stalls=4087 I=12003/4 D=1266/291 L2=0/295
+waiting=31228 hazards=12497
+read_bytes=34048 write_bytes=4416 contended=3174 busy=8368
+case=fenced n=8 ram=64 delay=11 seed=2026
+
+cycles=91225 l3=1052/7180
+hart=0 retired=4665 stalls=85206 I=90275/4 D=0/1025 L2=0/1029
+hart=1 retired=4661 stalls=85217 I=90276/4 D=0/1025 L2=0/1029
+hart=2 retired=4656 stalls=85232 I=90284/4 D=0/1025 L2=0/1029
+hart=3 retired=4651 stalls=85247 I=90287/4 D=0/1025 L2=0/1029
+hart=4 retired=4647 stalls=85258 I=90289/4 D=0/1025 L2=0/1029
+hart=5 retired=4641 stalls=85277 I=90294/4 D=0/1025 L2=0/1029
+hart=6 retired=4636 stalls=85292 I=90294/4 D=0/1025 L2=0/1029
+hart=7 retired=4630 stalls=85307 I=90305/4 D=0/1025 L2=0/1029
+waiting=679376 hazards=6136
+read_bytes=459456 write_bytes=49216 contended=91194 busy=86062

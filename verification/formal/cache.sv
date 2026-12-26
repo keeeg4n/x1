@@ -14,9 +14,9 @@ module cache_pair(
         else if(write) memory[wa]<=value;
     end
     line_cache #(2) c0(clk,reset,{56'd0,a0,6'd0},1'b0,fill0,
-        {512{memory[a0]}},write,snoop,hit0,data0,,);
+        {512{memory[a0]}},write,snoop,hit0,data0,,,);
     line_cache #(2) c1(clk,reset,{56'd0,a1,6'd0},1'b0,fill1,
-        {512{memory[a1]}},write,snoop,hit1,data1,,);
+        {512{memory[a1]}},write,snoop,hit1,data1,,,);
     assign violation=(hit0 && data0[0]!=memory[a0]) || (hit1 && data1[0]!=memory[a1]);
     assign shared_hit=hit0 && hit1 && a0==a1;
 endmodule

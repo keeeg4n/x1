@@ -1,0 +1,1738 @@
+core-sky130hd
+123400
+     $scopeinfo                      8
+     sky130_fd_sc_hd__a2111o_1      28
+     sky130_fd_sc_hd__a2111oi_0    137
+     sky130_fd_sc_hd__a211o_2       22
+     sky130_fd_sc_hd__a211oi_1     609
+     sky130_fd_sc_hd__a21bo_2        1
+     sky130_fd_sc_hd__a21boi_0     879
+     sky130_fd_sc_hd__a21o_2        39
+     sky130_fd_sc_hd__a21oi_1    11272
+     sky130_fd_sc_hd__a221o_2        9
+     sky130_fd_sc_hd__a221oi_1     610
+     sky130_fd_sc_hd__a22o_2        50
+     sky130_fd_sc_hd__a22oi_1      366
+     sky130_fd_sc_hd__a311o_2        1
+     sky130_fd_sc_hd__a311oi_1      65
+     sky130_fd_sc_hd__a31o_2       112
+     sky130_fd_sc_hd__a31oi_1     1020
+     sky130_fd_sc_hd__a32o_1         1
+     sky130_fd_sc_hd__a32oi_1       73
+     sky130_fd_sc_hd__a41o_2         1
+     sky130_fd_sc_hd__a41oi_1      106
+     sky130_fd_sc_hd__and2_2       182
+     sky130_fd_sc_hd__and2b_2        1
+     sky130_fd_sc_hd__and3_2       135
+     sky130_fd_sc_hd__clkinv_1    9802
+     sky130_fd_sc_hd__dfxtp_1     1988
+     sky130_fd_sc_hd__edfxtp_1    5373
+     sky130_fd_sc_hd__lpflow_inputiso0p_1     76
+     sky130_fd_sc_hd__maj3_1      1729
+     sky130_fd_sc_hd__mux2_2         3
+     sky130_fd_sc_hd__mux2i_1      613
+     sky130_fd_sc_hd__nand2_1    25711
+     sky130_fd_sc_hd__nand3_1     3508
+     sky130_fd_sc_hd__nand3b_1     324
+     sky130_fd_sc_hd__nand4_1     1471
+     sky130_fd_sc_hd__nor2_1     19228
+     sky130_fd_sc_hd__nor3_1      2864
+     sky130_fd_sc_hd__nor3b_1       90
+     sky130_fd_sc_hd__nor4_1       607
+     sky130_fd_sc_hd__nor4b_1       33
+     sky130_fd_sc_hd__o2111a_1      36
+     sky130_fd_sc_hd__o2111ai_1    587
+     sky130_fd_sc_hd__o211a_1       19
+     sky130_fd_sc_hd__o211ai_1     885
+     sky130_fd_sc_hd__o21a_1       584
+     sky130_fd_sc_hd__o21ai_0    10634
+     sky130_fd_sc_hd__o21ba_2        1
+     sky130_fd_sc_hd__o21bai_1     326
+     sky130_fd_sc_hd__o221a_2       90
+     sky130_fd_sc_hd__o221ai_1    1236
+     sky130_fd_sc_hd__o22a_2         1
+     sky130_fd_sc_hd__o22ai_1      532
+     sky130_fd_sc_hd__o2bb2ai_1      2
+     sky130_fd_sc_hd__o311a_2       27
+     sky130_fd_sc_hd__o311ai_0     223
+     sky130_fd_sc_hd__o31a_2         3
+     sky130_fd_sc_hd__o31ai_1      269
+     sky130_fd_sc_hd__o32a_2         1
+     sky130_fd_sc_hd__o32ai_1        3
+     sky130_fd_sc_hd__o41a_2         2
+     sky130_fd_sc_hd__o41ai_1      133
+     sky130_fd_sc_hd__or2_2        203
+     sky130_fd_sc_hd__or2b_2        23
+     sky130_fd_sc_hd__or3_2         31
+     sky130_fd_sc_hd__or3b_2         2
+     sky130_fd_sc_hd__or4_2        101
+     sky130_fd_sc_hd__xnor2_1     3965
+     sky130_fd_sc_hd__xnor3_4      280
+     sky130_fd_sc_hd__xor2_1     14049
+     sky130_fd_sc_hd__xor3_4         5
+
+   Area for cell type $scopeinfo is unknown!
+area_um2 830283.808
+Startpoint: _233422_ (rising edge-triggered flip-flop clocked by cpu)
+Endpoint: _232520_ (rising edge-triggered flip-flop clocked by cpu)
+            73.1923   data arrival time
+           -73.1923   data arrival time
+           925.3384   slack (MET)
+Total                9.081080e-04 1.344140e-04 3.116829e-07 1.042834e-03 100.0%
+
+devices-sky130hd
+5392
+     $scopeinfo                      4
+     sky130_fd_sc_hd__a2111o_1       2
+     sky130_fd_sc_hd__a2111oi_0     12
+     sky130_fd_sc_hd__a211o_1       15
+     sky130_fd_sc_hd__a211oi_1      35
+     sky130_fd_sc_hd__a21boi_0      21
+     sky130_fd_sc_hd__a21o_1         6
+     sky130_fd_sc_hd__a21oi_1      762
+     sky130_fd_sc_hd__a221o_1        4
+     sky130_fd_sc_hd__a221oi_1      27
+     sky130_fd_sc_hd__a222oi_1     214
+     sky130_fd_sc_hd__a22o_1        18
+     sky130_fd_sc_hd__a22oi_1       87
+     sky130_fd_sc_hd__a2bb2oi_1     19
+     sky130_fd_sc_hd__a311o_1        1
+     sky130_fd_sc_hd__a311oi_1       4
+     sky130_fd_sc_hd__a31o_1         2
+     sky130_fd_sc_hd__a31oi_1       31
+     sky130_fd_sc_hd__a32o_1         2
+     sky130_fd_sc_hd__a41o_1         2
+     sky130_fd_sc_hd__a41oi_1        3
+     sky130_fd_sc_hd__and2_0        27
+     sky130_fd_sc_hd__and3_1        29
+     sky130_fd_sc_hd__and3b_1        2
+     sky130_fd_sc_hd__and4_1         9
+     sky130_fd_sc_hd__clkinv_1     170
+     sky130_fd_sc_hd__dfxtp_1      732
+     sky130_fd_sc_hd__edfxtp_1      72
+     sky130_fd_sc_hd__lpflow_inputiso1p_1     24
+     sky130_fd_sc_hd__lpflow_isobufsrc_1     66
+     sky130_fd_sc_hd__maj3_1        85
+     sky130_fd_sc_hd__mux2_1         9
+     sky130_fd_sc_hd__mux2i_1       57
+     sky130_fd_sc_hd__mux4_2        16
+     sky130_fd_sc_hd__nand2_1     1333
+     sky130_fd_sc_hd__nand2b_1      96
+     sky130_fd_sc_hd__nand3_1       90
+     sky130_fd_sc_hd__nand3b_1      11
+     sky130_fd_sc_hd__nand4_1      105
+     sky130_fd_sc_hd__nand4b_1       8
+     sky130_fd_sc_hd__nand4bb_1      1
+     sky130_fd_sc_hd__nor2_1       371
+     sky130_fd_sc_hd__nor2b_1        9
+     sky130_fd_sc_hd__nor3_1        91
+     sky130_fd_sc_hd__nor3b_1       14
+     sky130_fd_sc_hd__nor4_1        54
+     sky130_fd_sc_hd__nor4b_1       11
+     sky130_fd_sc_hd__nor4bb_1       1
+     sky130_fd_sc_hd__o2111ai_1     11
+     sky130_fd_sc_hd__o211a_1        4
+     sky130_fd_sc_hd__o211ai_1      26
+     sky130_fd_sc_hd__o21a_1         3
+     sky130_fd_sc_hd__o21ai_0      175
+     sky130_fd_sc_hd__o21ba_1        1
+     sky130_fd_sc_hd__o21bai_1       2
+     sky130_fd_sc_hd__o221a_1        1
+     sky130_fd_sc_hd__o221ai_1       3
+     sky130_fd_sc_hd__o22a_1         8
+     sky130_fd_sc_hd__o22ai_1      131
+     sky130_fd_sc_hd__o2bb2ai_1      8
+     sky130_fd_sc_hd__o311a_1        1
+     sky130_fd_sc_hd__o311ai_0       3
+     sky130_fd_sc_hd__o31a_1         2
+     sky130_fd_sc_hd__o31ai_1       10
+     sky130_fd_sc_hd__o32a_1         1
+     sky130_fd_sc_hd__o41ai_1        2
+     sky130_fd_sc_hd__or3_1         27
+     sky130_fd_sc_hd__or3b_1         5
+     sky130_fd_sc_hd__or4_1         12
+     sky130_fd_sc_hd__or4b_1         1
+     sky130_fd_sc_hd__xnor2_1       98
+     sky130_fd_sc_hd__xor2_1        93
+
+   Area for cell type $scopeinfo is unknown!
+area_um2 42326.8448
+Startpoint: _9341_ (rising edge-triggered flip-flop clocked by cpu)
+Endpoint: _9292_ (rising edge-triggered flip-flop clocked by cpu)
+             7.5547   data arrival time
+            -7.5547   data arrival time
+           992.3745   slack (MET)
+Total                7.893931e-05 5.135879e-06 1.598240e-08 8.409117e-05 100.0%
+
+fabric-sky130hd
+6033
+     sky130_fd_sc_hd__a2111oi_0      1
+     sky130_fd_sc_hd__a211oi_1       1
+     sky130_fd_sc_hd__a21boi_0     101
+     sky130_fd_sc_hd__a21o_2         2
+     sky130_fd_sc_hd__a21oi_1      536
+     sky130_fd_sc_hd__a2bb2oi_1      1
+     sky130_fd_sc_hd__a31oi_1        6
+     sky130_fd_sc_hd__a41o_2         1
+     sky130_fd_sc_hd__a41oi_1        1
+     sky130_fd_sc_hd__and2_2         4
+     sky130_fd_sc_hd__and2b_2        1
+     sky130_fd_sc_hd__and3_2        23
+     sky130_fd_sc_hd__clkinv_1     227
+     sky130_fd_sc_hd__dfxtp_1        8
+     sky130_fd_sc_hd__edfxtp_1     138
+     sky130_fd_sc_hd__mux2i_1       14
+     sky130_fd_sc_hd__nand2_1     4124
+     sky130_fd_sc_hd__nand3_1       28
+     sky130_fd_sc_hd__nand4_1       34
+     sky130_fd_sc_hd__nor2_1       279
+     sky130_fd_sc_hd__nor3_1        11
+     sky130_fd_sc_hd__nor4_1        22
+     sky130_fd_sc_hd__o2111a_1      11
+     sky130_fd_sc_hd__o2111ai_1      6
+     sky130_fd_sc_hd__o211a_1        8
+     sky130_fd_sc_hd__o211ai_1       3
+     sky130_fd_sc_hd__o21a_1        15
+     sky130_fd_sc_hd__o21ai_0      296
+     sky130_fd_sc_hd__o21bai_1      14
+     sky130_fd_sc_hd__o221ai_1       1
+     sky130_fd_sc_hd__o22ai_1       19
+     sky130_fd_sc_hd__o2bb2ai_1     16
+     sky130_fd_sc_hd__o311ai_0       1
+     sky130_fd_sc_hd__o31a_2         1
+     sky130_fd_sc_hd__o31ai_1        1
+     sky130_fd_sc_hd__or2_2          4
+     sky130_fd_sc_hd__or4_2          2
+     sky130_fd_sc_hd__xnor2_1       48
+     sky130_fd_sc_hd__xor2_1        24
+area_um2 29066.6272
+Startpoint: _11245_ (rising edge-triggered flip-flop clocked by cpu)
+Endpoint: response[0] (output port clocked by cpu)
+            62.2008   data arrival time
+           -62.2008   data arrival time
+           937.7992   slack (MET)
+Total                2.816015e-05 4.679878e-06 1.329982e-08 3.285333e-05 100.0%
+
+tile-sky130hd
+8438
+     sky130_fd_sc_hd__a2111oi_0      3
+     sky130_fd_sc_hd__a211oi_1       1
+     sky130_fd_sc_hd__a21boi_0      49
+     sky130_fd_sc_hd__a21oi_1     1447
+     sky130_fd_sc_hd__a31oi_1        2
+     sky130_fd_sc_hd__a41oi_1        1
+     sky130_fd_sc_hd__and2_2       272
+     sky130_fd_sc_hd__and3_2         2
+     sky130_fd_sc_hd__and3b_2        1
+     sky130_fd_sc_hd__clkinv_1    1270
+     sky130_fd_sc_hd__dfxtp_1       64
+     sky130_fd_sc_hd__mux2i_1      128
+     sky130_fd_sc_hd__nand2_1      853
+     sky130_fd_sc_hd__nand3_1       77
+     sky130_fd_sc_hd__nand3b_1       3
+     sky130_fd_sc_hd__nand4_1      426
+     sky130_fd_sc_hd__nor2_1      1220
+     sky130_fd_sc_hd__nor3_1        29
+     sky130_fd_sc_hd__nor3b_1        3
+     sky130_fd_sc_hd__nor4_1        25
+     sky130_fd_sc_hd__o2111a_1       1
+     sky130_fd_sc_hd__o2111ai_1      1
+     sky130_fd_sc_hd__o211a_1        1
+     sky130_fd_sc_hd__o211ai_1       1
+     sky130_fd_sc_hd__o21a_1        17
+     sky130_fd_sc_hd__o21ai_0     2415
+     sky130_fd_sc_hd__o21bai_1      67
+     sky130_fd_sc_hd__o41ai_1        2
+     sky130_fd_sc_hd__or2_2          3
+     sky130_fd_sc_hd__or4_2          1
+     sky130_fd_sc_hd__xnor2_1       14
+     sky130_fd_sc_hd__xor2_1        39
+area_um2 41503.5552
+Startpoint: cpu_lock_read (input port clocked by cpu)
+Endpoint: cpu_rdata[48] (output port clocked by cpu)
+            31.5950   data arrival time
+           -31.5950   data arrival time
+           968.4051   slack (MET)
+Total                2.014280e-05 6.431445e-06 1.425727e-08 2.658851e-05 100.0%
+
+cache64-sky130hd
+117997
+     sky130_fd_sc_hd__a21boi_0       1
+     sky130_fd_sc_hd__a21oi_1    17434
+     sky130_fd_sc_hd__a31oi_1       63
+     sky130_fd_sc_hd__clkinv_1    1908
+     sky130_fd_sc_hd__dfxtp_1      200
+     sky130_fd_sc_hd__edfxtp_1   37334
+     sky130_fd_sc_hd__mux2_2       512
+     sky130_fd_sc_hd__mux2i_1     3920
+     sky130_fd_sc_hd__nand2_1    38945
+     sky130_fd_sc_hd__nand3_1      645
+     sky130_fd_sc_hd__nand3b_1       5
+     sky130_fd_sc_hd__nand4_1      175
+     sky130_fd_sc_hd__nor2_1       652
+     sky130_fd_sc_hd__nor3_1        90
+     sky130_fd_sc_hd__nor4_1        32
+     sky130_fd_sc_hd__o211a_1        1
+     sky130_fd_sc_hd__o211ai_1       7
+     sky130_fd_sc_hd__o21a_1      1026
+     sky130_fd_sc_hd__o21ai_0    13735
+     sky130_fd_sc_hd__o21bai_1    1024
+     sky130_fd_sc_hd__or2_2         62
+     sky130_fd_sc_hd__or2b_2         1
+     sky130_fd_sc_hd__or3_2          2
+     sky130_fd_sc_hd__xnor2_1       86
+     sky130_fd_sc_hd__xor2_1       137
+area_um2 1505119.779199
+Startpoint: addr[6] (input port clocked by cpu)
+Endpoint: _159889_ (rising edge-triggered flip-flop clocked by cpu)
+           602.8984   data arrival time
+          -602.8984   data arrival time
+           333.3781   slack (MET)
+Total                5.212497e-03 8.700587e-05 5.288076e-07 5.300032e-03 100.0%
+
+cache128-sky130hd
+230479
+     sky130_fd_sc_hd__a21boi_0       1
+     sky130_fd_sc_hd__a21oi_1    33030
+     sky130_fd_sc_hd__a31oi_1      128
+     sky130_fd_sc_hd__and3_2         2
+     sky130_fd_sc_hd__clkinv_1    4127
+     sky130_fd_sc_hd__dfxtp_1      265
+     sky130_fd_sc_hd__edfxtp_1   73299
+     sky130_fd_sc_hd__mux2_2       512
+     sky130_fd_sc_hd__mux2i_1    22410
+     sky130_fd_sc_hd__nand2_1    88821
+     sky130_fd_sc_hd__nand3_1      134
+     sky130_fd_sc_hd__nand3b_1      67
+     sky130_fd_sc_hd__nand4_1       99
+     sky130_fd_sc_hd__nor2_1       415
+     sky130_fd_sc_hd__nor3_1       189
+     sky130_fd_sc_hd__nor4_1        23
+     sky130_fd_sc_hd__o211ai_1       2
+     sky130_fd_sc_hd__o21ai_0     6658
+     sky130_fd_sc_hd__o21bai_1       1
+     sky130_fd_sc_hd__or2_2         94
+     sky130_fd_sc_hd__or3_2          2
+     sky130_fd_sc_hd__xnor2_1       55
+     sky130_fd_sc_hd__xor2_1       145
+area_um2 2991627.958399
+Startpoint: addr[6] (input port clocked by cpu)
+Endpoint: _316495_ (rising edge-triggered flip-flop clocked by cpu)
+          1366.5499   data arrival time
+          -1366.5499   data arrival time
+          -500.3512   slack (VIOLATED)
+Total                1.241758e-02 1.605421e-04 1.111771e-06 1.257924e-02 100.0%
+
+muldiv-sky130hd
+50292
+     sky130_fd_sc_hd__a2111oi_0      1
+     sky130_fd_sc_hd__a211o_2        7
+     sky130_fd_sc_hd__a211oi_1      50
+     sky130_fd_sc_hd__a21bo_2        2
+     sky130_fd_sc_hd__a21boi_0     300
+     sky130_fd_sc_hd__a21o_2       496
+     sky130_fd_sc_hd__a21oi_1     5053
+     sky130_fd_sc_hd__a221o_2        1
+     sky130_fd_sc_hd__a221oi_1       9
+     sky130_fd_sc_hd__a22o_2         1
+     sky130_fd_sc_hd__a22oi_1      128
+     sky130_fd_sc_hd__a2bb2oi_1     14
+     sky130_fd_sc_hd__a311oi_1       5
+     sky130_fd_sc_hd__a31o_2         5
+     sky130_fd_sc_hd__a31oi_1       33
+     sky130_fd_sc_hd__a32oi_1        5
+     sky130_fd_sc_hd__a41oi_1        7
+     sky130_fd_sc_hd__and2_2       201
+     sky130_fd_sc_hd__and3_2       522
+     sky130_fd_sc_hd__and3b_2        2
+     sky130_fd_sc_hd__clkinv_1    4399
+     sky130_fd_sc_hd__dfxtp_1        3
+     sky130_fd_sc_hd__edfxtp_1     656
+     sky130_fd_sc_hd__lpflow_inputiso0p_1      6
+     sky130_fd_sc_hd__maj3_1      1404
+     sky130_fd_sc_hd__mux2i_1       53
+     sky130_fd_sc_hd__nand2_1    16554
+     sky130_fd_sc_hd__nand3_1     6191
+     sky130_fd_sc_hd__nand3b_1     186
+     sky130_fd_sc_hd__nand4_1      261
+     sky130_fd_sc_hd__nor2_1      3639
+     sky130_fd_sc_hd__nor3_1       204
+     sky130_fd_sc_hd__nor3b_1        7
+     sky130_fd_sc_hd__nor4_1        33
+     sky130_fd_sc_hd__o2111a_1      19
+     sky130_fd_sc_hd__o2111ai_1     13
+     sky130_fd_sc_hd__o211a_1      475
+     sky130_fd_sc_hd__o211ai_1     514
+     sky130_fd_sc_hd__o21a_1       693
+     sky130_fd_sc_hd__o21ai_0     3323
+     sky130_fd_sc_hd__o21bai_1     191
+     sky130_fd_sc_hd__o221a_2        5
+     sky130_fd_sc_hd__o221ai_1      81
+     sky130_fd_sc_hd__o22ai_1       61
+     sky130_fd_sc_hd__o2bb2ai_1    119
+     sky130_fd_sc_hd__o311ai_0       3
+     sky130_fd_sc_hd__o31a_2         1
+     sky130_fd_sc_hd__o31ai_1       21
+     sky130_fd_sc_hd__o41a_2         1
+     sky130_fd_sc_hd__o41ai_1        3
+     sky130_fd_sc_hd__or2_2        108
+     sky130_fd_sc_hd__or2b_2         3
+     sky130_fd_sc_hd__or3_2          1
+     sky130_fd_sc_hd__or4_2          2
+     sky130_fd_sc_hd__xnor2_1      907
+     sky130_fd_sc_hd__xnor3_4      304
+     sky130_fd_sc_hd__xor2_1      2986
+     sky130_fd_sc_hd__xor3_4        20
+area_um2 279372.9408
+Startpoint: _99266_ (rising edge-triggered flip-flop clocked by cpu)
+Endpoint: _99269_ (rising edge-triggered flip-flop clocked by cpu)
+            24.7287   data arrival time
+           -24.7287   data arrival time
+           972.3907   slack (MET)
+Total                1.435966e-04 5.356914e-05 1.131771e-07 1.972789e-04 100.0%
+
+pmp-sky130hd
+71454
+     sky130_fd_sc_hd__a2111oi_0     75
+     sky130_fd_sc_hd__a211o_2       67
+     sky130_fd_sc_hd__a211oi_1     394
+     sky130_fd_sc_hd__a21boi_0      97
+     sky130_fd_sc_hd__a21o_2        51
+     sky130_fd_sc_hd__a21oi_1     5836
+     sky130_fd_sc_hd__a221o_2        2
+     sky130_fd_sc_hd__a221oi_1     205
+     sky130_fd_sc_hd__a22o_2        27
+     sky130_fd_sc_hd__a22oi_1      941
+     sky130_fd_sc_hd__a2bb2oi_1     42
+     sky130_fd_sc_hd__a311oi_1     117
+     sky130_fd_sc_hd__a31o_2        11
+     sky130_fd_sc_hd__a31oi_1     1766
+     sky130_fd_sc_hd__a32oi_1       10
+     sky130_fd_sc_hd__a41oi_1      274
+     sky130_fd_sc_hd__and2_2       150
+     sky130_fd_sc_hd__and2b_2        1
+     sky130_fd_sc_hd__and3_2       182
+     sky130_fd_sc_hd__and3b_2        4
+     sky130_fd_sc_hd__clkinv_1    3354
+     sky130_fd_sc_hd__dfxtp_1      832
+     sky130_fd_sc_hd__lpflow_inputiso0p_1      8
+     sky130_fd_sc_hd__maj3_1       899
+     sky130_fd_sc_hd__mux2i_1        9
+     sky130_fd_sc_hd__nand2_1    18358
+     sky130_fd_sc_hd__nand3_1     5668
+     sky130_fd_sc_hd__nand3b_1     303
+     sky130_fd_sc_hd__nand4_1     2097
+     sky130_fd_sc_hd__nor2_1      9998
+     sky130_fd_sc_hd__nor3_1      1758
+     sky130_fd_sc_hd__nor3b_1      102
+     sky130_fd_sc_hd__nor4_1       416
+     sky130_fd_sc_hd__nor4b_1       98
+     sky130_fd_sc_hd__o2111a_1     102
+     sky130_fd_sc_hd__o2111ai_1    899
+     sky130_fd_sc_hd__o211a_1       59
+     sky130_fd_sc_hd__o211ai_1     989
+     sky130_fd_sc_hd__o21a_1       433
+     sky130_fd_sc_hd__o21ai_0     5536
+     sky130_fd_sc_hd__o21bai_1     377
+     sky130_fd_sc_hd__o221a_2       92
+     sky130_fd_sc_hd__o221ai_1     937
+     sky130_fd_sc_hd__o22a_2        20
+     sky130_fd_sc_hd__o22ai_1      313
+     sky130_fd_sc_hd__o2bb2ai_1     57
+     sky130_fd_sc_hd__o311ai_0      46
+     sky130_fd_sc_hd__o31a_2        27
+     sky130_fd_sc_hd__o31ai_1      165
+     sky130_fd_sc_hd__o41ai_1       69
+     sky130_fd_sc_hd__or2_2         87
+     sky130_fd_sc_hd__or2b_2         4
+     sky130_fd_sc_hd__or3_2         38
+     sky130_fd_sc_hd__or3b_2         1
+     sky130_fd_sc_hd__or4_2          4
+     sky130_fd_sc_hd__xnor2_1      442
+     sky130_fd_sc_hd__xnor3_4       95
+     sky130_fd_sc_hd__xor2_1      6510
+area_um2 392537.7248
+Startpoint: _142010_ (rising edge-triggered flip-flop clocked by cpu)
+Endpoint: ipmp (output port clocked by cpu)
+            10.3910   data arrival time
+           -10.3910   data arrival time
+           989.6091   slack (MET)
+Total                1.878066e-04 7.711881e-05 1.437162e-07 2.650691e-04 100.0%
+
+machine-sky130hd
+9016
+     sky130_fd_sc_hd__a2111oi_0      1
+     sky130_fd_sc_hd__a211oi_1      93
+     sky130_fd_sc_hd__a21boi_0       2
+     sky130_fd_sc_hd__a21o_2         4
+     sky130_fd_sc_hd__a21oi_1     1392
+     sky130_fd_sc_hd__a221oi_1      40
+     sky130_fd_sc_hd__a22oi_1      109
+     sky130_fd_sc_hd__a311oi_1       2
+     sky130_fd_sc_hd__a31o_2         7
+     sky130_fd_sc_hd__a31oi_1        8
+     sky130_fd_sc_hd__a32oi_1        2
+     sky130_fd_sc_hd__a41oi_1        6
+     sky130_fd_sc_hd__and2_2         5
+     sky130_fd_sc_hd__and2b_2        1
+     sky130_fd_sc_hd__and3_2         5
+     sky130_fd_sc_hd__clkinv_1     992
+     sky130_fd_sc_hd__dfxtp_1      987
+     sky130_fd_sc_hd__maj3_1         2
+     sky130_fd_sc_hd__mux2_2        32
+     sky130_fd_sc_hd__mux2i_1       65
+     sky130_fd_sc_hd__nand2_1     2792
+     sky130_fd_sc_hd__nand3_1      249
+     sky130_fd_sc_hd__nand3b_1       9
+     sky130_fd_sc_hd__nand4_1      367
+     sky130_fd_sc_hd__nor2_1       767
+     sky130_fd_sc_hd__nor3_1       102
+     sky130_fd_sc_hd__nor3b_1        3
+     sky130_fd_sc_hd__nor4_1        43
+     sky130_fd_sc_hd__o2111a_1       1
+     sky130_fd_sc_hd__o2111ai_1     30
+     sky130_fd_sc_hd__o211ai_1      13
+     sky130_fd_sc_hd__o21a_1        16
+     sky130_fd_sc_hd__o21ai_0      454
+     sky130_fd_sc_hd__o21bai_1      17
+     sky130_fd_sc_hd__o221a_2       66
+     sky130_fd_sc_hd__o221ai_1       5
+     sky130_fd_sc_hd__o22ai_1      270
+     sky130_fd_sc_hd__o2bb2ai_1      4
+     sky130_fd_sc_hd__o31ai_1        3
+     sky130_fd_sc_hd__o41ai_1        3
+     sky130_fd_sc_hd__or2_2          3
+     sky130_fd_sc_hd__or2b_2         1
+     sky130_fd_sc_hd__or3_2          2
+     sky130_fd_sc_hd__xnor2_1        5
+     sky130_fd_sc_hd__xor2_1        36
+area_um2 57312.4672
+Startpoint: trap (input port clocked by cpu)
+Endpoint: _16071_ (rising edge-triggered flip-flop clocked by cpu)
+            21.4694   data arrival time
+           -21.4694   data arrival time
+           978.3937   slack (MET)
+Total                9.798024e-05 8.147336e-06 2.264455e-08 1.061502e-04 100.0%
+
+sv39-sky130hd
+2960
+     sky130_fd_sc_hd__a211oi_1       1
+     sky130_fd_sc_hd__a21bo_2       18
+     sky130_fd_sc_hd__a21oi_1      321
+     sky130_fd_sc_hd__a311oi_1       1
+     sky130_fd_sc_hd__a31oi_1        1
+     sky130_fd_sc_hd__a32oi_1        1
+     sky130_fd_sc_hd__a41oi_1       10
+     sky130_fd_sc_hd__and2_2         3
+     sky130_fd_sc_hd__clkinv_1      94
+     sky130_fd_sc_hd__dfxtp_1       10
+     sky130_fd_sc_hd__edfxtp_1     735
+     sky130_fd_sc_hd__mux2i_1       13
+     sky130_fd_sc_hd__nand2_1     1142
+     sky130_fd_sc_hd__nand3_1       10
+     sky130_fd_sc_hd__nand3b_1       4
+     sky130_fd_sc_hd__nand4_1       47
+     sky130_fd_sc_hd__nor2_1       204
+     sky130_fd_sc_hd__nor3_1        11
+     sky130_fd_sc_hd__nor3b_1        1
+     sky130_fd_sc_hd__nor4_1        20
+     sky130_fd_sc_hd__o2111a_1       1
+     sky130_fd_sc_hd__o2111ai_1      2
+     sky130_fd_sc_hd__o211a_1        1
+     sky130_fd_sc_hd__o211ai_1      37
+     sky130_fd_sc_hd__o21ai_0      195
+     sky130_fd_sc_hd__o21bai_1       3
+     sky130_fd_sc_hd__o22ai_1        1
+     sky130_fd_sc_hd__o2bb2ai_1      1
+     sky130_fd_sc_hd__o31ai_1        1
+     sky130_fd_sc_hd__o41ai_1        1
+     sky130_fd_sc_hd__or2_2         33
+     sky130_fd_sc_hd__or3_2          1
+     sky130_fd_sc_hd__xnor2_1       36
+area_um2 32172.1056
+Startpoint: va[12] (input port clocked by cpu)
+Endpoint: _4311_ (rising edge-triggered flip-flop clocked by cpu)
+            20.7016   data arrival time
+           -20.7016   data arrival time
+           978.5579   slack (MET)
+Total                7.650784e-05 2.181967e-06 1.144195e-08 7.870125e-05 100.0%
+
+execute-sky130hd
+6248
+     sky130_fd_sc_hd__a2111o_1       1
+     sky130_fd_sc_hd__a2111oi_0      2
+     sky130_fd_sc_hd__a211oi_1       4
+     sky130_fd_sc_hd__a21boi_0      17
+     sky130_fd_sc_hd__a21o_2        12
+     sky130_fd_sc_hd__a21oi_1      918
+     sky130_fd_sc_hd__a221oi_1      13
+     sky130_fd_sc_hd__a22oi_1       54
+     sky130_fd_sc_hd__a31o_2         3
+     sky130_fd_sc_hd__a31oi_1       27
+     sky130_fd_sc_hd__a32oi_1       63
+     sky130_fd_sc_hd__a41oi_1      110
+     sky130_fd_sc_hd__and2_2        22
+     sky130_fd_sc_hd__and3_2         6
+     sky130_fd_sc_hd__and3b_2        1
+     sky130_fd_sc_hd__clkinv_1     637
+     sky130_fd_sc_hd__lpflow_inputiso0p_1      1
+     sky130_fd_sc_hd__maj3_1         9
+     sky130_fd_sc_hd__mux2i_1       54
+     sky130_fd_sc_hd__nand2_1     1212
+     sky130_fd_sc_hd__nand3_1      126
+     sky130_fd_sc_hd__nand3b_1       2
+     sky130_fd_sc_hd__nand4_1       47
+     sky130_fd_sc_hd__nor2_1      1133
+     sky130_fd_sc_hd__nor3_1        82
+     sky130_fd_sc_hd__nor3b_1        2
+     sky130_fd_sc_hd__nor4_1        37
+     sky130_fd_sc_hd__o2111a_1       1
+     sky130_fd_sc_hd__o2111ai_1     34
+     sky130_fd_sc_hd__o211a_1        4
+     sky130_fd_sc_hd__o211ai_1      25
+     sky130_fd_sc_hd__o21a_1        38
+     sky130_fd_sc_hd__o21ai_0      787
+     sky130_fd_sc_hd__o21bai_1      37
+     sky130_fd_sc_hd__o221a_2        1
+     sky130_fd_sc_hd__o221ai_1      13
+     sky130_fd_sc_hd__o22ai_1       72
+     sky130_fd_sc_hd__o2bb2ai_1      1
+     sky130_fd_sc_hd__o311ai_0       1
+     sky130_fd_sc_hd__o31a_2         1
+     sky130_fd_sc_hd__o31ai_1        9
+     sky130_fd_sc_hd__o41ai_1       19
+     sky130_fd_sc_hd__or2_2         61
+     sky130_fd_sc_hd__or4_2          1
+     sky130_fd_sc_hd__xnor2_1      187
+     sky130_fd_sc_hd__xor2_1       361
+area_um2 31829.2768
+Startpoint: ins[23] (input port clocked by cpu)
+Endpoint: result[37] (output port clocked by cpu)
+            15.9066   data arrival time
+           -15.9066   data arrival time
+           984.0934   slack (MET)
+Total                1.018684e-05 5.939091e-06 1.189875e-08 1.613782e-05 100.0%
+
+decompress-sky130hd
+462
+     sky130_fd_sc_hd__a2111oi_0      8
+     sky130_fd_sc_hd__a211oi_1       6
+     sky130_fd_sc_hd__a21oi_1       39
+     sky130_fd_sc_hd__a221oi_1       1
+     sky130_fd_sc_hd__a22oi_1       11
+     sky130_fd_sc_hd__a311oi_1       4
+     sky130_fd_sc_hd__a31oi_1        9
+     sky130_fd_sc_hd__a32oi_1        3
+     sky130_fd_sc_hd__a41oi_1       11
+     sky130_fd_sc_hd__clkinv_1      50
+     sky130_fd_sc_hd__nand2_1       48
+     sky130_fd_sc_hd__nand3_1       54
+     sky130_fd_sc_hd__nand4_1       46
+     sky130_fd_sc_hd__nor2_1        45
+     sky130_fd_sc_hd__nor3_1        13
+     sky130_fd_sc_hd__nor3b_1        1
+     sky130_fd_sc_hd__nor4_1        11
+     sky130_fd_sc_hd__o2111a_1       1
+     sky130_fd_sc_hd__o2111ai_1      8
+     sky130_fd_sc_hd__o211ai_1       5
+     sky130_fd_sc_hd__o21a_1         1
+     sky130_fd_sc_hd__o21ai_0       43
+     sky130_fd_sc_hd__o21bai_1       4
+     sky130_fd_sc_hd__o221ai_1       2
+     sky130_fd_sc_hd__o22a_2         2
+     sky130_fd_sc_hd__o22ai_1       16
+     sky130_fd_sc_hd__o311ai_0       2
+     sky130_fd_sc_hd__o31a_2         7
+     sky130_fd_sc_hd__o31ai_1        4
+     sky130_fd_sc_hd__o32ai_1        3
+     sky130_fd_sc_hd__o41ai_1        4
+area_um2 2539.936
+Startpoint: c[6] (input port clocked by cpu)
+Endpoint: ins[16] (output port clocked by cpu)
+             2.0477   data arrival time
+            -2.0477   data arrival time
+           997.9523   slack (MET)
+Total                9.310490e-07 4.873777e-07 6.395799e-10 1.419066e-06 100.0%
+
+amo-sky130hd
+2172
+     sky130_fd_sc_hd__a211oi_1       4
+     sky130_fd_sc_hd__a21boi_0      11
+     sky130_fd_sc_hd__a21oi_1      241
+     sky130_fd_sc_hd__a221oi_1      43
+     sky130_fd_sc_hd__a22oi_1       34
+     sky130_fd_sc_hd__a2bb2oi_1      1
+     sky130_fd_sc_hd__a31oi_1        5
+     sky130_fd_sc_hd__and2_2         3
+     sky130_fd_sc_hd__and3_2         1
+     sky130_fd_sc_hd__clkinv_1     217
+     sky130_fd_sc_hd__maj3_1         1
+     sky130_fd_sc_hd__nand2_1      760
+     sky130_fd_sc_hd__nand3_1       42
+     sky130_fd_sc_hd__nand3b_1       1
+     sky130_fd_sc_hd__nand4_1       47
+     sky130_fd_sc_hd__nor2_1       230
+     sky130_fd_sc_hd__nor3_1         4
+     sky130_fd_sc_hd__nor4_1         4
+     sky130_fd_sc_hd__o2111a_1       1
+     sky130_fd_sc_hd__o2111ai_1      6
+     sky130_fd_sc_hd__o211a_1        1
+     sky130_fd_sc_hd__o211ai_1      13
+     sky130_fd_sc_hd__o21a_1         2
+     sky130_fd_sc_hd__o21ai_0      367
+     sky130_fd_sc_hd__o21bai_1      11
+     sky130_fd_sc_hd__o221ai_1      16
+     sky130_fd_sc_hd__o22a_2         1
+     sky130_fd_sc_hd__o22ai_1       30
+     sky130_fd_sc_hd__o2bb2ai_1      1
+     sky130_fd_sc_hd__or2_2          7
+     sky130_fd_sc_hd__or2b_2         1
+     sky130_fd_sc_hd__xnor2_1       14
+     sky130_fd_sc_hd__xor2_1        52
+area_um2 10201.0336
+Startpoint: word_op (input port clocked by cpu)
+Endpoint: result[36] (output port clocked by cpu)
+             9.4847   data arrival time
+            -9.4847   data arrival time
+           990.5154   slack (MET)
+Total                3.174164e-06 1.968683e-06 3.876230e-09 5.146724e-06 100.0%
+
+core-nangate45
+134273
+     $scopeinfo                      8
+     AND2_X1                      2099
+     AND3_X1                       413
+     AND4_X1                       451
+     AOI211_X1                     857
+     AOI21_X1                    12978
+     AOI22_X1                     1594
+     DFF_X1                       7361
+     INV_X1                      11972
+     MUX2_X1                      2629
+     NAND2_X1                    28363
+     NAND3_X1                     6737
+     NAND4_X1                     1929
+     NOR2_X1                     13854
+     NOR3_X1                      1949
+     NOR4_X1                       647
+     OAI211_X1                     845
+     OAI21_X1                    15554
+     OAI221_X1                    2041
+     OAI22_X1                      310
+     OR2_X1                        834
+     OR3_X1                        385
+     OR4_X1                         68
+     XNOR2_X1                    15798
+     XOR2_X1                      4597
+
+   Area for cell type $scopeinfo is unknown!
+area_um2 166880.154
+Startpoint: _263040_ (rising edge-triggered flip-flop clocked by cpu)
+Endpoint: _265697_ (rising edge-triggered flip-flop clocked by cpu)
+            37.9970   data arrival time
+           -37.9970   data arrival time
+           961.9671   slack (MET)
+Total                2.639307e-04 4.033775e-05 3.608281e-03 3.912549e-03 100.0%
+
+devices-nangate45
+5323
+     $scopeinfo                      4
+     AND2_X1                        49
+     AND3_X1                        12
+     AND4_X1                        17
+     AOI211_X1                      89
+     AOI21_X1                      892
+     AOI221_X1                      54
+     AOI222_X1                     109
+     AOI22_X1                      341
+     DFF_X1                        804
+     INV_X1                        277
+     MUX2_X1                        86
+     NAND2_X1                      480
+     NAND3_X1                       72
+     NAND4_X1                       87
+     NOR2_X1                       414
+     NOR3_X1                        88
+     NOR4_X1                        78
+     OAI211_X1                     145
+     OAI21_X1                      824
+     OAI221_X1                      38
+     OAI222_X1                      13
+     OAI22_X1                      107
+     OAI33_X1                        2
+     OR2_X1                        116
+     OR3_X1                         26
+     OR4_X1                         12
+     XNOR2_X1                       53
+     XOR2_X1                        34
+
+   Area for cell type $scopeinfo is unknown!
+area_um2 8600.578
+Startpoint: _9451_ (rising edge-triggered flip-flop clocked by cpu)
+Endpoint: _9400_ (rising edge-triggered flip-flop clocked by cpu)
+             2.2454   data arrival time
+            -2.2454   data arrival time
+           997.7198   slack (MET)
+Total                1.042965e-05 1.595589e-06 1.782335e-04 1.902587e-04 100.0%
+
+fabric-nangate45
+5724
+     AND2_X1                      1620
+     AND3_X1                        28
+     AND4_X1                        10
+     AOI211_X1                       1
+     AOI21_X1                      559
+     AOI22_X1                        3
+     DFF_X1                        146
+     INV_X1                        313
+     MUX2_X1                        38
+     NAND2_X1                     1377
+     NAND3_X1                       86
+     NAND4_X1                       42
+     NOR2_X1                        71
+     NOR3_X1                        14
+     NOR4_X1                        20
+     OAI211_X1                       2
+     OAI21_X1                     1314
+     OR2_X1                          4
+     OR3_X1                          1
+     XNOR2_X1                       44
+     XOR2_X1                        31
+area_um2 6144.866
+Startpoint: _10772_ (rising edge-triggered flip-flop clocked by cpu)
+Endpoint: _10768_ (rising edge-triggered flip-flop clocked by cpu)
+            65.3561   data arrival time
+           -65.3561   data arrival time
+           934.6088   slack (MET)
+Total                2.099123e-05 1.395922e-06 1.361439e-04 1.585310e-04 100.0%
+
+tile-nangate45
+7501
+     AND2_X1                      1264
+     AND3_X1                         4
+     AND4_X1                        15
+     AOI211_X1                       1
+     AOI21_X1                     1754
+     DFF_X1                         64
+     INV_X1                        327
+     MUX2_X1                        47
+     NAND2_X1                      661
+     NAND3_X1                       77
+     NAND4_X1                      308
+     NOR2_X1                       275
+     NOR3_X1                         9
+     NOR4_X1                        48
+     OAI211_X1                      19
+     OAI21_X1                     2553
+     OAI221_X1                       2
+     OR2_X1                          2
+     OR3_X1                          1
+     OR4_X1                          7
+     XNOR2_X1                       48
+     XOR2_X1                        15
+area_um2 7964.571999999999
+Startpoint: cpu_addr[43] (input port clocked by cpu)
+Endpoint: cpu_instruction[0] (output port clocked by cpu)
+            38.5968   data arrival time
+           -38.5968   data arrival time
+           961.4033   slack (MET)
+Total                2.511628e-05 1.880687e-06 1.794261e-04 2.064230e-04 100.0%
+
+cache64-nangate45
+228918
+     AND2_X1                        88
+     AND3_X1                        11
+     AND4_X1                        20
+     AOI21_X1                    26049
+     DFF_X1                      37534
+     INV_X1                      36881
+     MUX2_X1                       580
+     NAND2_X1                    76467
+     NAND3_X1                      179
+     NAND4_X1                      154
+     NOR2_X1                        84
+     NOR3_X1                       103
+     NOR4_X1                        35
+     OAI211_X1                       1
+     OAI21_X1                    50490
+     OAI221_X1                       2
+     OR2_X1                          6
+     OR3_X1                          2
+     XNOR2_X1                      196
+     XOR2_X1                        36
+area_um2 334030.032
+Startpoint: addr[6] (input port clocked by cpu)
+Endpoint: _438357_ (rising edge-triggered flip-flop clocked by cpu)
+           666.1198   data arrival time
+          -666.1198   data arrival time
+           332.7493   slack (MET)
+Total                1.021317e-02 4.846532e-05 6.745502e-03 1.700714e-02 100.0%
+
+cache128-nangate45
+351122
+     AND2_X1                       151
+     AND3_X1                        12
+     AND4_X1                        20
+     AOI21_X1                    26003
+     DFF_X1                      73564
+     INV_X1                       4539
+     MUX2_X1                     32819
+     NAND2_X1                   119430
+     NAND3_X1                      102
+     NAND4_X1                      258
+     NOR2_X1                       151
+     NOR3_X1                        16
+     NOR4_X1                        20
+     OAI211_X1                       4
+     OAI21_X1                    93598
+     OR2_X1                          3
+     OR3_X1                        131
+     XNOR2_X1                      233
+     XOR2_X1                        68
+area_um2 620228.210002
+Startpoint: addr[7] (input port clocked by cpu)
+Endpoint: _633531_ (rising edge-triggered flip-flop clocked by cpu)
+           171.4235   data arrival time
+          -171.4235   data arrival time
+           828.2706   slack (MET)
+Total                5.671147e-03 8.580409e-05 1.202006e-02 1.777701e-02 100.0%
+
+muldiv-nangate45
+51659
+     AND2_X1                       587
+     AND3_X1                       891
+     AND4_X1                        31
+     AOI211_X1                      32
+     AOI21_X1                     6746
+     AOI221_X4                       1
+     AOI22_X1                      413
+     DFF_X1                        659
+     INV_X1                       7025
+     MUX2_X1                       187
+     NAND2_X1                    12937
+     NAND3_X1                     3997
+     NAND4_X1                       99
+     NOR2_X1                      7132
+     NOR3_X1                       300
+     NOR4_X1                        54
+     OAI211_X1                    2376
+     OAI21_X1                     2891
+     OAI221_X1                      36
+     OAI22_X1                      229
+     OR2_X1                        289
+     OR3_X1                         88
+     OR4_X1                          1
+     XNOR2_X1                     3414
+     XOR2_X1                      1244
+area_um2 51946.608
+Startpoint: _102889_ (rising edge-triggered flip-flop clocked by cpu)
+Endpoint: _102496_ (rising edge-triggered flip-flop clocked by cpu)
+            12.4527   data arrival time
+           -12.4527   data arrival time
+           987.4680   slack (MET)
+Total                3.826519e-05 1.478049e-05 1.166617e-03 1.219663e-03 100.0%
+
+pmp-nangate45
+74540
+     AND2_X1                      1228
+     AND3_X1                       435
+     AND4_X1                       547
+     AOI211_X1                     678
+     AOI21_X1                     7244
+     AOI22_X1                      793
+     DFF_X1                        832
+     INV_X1                       5203
+     MUX2_X1                         4
+     NAND2_X1                    15391
+     NAND3_X1                     6086
+     NAND4_X1                     3124
+     NOR2_X1                     11203
+     NOR3_X1                      1585
+     NOR4_X1                       591
+     OAI211_X1                    1945
+     OAI21_X1                     6227
+     OAI221_X1                    1225
+     OAI22_X1                      320
+     OR2_X1                        220
+     OR3_X1                        399
+     OR4_X1                         25
+     XNOR2_X1                     9097
+     XOR2_X1                       138
+area_um2 80421.642
+Startpoint: _149007_ (rising edge-triggered flip-flop clocked by cpu)
+Endpoint: deny_fetch (output port clocked by cpu)
+            18.4322   data arrival time
+           -18.4322   data arrival time
+           981.5677   slack (MET)
+Total                7.288999e-05 2.291329e-05 1.770342e-03 1.866145e-03 100.0%
+
+machine-nangate45
+9410
+     AND2_X1                        56
+     AND3_X1                       103
+     AND4_X1                        17
+     AOI211_X1                      52
+     AOI21_X1                     1451
+     AOI22_X1                        7
+     DFF_X1                        987
+     INV_X1                       1092
+     MUX2_X1                        77
+     NAND2_X1                     2347
+     NAND3_X1                      313
+     NAND4_X1                      493
+     NOR2_X1                       958
+     NOR3_X1                        76
+     NOR4_X1                        35
+     OAI211_X1                     257
+     OAI21_X1                      782
+     OAI221_X1                      56
+     OAI22_X1                       98
+     OR2_X1                         45
+     OR3_X1                         12
+     OR4_X1                          3
+     XNOR2_X1                       80
+     XOR2_X1                        13
+area_um2 12397.728
+Startpoint: trap (input port clocked by cpu)
+Endpoint: _18164_ (rising edge-triggered flip-flop clocked by cpu)
+            15.5472   data arrival time
+           -15.5472   data arrival time
+           984.4078   slack (MET)
+Total                2.115198e-05 2.554308e-06 2.558486e-04 2.795549e-04 100.0%
+
+sv39-nangate45
+4708
+     AND2_X1                        27
+     AND3_X1                         2
+     AND4_X1                        10
+     AOI211_X1                       1
+     AOI21_X1                      342
+     DFF_X1                        745
+     INV_X1                        120
+     MUX2_X1                       218
+     NAND2_X1                     1396
+     NAND3_X1                       45
+     NAND4_X1                      699
+     NOR2_X1                       122
+     NOR3_X1                        11
+     NOR4_X1                         8
+     OAI211_X1                       1
+     OAI21_X1                      883
+     OR4_X1                          2
+     XNOR2_X1                       75
+     XOR2_X1                         1
+area_um2 7527.8
+Startpoint: flush (input port clocked by cpu)
+Endpoint: _8570_ (rising edge-triggered flip-flop clocked by cpu)
+            25.7665   data arrival time
+           -25.7665   data arrival time
+           974.1603   slack (MET)
+Total                2.257197e-05 1.274562e-06 1.427853e-04 1.666318e-04 100.0%
+
+execute-nangate45
+6161
+     AND2_X1                       162
+     AND3_X1                        15
+     AND4_X1                        20
+     AOI211_X1                      33
+     AOI21_X1                      997
+     AOI22_X1                       91
+     INV_X1                        782
+     MUX2_X1                       128
+     NAND2_X1                      989
+     NAND3_X1                      133
+     NAND4_X1                      129
+     NOR2_X1                       675
+     NOR3_X1                       104
+     NOR4_X1                        24
+     OAI211_X1                      45
+     OAI21_X1                      875
+     OAI221_X1                      52
+     OAI22_X1                       66
+     OR2_X1                        122
+     OR3_X1                          6
+     OR4_X1                          1
+     XNOR2_X1                      599
+     XOR2_X1                       113
+area_um2 6325.214
+Startpoint: ins[25] (input port clocked by cpu)
+Endpoint: result[47] (output port clocked by cpu)
+             5.2058   data arrival time
+            -5.2058   data arrival time
+           994.7942   slack (MET)
+Total                5.672902e-06 1.677903e-06 1.461866e-04 1.535374e-04 100.0%
+
+decompress-nangate45
+515
+     AND2_X1                         6
+     AND4_X1                         5
+     AOI211_X1                       8
+     AOI21_X1                       76
+     AOI22_X1                       21
+     INV_X1                         57
+     NAND2_X1                       50
+     NAND3_X1                       53
+     NAND4_X1                       60
+     NOR2_X1                        56
+     NOR3_X1                        34
+     NOR4_X1                        10
+     OAI211_X1                      12
+     OAI21_X1                       50
+     OAI221_X1                       2
+     OAI22_X1                       15
+area_um2 526.68
+Startpoint: c[13] (input port clocked by cpu)
+Endpoint: ins[29] (output port clocked by cpu)
+             0.7003   data arrival time
+            -0.7003   data arrival time
+           999.2997   slack (MET)
+Total                2.963091e-07 1.522451e-07 1.149826e-05 1.194682e-05 100.0%
+
+amo-nangate45
+2240
+     AND2_X1                        25
+     AND3_X1                         4
+     AND4_X1                         1
+     AOI211_X1                      23
+     AOI21_X1                      143
+     AOI22_X1                       94
+     INV_X1                        302
+     MUX2_X1                         1
+     NAND2_X1                      452
+     NAND3_X1                       66
+     NAND4_X1                       34
+     NOR2_X1                       386
+     NOR3_X1                         9
+     NOR4_X1                         2
+     OAI211_X1                      81
+     OAI21_X1                      482
+     OAI221_X1                       9
+     OAI22_X1                       21
+     OR2_X1                          2
+     OR3_X1                          1
+     OR4_X1                          1
+     XNOR2_X1                       88
+     XOR2_X1                        13
+area_um2 2129.33
+Startpoint: word_op (input port clocked by cpu)
+Endpoint: result[62] (output port clocked by cpu)
+             5.3342   data arrival time
+            -5.3342   data arrival time
+           994.6658   slack (MET)
+Total                2.025298e-06 6.290384e-07 4.861849e-05 5.127283e-05 100.0%
+
+core-asap7
+131037
+     $scopeinfo                      8
+     A2O1A1Ixp33_ASAP7_75t_R      6468
+     A2O1A1O1Ixp25_ASAP7_75t_R     933
+     AND2x2_ASAP7_75t_R            304
+     AND3x1_ASAP7_75t_R            263
+     AND4x2_ASAP7_75t_R             93
+     AO211x2_ASAP7_75t_R             2
+     AO21x1_ASAP7_75t_R            838
+     AO221x2_ASAP7_75t_R            15
+     AO22x1_ASAP7_75t_R             57
+     AO31x2_ASAP7_75t_R              2
+     AO32x1_ASAP7_75t_R              5
+     AOI211xp5_ASAP7_75t_R         809
+     AOI21xp33_ASAP7_75t_R        7246
+     AOI221xp5_ASAP7_75t_R         728
+     AOI22xp33_ASAP7_75t_R        1384
+     AOI311xp33_ASAP7_75t_R        212
+     AOI31xp33_ASAP7_75t_R         787
+     AOI32xp33_ASAP7_75t_R          81
+     DFFHQNx1_ASAP7_75t_R         7361
+     INVx1_ASAP7_75t_R           14012
+     MAJIxp5_ASAP7_75t_R          6020
+     MAJx3_ASAP7_75t_R              69
+     NAND2xp33_ASAP7_75t_R       18808
+     NAND3xp33_ASAP7_75t_R        4549
+     NAND4xp25_ASAP7_75t_R         928
+     NAND5xp2_ASAP7_75t_R          376
+     NOR2xp33_ASAP7_75t_R        21146
+     NOR3xp33_ASAP7_75t_R         2806
+     NOR4xp25_ASAP7_75t_R          707
+     NOR5xp2_ASAP7_75t_R           415
+     O2A1O1Ixp33_ASAP7_75t_R      3771
+     OA211x2_ASAP7_75t_R            70
+     OA21x2_ASAP7_75t_R            366
+     OA22x2_ASAP7_75t_R             48
+     OA31x2_ASAP7_75t_R             28
+     OAI211xp5_ASAP7_75t_R         514
+     OAI21xp33_ASAP7_75t_R       11306
+     OAI221xp5_ASAP7_75t_R         861
+     OAI22xp33_ASAP7_75t_R         835
+     OAI311xp33_ASAP7_75t_R        483
+     OAI31xp33_ASAP7_75t_R        1213
+     OAI32xp33_ASAP7_75t_R          29
+     OR2x4_ASAP7_75t_R              50
+     OR3x1_ASAP7_75t_R             261
+     OR4x2_ASAP7_75t_R              45
+     XNOR2x2_ASAP7_75t_R          4798
+     XOR2x2_ASAP7_75t_R           8927
+
+   Area for cell type $scopeinfo is unknown!
+area_um2 12012.52032
+Startpoint: _256492_ (rising edge-triggered flip-flop clocked by cpu)
+Endpoint: _255590_ (rising edge-triggered flip-flop clocked by cpu)
+          10079.8975   data arrival time
+          -10079.8975   data arrival time
+          989875.6250   slack (MET)
+Total                1.804237e-05 4.017606e-06 2.396817e-05 4.602814e-05 100.0%
+
+devices-asap7
+5080
+     $scopeinfo                      4
+     A2O1A1Ixp33_ASAP7_75t_R        60
+     A2O1A1O1Ixp25_ASAP7_75t_R      18
+     AND2x2_ASAP7_75t_R             38
+     AND3x1_ASAP7_75t_R             24
+     AND4x1_ASAP7_75t_R             15
+     AND5x1_ASAP7_75t_R              6
+     AO21x1_ASAP7_75t_R             39
+     AO221x1_ASAP7_75t_R             1
+     AO222x2_ASAP7_75t_R             1
+     AO22x1_ASAP7_75t_R             13
+     AOI211xp5_ASAP7_75t_R          81
+     AOI21xp33_ASAP7_75t_R         132
+     AOI221xp5_ASAP7_75t_R          58
+     AOI222xp33_ASAP7_75t_R          1
+     AOI22xp33_ASAP7_75t_R         151
+     AOI311xp33_ASAP7_75t_R          4
+     AOI31xp33_ASAP7_75t_R          33
+     AOI321xp33_ASAP7_75t_R          1
+     AOI32xp33_ASAP7_75t_R           1
+     DFFHQNx1_ASAP7_75t_R          804
+     INVx1_ASAP7_75t_R             412
+     MAJIxp5_ASAP7_75t_R            96
+     MAJx2_ASAP7_75t_R               5
+     NAND2xp33_ASAP7_75t_R         825
+     NAND3xp33_ASAP7_75t_R          63
+     NAND4xp25_ASAP7_75t_R          31
+     NAND5xp2_ASAP7_75t_R           21
+     NOR2xp33_ASAP7_75t_R          308
+     NOR3xp33_ASAP7_75t_R           65
+     NOR4xp25_ASAP7_75t_R           26
+     NOR5xp2_ASAP7_75t_R            20
+     O2A1O1Ixp33_ASAP7_75t_R       150
+     OA211x2_ASAP7_75t_R            10
+     OA21x2_ASAP7_75t_R             19
+     OA222x2_ASAP7_75t_R             1
+     OA22x2_ASAP7_75t_R              2
+     OAI211xp5_ASAP7_75t_R         650
+     OAI21xp33_ASAP7_75t_R         229
+     OAI221xp5_ASAP7_75t_R          45
+     OAI222xp33_ASAP7_75t_R        107
+     OAI22xp33_ASAP7_75t_R         245
+     OAI311xp33_ASAP7_75t_R          4
+     OAI31xp33_ASAP7_75t_R          31
+     OAI32xp33_ASAP7_75t_R           2
+     OR2x2_ASAP7_75t_R              57
+     OR3x1_ASAP7_75t_R              15
+     OR4x1_ASAP7_75t_R              73
+     OR5x1_ASAP7_75t_R              11
+     XNOR2xp5_ASAP7_75t_R           51
+     XOR2xp5_ASAP7_75t_R            21
+
+   Area for cell type $scopeinfo is unknown!
+area_um2 567.3807
+Startpoint: reset (input port clocked by cpu)
+Endpoint: _09598_ (rising edge-triggered flip-flop clocked by cpu)
+          1427.0322   data arrival time
+          -1427.0322   data arrival time
+          998554.3750   slack (MET)
+Total                1.207355e-06 1.499546e-07 1.235347e-06 2.592657e-06 100.0%
+
+fabric-asap7
+4995
+     A2O1A1Ixp33_ASAP7_75t_R       719
+     A2O1A1O1Ixp25_ASAP7_75t_R      34
+     AND2x2_ASAP7_75t_R              7
+     AND3x1_ASAP7_75t_R              1
+     AO21x1_ASAP7_75t_R            141
+     AOI211xp5_ASAP7_75t_R           1
+     AOI21xp33_ASAP7_75t_R         498
+     AOI22xp33_ASAP7_75t_R           2
+     AOI31xp33_ASAP7_75t_R           1
+     DFFHQNx1_ASAP7_75t_R          146
+     INVx1_ASAP7_75t_R             259
+     NAND2xp33_ASAP7_75t_R        2137
+     NAND3xp33_ASAP7_75t_R          70
+     NAND4xp25_ASAP7_75t_R          47
+     NAND5xp2_ASAP7_75t_R            6
+     NOR2xp33_ASAP7_75t_R           80
+     NOR3xp33_ASAP7_75t_R           21
+     NOR4xp25_ASAP7_75t_R           28
+     NOR5xp2_ASAP7_75t_R             4
+     O2A1O1Ixp33_ASAP7_75t_R       166
+     OA21x2_ASAP7_75t_R             36
+     OAI211xp5_ASAP7_75t_R          10
+     OAI21xp33_ASAP7_75t_R         564
+     OAI311xp33_ASAP7_75t_R          1
+     OAI31xp33_ASAP7_75t_R           2
+     OR2x4_ASAP7_75t_R               1
+     OR4x2_ASAP7_75t_R               1
+     XNOR2x2_ASAP7_75t_R             5
+     XOR2x2_ASAP7_75t_R              7
+area_um2 377.08254
+Startpoint: _9174_ (rising edge-triggered flip-flop clocked by cpu)
+Endpoint: response[0] (output port clocked by cpu)
+          9047.1572   data arrival time
+          -9047.1572   data arrival time
+          990952.8125   slack (MET)
+Total                6.204687e-07 1.196210e-07 5.977050e-07 1.337795e-06 100.0%
+
+tile-asap7
+6308
+     A2O1A1Ixp33_ASAP7_75t_R      1507
+     A2O1A1O1Ixp25_ASAP7_75t_R       5
+     AND2x2_ASAP7_75t_R           1025
+     AND3x1_ASAP7_75t_R              3
+     AND4x2_ASAP7_75t_R              7
+     AO21x1_ASAP7_75t_R              1
+     AOI211xp5_ASAP7_75t_R           2
+     AOI21xp33_ASAP7_75t_R         910
+     AOI311xp33_ASAP7_75t_R          3
+     AOI31xp33_ASAP7_75t_R           1
+     DFFHQNx1_ASAP7_75t_R           64
+     INVx1_ASAP7_75t_R             679
+     NAND2xp33_ASAP7_75t_R         255
+     NAND3xp33_ASAP7_75t_R           9
+     NAND4xp25_ASAP7_75t_R          22
+     NAND5xp2_ASAP7_75t_R          525
+     NOR2xp33_ASAP7_75t_R           28
+     NOR3xp33_ASAP7_75t_R           32
+     NOR4xp25_ASAP7_75t_R           51
+     NOR5xp2_ASAP7_75t_R             7
+     O2A1O1Ixp33_ASAP7_75t_R        64
+     OA21x2_ASAP7_75t_R              1
+     OAI21xp33_ASAP7_75t_R        1031
+     OAI311xp33_ASAP7_75t_R          1
+     OR3x1_ASAP7_75t_R               1
+     OR4x2_ASAP7_75t_R              11
+     XNOR2x2_ASAP7_75t_R             1
+     XOR2x2_ASAP7_75t_R             62
+area_um2 511.20395999999994
+Startpoint: cpu_addr[27] (input port clocked by cpu)
+Endpoint: _11804_ (rising edge-triggered flip-flop clocked by cpu)
+          24521.3086   data arrival time
+          -24521.3086   data arrival time
+          975448.8750   slack (MET)
+Total                7.180158e-07 1.627374e-07 9.394878e-07 1.820241e-06 100.0%
+
+cache64-asap7
+191679
+     A2O1A1Ixp33_ASAP7_75t_R     20424
+     AND2x2_ASAP7_75t_R              8
+     AND3x1_ASAP7_75t_R              4
+     AND4x2_ASAP7_75t_R              6
+     AO211x2_ASAP7_75t_R            39
+     AO21x1_ASAP7_75t_R            120
+     AO31x2_ASAP7_75t_R             64
+     AOI211xp5_ASAP7_75t_R           1
+     AOI21xp33_ASAP7_75t_R       12470
+     AOI221xp5_ASAP7_75t_R           1
+     DFFHQNx1_ASAP7_75t_R        37534
+     INVx1_ASAP7_75t_R           18882
+     NAND2xp33_ASAP7_75t_R         667
+     NAND3xp33_ASAP7_75t_R        1220
+     NAND4xp25_ASAP7_75t_R       36235
+     NAND5xp2_ASAP7_75t_R           13
+     NOR2xp33_ASAP7_75t_R        19938
+     NOR3xp33_ASAP7_75t_R          157
+     NOR4xp25_ASAP7_75t_R           57
+     NOR5xp2_ASAP7_75t_R             5
+     O2A1O1Ixp33_ASAP7_75t_R        64
+     OAI211xp5_ASAP7_75t_R          12
+     OAI21xp33_ASAP7_75t_R       43467
+     OAI311xp33_ASAP7_75t_R         64
+     OAI31xp33_ASAP7_75t_R          10
+     OR2x4_ASAP7_75t_R               1
+     OR3x1_ASAP7_75t_R               6
+     OR4x2_ASAP7_75t_R               3
+     XNOR2x2_ASAP7_75t_R            47
+     XOR2x2_ASAP7_75t_R            160
+area_um2 22198.74984
+Startpoint: addr[8] (input port clocked by cpu)
+Endpoint: _347832_ (rising edge-triggered flip-flop clocked by cpu)
+          306536.4688   data arrival time
+          -306536.4688   data arrival time
+          692868.1875   slack (MET)
+Total                5.179344e-04 4.635160e-06 4.909029e-05 5.716599e-04 100.0%
+
+cache128-asap7
+376848
+     A2O1A1Ixp33_ASAP7_75t_R     39943
+     AND2x2_ASAP7_75t_R             15
+     AND3x1_ASAP7_75t_R              6
+     AND4x2_ASAP7_75t_R              2
+     AO21x1_ASAP7_75t_R           1128
+     AOI211xp5_ASAP7_75t_R           1
+     AOI21xp33_ASAP7_75t_R       24848
+     AOI31xp33_ASAP7_75t_R           6
+     DFFHQNx1_ASAP7_75t_R        73564
+     INVx1_ASAP7_75t_R           36933
+     NAND2xp33_ASAP7_75t_R        1827
+     NAND3xp33_ASAP7_75t_R       72106
+     NAND4xp25_ASAP7_75t_R         175
+     NAND5xp2_ASAP7_75t_R          140
+     NOR2xp33_ASAP7_75t_R        39654
+     NOR3xp33_ASAP7_75t_R          180
+     NOR4xp25_ASAP7_75t_R           40
+     NOR5xp2_ASAP7_75t_R            13
+     O2A1O1Ixp33_ASAP7_75t_R       191
+     OA21x2_ASAP7_75t_R              4
+     OA221x2_ASAP7_75t_R             1
+     OAI211xp5_ASAP7_75t_R          10
+     OAI21xp33_ASAP7_75t_R       85612
+     OAI221xp5_ASAP7_75t_R          55
+     OAI31xp33_ASAP7_75t_R         194
+     OR2x4_ASAP7_75t_R              20
+     OR3x1_ASAP7_75t_R               5
+     OR4x2_ASAP7_75t_R               1
+     XNOR2x2_ASAP7_75t_R           106
+     XOR2x2_ASAP7_75t_R             68
+area_um2 42509.6667
+Startpoint: addr[8] (input port clocked by cpu)
+Endpoint: _682753_ (rising edge-triggered flip-flop clocked by cpu)
+          517493.2188   data arrival time
+          -517493.2188   data arrival time
+          481720.4062   slack (MET)
+Total                3.017395e-04 8.259239e-06 9.714585e-05 4.071446e-04 100.0%
+
+muldiv-asap7
+53887
+     A2O1A1Ixp33_ASAP7_75t_R       889
+     A2O1A1O1Ixp25_ASAP7_75t_R      41
+     AND2x2_ASAP7_75t_R            514
+     AND3x1_ASAP7_75t_R            526
+     AND4x2_ASAP7_75t_R             10
+     AO211x2_ASAP7_75t_R             2
+     AO21x1_ASAP7_75t_R            882
+     AO221x2_ASAP7_75t_R             2
+     AO22x1_ASAP7_75t_R             13
+     AO31x2_ASAP7_75t_R              1
+     AO32x1_ASAP7_75t_R              1
+     AOI211xp5_ASAP7_75t_R         519
+     AOI21xp33_ASAP7_75t_R        5500
+     AOI221xp5_ASAP7_75t_R          23
+     AOI22xp33_ASAP7_75t_R         245
+     AOI311xp33_ASAP7_75t_R          5
+     AOI31xp33_ASAP7_75t_R          15
+     DFFHQNx1_ASAP7_75t_R          659
+     INVx1_ASAP7_75t_R            5136
+     MAJIxp5_ASAP7_75t_R          4309
+     MAJx3_ASAP7_75t_R             911
+     NAND2xp33_ASAP7_75t_R        5835
+     NAND3xp33_ASAP7_75t_R        5540
+     NAND4xp25_ASAP7_75t_R          63
+     NAND5xp2_ASAP7_75t_R           11
+     NOR2xp33_ASAP7_75t_R         7075
+     NOR3xp33_ASAP7_75t_R         3899
+     NOR4xp25_ASAP7_75t_R           84
+     NOR5xp2_ASAP7_75t_R            13
+     O2A1O1Ixp33_ASAP7_75t_R       111
+     OA211x2_ASAP7_75t_R             3
+     OA21x2_ASAP7_75t_R             60
+     OA22x2_ASAP7_75t_R              4
+     OAI211xp5_ASAP7_75t_R        1007
+     OAI21xp33_ASAP7_75t_R        6503
+     OAI221xp5_ASAP7_75t_R          33
+     OAI22xp33_ASAP7_75t_R         114
+     OAI311xp33_ASAP7_75t_R         20
+     OAI31xp33_ASAP7_75t_R          54
+     OAI32xp33_ASAP7_75t_R           1
+     OR2x4_ASAP7_75t_R              65
+     OR3x1_ASAP7_75t_R              55
+     OR4x2_ASAP7_75t_R               2
+     XNOR2x2_ASAP7_75t_R          1063
+     XOR2x2_ASAP7_75t_R           2069
+area_um2 4287.05946
+Startpoint: _107374_ (rising edge-triggered flip-flop clocked by cpu)
+Endpoint: _107412_ (rising edge-triggered flip-flop clocked by cpu)
+          3145.7065   data arrival time
+          -3145.7065   data arrival time
+          996837.0000   slack (MET)
+Total                3.243278e-06 1.728776e-06 7.558783e-06 1.253084e-05 100.0%
+
+pmp-asap7
+71549
+     A2O1A1Ixp33_ASAP7_75t_R      3506
+     A2O1A1O1Ixp25_ASAP7_75t_R     713
+     AND2x2_ASAP7_75t_R            239
+     AND3x1_ASAP7_75t_R            113
+     AND4x2_ASAP7_75t_R            159
+     AO211x2_ASAP7_75t_R             4
+     AO21x1_ASAP7_75t_R            444
+     AO221x2_ASAP7_75t_R            30
+     AO22x1_ASAP7_75t_R            248
+     AO31x2_ASAP7_75t_R              3
+     AO32x1_ASAP7_75t_R              5
+     AOI211xp5_ASAP7_75t_R         743
+     AOI21xp33_ASAP7_75t_R        4491
+     AOI221xp5_ASAP7_75t_R         712
+     AOI22xp33_ASAP7_75t_R        2250
+     AOI311xp33_ASAP7_75t_R       1045
+     AOI31xp33_ASAP7_75t_R         773
+     AOI32xp33_ASAP7_75t_R          21
+     DFFHQNx1_ASAP7_75t_R          832
+     INVx1_ASAP7_75t_R            4767
+     MAJIxp5_ASAP7_75t_R          4463
+     MAJx3_ASAP7_75t_R              11
+     NAND2xp33_ASAP7_75t_R       13943
+     NAND3xp33_ASAP7_75t_R        1758
+     NAND4xp25_ASAP7_75t_R        1026
+     NAND5xp2_ASAP7_75t_R          492
+     NOR2xp33_ASAP7_75t_R        10130
+     NOR3xp33_ASAP7_75t_R         1496
+     NOR4xp25_ASAP7_75t_R          950
+     NOR5xp2_ASAP7_75t_R           419
+     O2A1O1Ixp33_ASAP7_75t_R      2831
+     OA211x2_ASAP7_75t_R            16
+     OA21x2_ASAP7_75t_R            223
+     OA221x2_ASAP7_75t_R             3
+     OA22x2_ASAP7_75t_R             34
+     OA31x2_ASAP7_75t_R              3
+     OAI211xp5_ASAP7_75t_R        1088
+     OAI21xp33_ASAP7_75t_R        3603
+     OAI221xp5_ASAP7_75t_R        1016
+     OAI22xp33_ASAP7_75t_R        1110
+     OAI311xp33_ASAP7_75t_R       1366
+     OAI31xp33_ASAP7_75t_R        1140
+     OAI32xp33_ASAP7_75t_R          21
+     OR2x4_ASAP7_75t_R              41
+     OR3x1_ASAP7_75t_R             114
+     OR4x2_ASAP7_75t_R              59
+     XNOR2x2_ASAP7_75t_R           182
+     XOR2x2_ASAP7_75t_R           2913
+area_um2 5778.054
+Startpoint: _142401_ (rising edge-triggered flip-flop clocked by cpu)
+Endpoint: ipmp (output port clocked by cpu)
+          5624.7622   data arrival time
+          -5624.7622   data arrival time
+          994375.2500   slack (MET)
+Total                5.205055e-06 2.301735e-06 9.034158e-06 1.654095e-05 100.0%
+
+machine-asap7
+8023
+     A2O1A1Ixp33_ASAP7_75t_R       333
+     A2O1A1O1Ixp25_ASAP7_75t_R     525
+     AND2x2_ASAP7_75t_R              9
+     AND3x1_ASAP7_75t_R             71
+     AND4x2_ASAP7_75t_R              1
+     AO211x2_ASAP7_75t_R             1
+     AO21x1_ASAP7_75t_R            118
+     AO22x1_ASAP7_75t_R              2
+     AO32x1_ASAP7_75t_R              1
+     AOI211xp5_ASAP7_75t_R         109
+     AOI21xp33_ASAP7_75t_R         232
+     AOI221xp5_ASAP7_75t_R           2
+     AOI22xp33_ASAP7_75t_R          66
+     AOI311xp33_ASAP7_75t_R          4
+     AOI31xp33_ASAP7_75t_R          17
+     AOI32xp33_ASAP7_75t_R           5
+     DFFHQNx1_ASAP7_75t_R          987
+     INVx1_ASAP7_75t_R            1281
+     MAJIxp5_ASAP7_75t_R             4
+     NAND2xp33_ASAP7_75t_R        1725
+     NAND3xp33_ASAP7_75t_R         215
+     NAND4xp25_ASAP7_75t_R         289
+     NAND5xp2_ASAP7_75t_R           32
+     NOR2xp33_ASAP7_75t_R          360
+     NOR3xp33_ASAP7_75t_R          100
+     NOR4xp25_ASAP7_75t_R          107
+     NOR5xp2_ASAP7_75t_R            32
+     O2A1O1Ixp33_ASAP7_75t_R       526
+     OAI211xp5_ASAP7_75t_R          75
+     OAI21xp33_ASAP7_75t_R         302
+     OAI221xp5_ASAP7_75t_R         238
+     OAI22xp33_ASAP7_75t_R         103
+     OAI311xp33_ASAP7_75t_R          2
+     OAI31xp33_ASAP7_75t_R          95
+     OAI32xp33_ASAP7_75t_R           6
+     OR2x4_ASAP7_75t_R               3
+     OR3x1_ASAP7_75t_R               8
+     OR4x2_ASAP7_75t_R               9
+     XNOR2x2_ASAP7_75t_R             9
+     XOR2x2_ASAP7_75t_R             19
+area_um2 804.49524
+Startpoint: ins[28] (input port clocked by cpu)
+Endpoint: _15464_ (rising edge-triggered flip-flop clocked by cpu)
+          3844.3938   data arrival time
+          -3844.3938   data arrival time
+          996143.3125   slack (MET)
+Total                1.572646e-06 2.218920e-07 1.630972e-06 3.425510e-06 100.0%
+
+sv39-asap7
+4239
+     A2O1A1Ixp33_ASAP7_75t_R       363
+     A2O1A1O1Ixp25_ASAP7_75t_R       2
+     AND2x2_ASAP7_75t_R             30
+     AND4x2_ASAP7_75t_R              5
+     AO21x1_ASAP7_75t_R             29
+     AOI211xp5_ASAP7_75t_R           9
+     AOI21xp33_ASAP7_75t_R         179
+     AOI31xp33_ASAP7_75t_R           7
+     AOI32xp33_ASAP7_75t_R           1
+     DFFHQNx1_ASAP7_75t_R          745
+     INVx1_ASAP7_75t_R             448
+     NAND2xp33_ASAP7_75t_R         263
+     NAND3xp33_ASAP7_75t_R          14
+     NAND4xp25_ASAP7_75t_R          30
+     NAND5xp2_ASAP7_75t_R          664
+     NOR2xp33_ASAP7_75t_R          404
+     NOR3xp33_ASAP7_75t_R           43
+     NOR4xp25_ASAP7_75t_R           32
+     NOR5xp2_ASAP7_75t_R            20
+     O2A1O1Ixp33_ASAP7_75t_R        27
+     OA21x2_ASAP7_75t_R             30
+     OAI211xp5_ASAP7_75t_R           2
+     OAI21xp33_ASAP7_75t_R         847
+     OAI22xp33_ASAP7_75t_R           1
+     OAI311xp33_ASAP7_75t_R          1
+     OAI31xp33_ASAP7_75t_R           2
+     OAI32xp33_ASAP7_75t_R           1
+     OR2x4_ASAP7_75t_R               1
+     OR3x1_ASAP7_75t_R              13
+     OR4x2_ASAP7_75t_R               3
+     XNOR2x2_ASAP7_75t_R            12
+     XOR2x2_ASAP7_75t_R             11
+area_um2 480.54222
+Startpoint: va[13] (input port clocked by cpu)
+Endpoint: _7749_ (rising edge-triggered flip-flop clocked by cpu)
+          7547.5200   data arrival time
+          -7547.5200   data arrival time
+          992425.5000   slack (MET)
+Total                1.298803e-06 1.096732e-07 1.024945e-06 2.433422e-06 100.0%
+
+execute-asap7
+6009
+     A2O1A1Ixp33_ASAP7_75t_R       457
+     A2O1A1O1Ixp25_ASAP7_75t_R     156
+     AND2x2_ASAP7_75t_R            131
+     AND3x1_ASAP7_75t_R             13
+     AND4x2_ASAP7_75t_R             10
+     AO21x1_ASAP7_75t_R            126
+     AO221x2_ASAP7_75t_R             3
+     AO22x1_ASAP7_75t_R              5
+     AO31x2_ASAP7_75t_R             12
+     AOI211xp5_ASAP7_75t_R          92
+     AOI21xp33_ASAP7_75t_R         586
+     AOI221xp5_ASAP7_75t_R           7
+     AOI22xp33_ASAP7_75t_R         110
+     AOI311xp33_ASAP7_75t_R          1
+     AOI31xp33_ASAP7_75t_R          89
+     AOI32xp33_ASAP7_75t_R          51
+     INVx1_ASAP7_75t_R             634
+     MAJIxp5_ASAP7_75t_R           167
+     MAJx3_ASAP7_75t_R               4
+     NAND2xp33_ASAP7_75t_R         724
+     NAND3xp33_ASAP7_75t_R         143
+     NAND4xp25_ASAP7_75t_R          61
+     NAND5xp2_ASAP7_75t_R            9
+     NOR2xp33_ASAP7_75t_R          634
+     NOR3xp33_ASAP7_75t_R           81
+     NOR4xp25_ASAP7_75t_R           24
+     NOR5xp2_ASAP7_75t_R            24
+     O2A1O1Ixp33_ASAP7_75t_R       340
+     OA211x2_ASAP7_75t_R            33
+     OA21x2_ASAP7_75t_R             51
+     OAI211xp5_ASAP7_75t_R          65
+     OAI21xp33_ASAP7_75t_R         631
+     OAI221xp5_ASAP7_75t_R          16
+     OAI22xp33_ASAP7_75t_R          67
+     OAI311xp33_ASAP7_75t_R          3
+     OAI31xp33_ASAP7_75t_R          43
+     OR2x4_ASAP7_75t_R               6
+     OR3x1_ASAP7_75t_R              10
+     OR4x2_ASAP7_75t_R               1
+     XNOR2x2_ASAP7_75t_R           182
+     XOR2x2_ASAP7_75t_R            207
+area_um2 481.18374
+Startpoint: ins[5] (input port clocked by cpu)
+Endpoint: result[23] (output port clocked by cpu)
+          2724.9854   data arrival time
+          -2724.9854   data arrival time
+          997275.0625   slack (MET)
+Total                3.862079e-07 1.734345e-07 8.219592e-07 1.381602e-06 100.0%
+
+decompress-asap7
+426
+     A2O1A1Ixp33_ASAP7_75t_R        14
+     A2O1A1O1Ixp25_ASAP7_75t_R       7
+     AND2x2_ASAP7_75t_R              1
+     AND3x1_ASAP7_75t_R              5
+     AO21x1_ASAP7_75t_R              1
+     AOI211xp5_ASAP7_75t_R          18
+     AOI21xp33_ASAP7_75t_R          36
+     AOI221xp5_ASAP7_75t_R           5
+     AOI311xp33_ASAP7_75t_R          6
+     AOI31xp33_ASAP7_75t_R          26
+     AOI32xp33_ASAP7_75t_R           3
+     INVx1_ASAP7_75t_R              37
+     NAND2xp33_ASAP7_75t_R          48
+     NAND3xp33_ASAP7_75t_R          25
+     NAND4xp25_ASAP7_75t_R          38
+     NAND5xp2_ASAP7_75t_R            2
+     NOR2xp33_ASAP7_75t_R           33
+     NOR3xp33_ASAP7_75t_R           22
+     NOR4xp25_ASAP7_75t_R           23
+     NOR5xp2_ASAP7_75t_R            11
+     O2A1O1Ixp33_ASAP7_75t_R        12
+     OAI211xp5_ASAP7_75t_R           5
+     OAI21xp33_ASAP7_75t_R          17
+     OAI221xp5_ASAP7_75t_R          10
+     OAI22xp33_ASAP7_75t_R          13
+     OAI31xp33_ASAP7_75t_R           2
+     OAI32xp33_ASAP7_75t_R           6
+area_um2 32.76126
+Startpoint: c[8] (input port clocked by cpu)
+Endpoint: ins[23] (output port clocked by cpu)
+           354.8508   data arrival time
+          -354.8508   data arrival time
+          999645.1875   slack (MET)
+Total                1.213796e-08 1.308114e-08 3.975410e-08 6.497319e-08 100.0%
+
+amo-asap7
+2048
+     A2O1A1Ixp33_ASAP7_75t_R       164
+     A2O1A1O1Ixp25_ASAP7_75t_R       4
+     AND2x2_ASAP7_75t_R             16
+     AND4x2_ASAP7_75t_R              1
+     AO22x1_ASAP7_75t_R              1
+     AOI211xp5_ASAP7_75t_R          13
+     AOI21xp33_ASAP7_75t_R         210
+     AOI221xp5_ASAP7_75t_R           6
+     AOI22xp33_ASAP7_75t_R          76
+     AOI31xp33_ASAP7_75t_R           3
+     INVx1_ASAP7_75t_R             268
+     MAJIxp5_ASAP7_75t_R            46
+     MAJx3_ASAP7_75t_R               1
+     NAND2xp33_ASAP7_75t_R         414
+     NAND3xp33_ASAP7_75t_R          69
+     NAND4xp25_ASAP7_75t_R          14
+     NAND5xp2_ASAP7_75t_R            2
+     NOR2xp33_ASAP7_75t_R          167
+     NOR3xp33_ASAP7_75t_R            8
+     NOR4xp25_ASAP7_75t_R           65
+     NOR5xp2_ASAP7_75t_R             2
+     O2A1O1Ixp33_ASAP7_75t_R        29
+     OA211x2_ASAP7_75t_R             1
+     OA22x2_ASAP7_75t_R              6
+     OAI211xp5_ASAP7_75t_R          34
+     OAI21xp33_ASAP7_75t_R         271
+     OAI221xp5_ASAP7_75t_R          50
+     OAI22xp33_ASAP7_75t_R          14
+     OAI311xp33_ASAP7_75t_R          2
+     OAI31xp33_ASAP7_75t_R           9
+     OR4x2_ASAP7_75t_R               1
+     XNOR2x2_ASAP7_75t_R            43
+     XOR2x2_ASAP7_75t_R             38
+area_um2 150.55308
+Startpoint: operand[31] (input port clocked by cpu)
+Endpoint: result[0] (output port clocked by cpu)
+          2855.7864   data arrival time
+          -2855.7864   data arrival time
+          997144.1875   slack (MET)
+Total                9.461898e-08 5.131112e-08 2.302857e-07 3.762158e-07 100.0%

@@ -1,0 +1,132 @@
+Startpoint: _263041_ (rising edge-triggered flip-flop clocked by cpu)
+Endpoint: _263996_ (rising edge-triggered flip-flop clocked by cpu)
+Path Group: cpu
+Path Type: max
+
+     Delay       Time   Description
+---------------------------------------------------------------
+   0.00000    0.00000   clock cpu (rise edge)
+   0.32681    0.32681   clock network delay (propagated)
+   0.00000    0.32681 ^ _263041_/CK (DFF_X1)
+   0.11541    0.44222 ^ _263041_/Q (DFF_X1)
+   0.07598    0.51820 ^ fanout3045/Z (BUF_X2)
+   0.09070    0.60891 ^ max_cap3046/Z (BUF_X4)
+   0.19591    0.80482 ^ fanout3044/Z (BUF_X2)
+   0.09263    0.89746 ^ fanout3042/Z (BUF_X2)
+   0.06192    0.95938 ^ fanout3040/Z (BUF_X2)
+   0.06344    1.02282 ^ max_cap3041/Z (BUF_X4)
+   0.07130    1.09412 v _136237_/ZN (INV_X1)
+   0.06420    1.15832 v fanout2697/Z (BUF_X2)
+   0.07151    1.22983 v wire2698/Z (BUF_X4)
+   0.12287    1.35270 ^ _136989_/ZN (AOI21_X1)
+   0.02177    1.37447 v _136990_/ZN (OAI21_X1)
+   0.02397    1.39844 ^ _136991_/ZN (NAND2_X1)
+   0.03375    1.43219 v _136992_/ZN (XNOR2_X1)
+   0.06941    1.50160 ^ _136993_/ZN (NAND4_X1)
+   0.02647    1.52807 v _137059_/ZN (NOR2_X4)
+   0.22391    1.75198 ^ _137060_/ZN (NAND4_X1)
+   0.14617    1.89815 ^ fanout1446/Z (BUF_X2)
+   0.06054    1.95869 v _157749_/ZN (NAND2_X1)
+   0.08260    2.04129 ^ _157766_/ZN (AOI21_X1)
+   0.02537    2.06666 v _157767_/ZN (NOR2_X4)
+   0.04007    2.10672 v wire1210/Z (BUF_X4)
+   0.10698    2.21370 v fanout1208/Z (BUF_X2)
+   0.04751    2.26121 v max_cap1209/Z (BUF_X4)
+   0.11606    2.37727 ^ _158258_/ZN (NOR2_X1)
+   0.13504    2.51231 v _158277_/ZN (NAND4_X1)
+   0.14363    2.65594 ^ _158369_/ZN (NOR3_X2)
+   0.04139    2.69732 ^ max_cap1015/Z (BUF_X4)
+   0.05608    2.75340 v _158523_/ZN (NAND4_X1)
+   0.08065    2.83405 ^ _158530_/ZN (NOR3_X1)
+   0.02804    2.86208 v _158532_/ZN (NAND2_X1)
+   0.10529    2.96737 ^ _158533_/ZN (XNOR2_X2)
+   0.06013    3.02751 ^ max_cap788/Z (BUF_X4)
+   0.03038    3.05789 v _158534_/ZN (NAND2_X1)
+   0.10923    3.16712 ^ _158535_/ZN (INV_X1)
+   0.04495    3.21206 ^ max_cap774/Z (BUF_X4)
+   0.02719    3.23926 v _158552_/ZN (NAND3_X1)
+   0.12524    3.36449 ^ _158578_/ZN (NOR2_X2)
+   0.12352    3.48801 v _160974_/ZN (NAND3_X1)
+   0.12567    3.61368 ^ _160975_/ZN (NOR4_X1)
+   0.04167    3.65535 ^ wire558/Z (BUF_X2)
+   0.05456    3.70992 v _161098_/ZN (OAI21_X1)
+   0.06942    3.77933 ^ _161861_/ZN (NAND4_X1)
+   0.03635    3.81568 v _168041_/ZN (NOR3_X1)
+   0.02727    3.84296 ^ _169114_/ZN (NAND4_X1)
+   0.06913    3.91209 v _170521_/ZN (NAND4_X1)
+   0.05122    3.96332 ^ _170522_/ZN (NOR3_X1)
+   0.14189    4.10521 v _170574_/ZN (NAND4_X1)
+   0.05648    4.16168 ^ _170793_/ZN (NAND2_X1)
+   0.04868    4.21036 ^ _170833_/ZN (AND3_X1)
+   0.01496    4.22532 v _170834_/ZN (AOI21_X1)
+   0.04934    4.27467 ^ _170835_/ZN (AOI21_X1)
+   0.09208    4.36675 v _170836_/ZN (NAND4_X1)
+   0.04806    4.41481 ^ _170837_/ZN (INV_X1)
+   0.04311    4.45792 v _170877_/ZN (NAND2_X1)
+   0.04746    4.50538 v fanout314/Z (BUF_X2)
+   0.04180    4.54718 v max_cap315/Z (BUF_X4)
+   0.04798    4.59516 ^ _170989_/ZN (NAND4_X1)
+   0.02489    4.62005 v _170990_/ZN (NOR3_X4)
+   0.02856    4.64862 ^ _170991_/ZN (NAND2_X1)
+   0.01911    4.66773 v _170992_/ZN (NAND2_X1)
+   0.02007    4.68780 ^ _170993_/ZN (NAND2_X1)
+   0.02683    4.71463 v _170994_/ZN (INV_X1)
+   0.10136    4.81599 ^ _170995_/ZN (NOR2_X1)
+   0.15197    4.96796 ^ fanout149/Z (BUF_X2)
+   0.14666    5.11461 v _170998_/ZN (NAND3_X1)
+   0.06824    5.18285 v fanout142/Z (BUF_X2)
+   0.04477    5.22762 v max_cap143/Z (BUF_X4)
+   0.14917    5.37678 ^ _196169_/ZN (NOR2_X1)
+   0.11515    5.49193 v _196170_/ZN (NAND2_X1)
+   0.08042    5.57235 v fanout111/Z (BUF_X2)
+   0.05751    5.62986 ^ _196310_/ZN (INV_X1)
+   0.04582    5.67567 ^ max_cap93/Z (BUF_X4)
+   0.14847    5.82415 ^ fanout92/Z (BUF_X2)
+   0.16042    5.98457 ^ fanout91/Z (BUF_X2)
+   0.04292    6.02749 v _217543_/ZN (NAND2_X1)
+   0.02707    6.05456 ^ _217544_/ZN (OAI21_X1)
+   0.00002    6.05458 ^ _263996_/D (DFF_X1)
+              6.05458   data arrival time
+
+  10.00000   10.00000   clock cpu (rise edge)
+   0.32628   10.32628   clock network delay (propagated)
+   0.00000   10.32628   clock reconvergence pessimism
+             10.32628 ^ _263996_/CK (DFF_X1)
+  -0.03332   10.29296   library setup time
+             10.29296   data required time
+---------------------------------------------------------------
+             10.29296   data required time
+             -6.05458   data arrival time
+---------------------------------------------------------------
+              4.23838   slack (MET)
+
+
+Startpoint: dpte[21] (input port clocked by cpu)
+Endpoint: _267228_ (rising edge-triggered flip-flop clocked by cpu)
+Path Group: cpu
+Path Type: min
+
+     Delay       Time   Description
+---------------------------------------------------------------
+   0.00000    0.00000   clock cpu (rise edge)
+   0.00000    0.00000   clock network delay (propagated)
+   0.00000    0.00000 ^ input external delay
+   0.00000    0.00000 ^ dpte[21] (in)
+   0.01070    0.01070 v _157695_/ZN (INV_X1)
+   0.02292    0.03361 ^ _257244_/ZN (OAI21_X1)
+   0.00002    0.03364 ^ _267228_/D (DFF_X1)
+              0.03364   data arrival time
+
+   0.00000    0.00000   clock cpu (rise edge)
+   0.34207    0.34207   clock network delay (propagated)
+   0.00000    0.34207   clock reconvergence pessimism
+              0.34207 ^ _267228_/CK (DFF_X1)
+   0.01209    0.35416   library hold time
+              0.35416   data required time
+---------------------------------------------------------------
+              0.35416   data required time
+             -0.03364   data arrival time
+---------------------------------------------------------------
+             -0.32053   slack (VIOLATED)
+
+

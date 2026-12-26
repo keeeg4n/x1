@@ -1,0 +1,282 @@
+
+12. Printing statistics.
+
+=== $paramod$9a1eb66cd7055eba3738e0412d838314626322a9\machine ===
+
+   Number of wires:               1129
+   Number of wire bits:           6040
+   Number of public wires:          75
+   Number of public wire bits:    2512
+   Number of ports:                 40
+   Number of port bits:            903
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               3064
+     CARRY4                         48
+     FDRE                          878
+     FDSE                            4
+     INV                             2
+     LUT1                           29
+     LUT2                          407
+     LUT3                          545
+     LUT4                          300
+     LUT5                          289
+     LUT6                          346
+     MUXF7                         187
+     MUXF8                          28
+     pmp                             1
+
+   Estimated number of LCs:       1480
+
+=== $paramod\sv39\FETCH=s32'00000000000000000000000000000001 ===
+
+   Number of wires:                280
+   Number of wire bits:           1216
+   Number of public wires:          27
+   Number of public wire bits:     515
+   Number of ports:                 19
+   Number of port bits:            335
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                520
+     CARRY4                          1
+     FDRE                           89
+     INV                             3
+     LUT2                           53
+     LUT3                           74
+     LUT4                           16
+     LUT5                           43
+     LUT6                          135
+     MUXF7                          67
+     MUXF8                          28
+     RAM32M                         11
+
+   Estimated number of LCs:        268
+
+=== amo ===
+
+   Number of wires:                663
+   Number of wire bits:           2107
+   Number of public wires:           6
+   Number of public wire bits:     262
+   Number of ports:                  5
+   Number of port bits:            198
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                962
+     CARRY4                         40
+     INV                             1
+     LUT1                           32
+     LUT2                           67
+     LUT3                           52
+     LUT4                          191
+     LUT5                           67
+     LUT6                          162
+     MUXF7                         255
+     MUXF8                          95
+
+   Estimated number of LCs:        472
+
+=== core ===
+
+   Number of wires:               2453
+   Number of wire bits:          14920
+   Number of public wires:         187
+   Number of public wire bits:    5509
+   Number of ports:                 38
+   Number of port bits:            997
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               7519
+     $paramod$9a1eb66cd7055eba3738e0412d838314626322a9\machine      1
+     $paramod\sv39\FETCH=s32'00000000000000000000000000000001      1
+     CARRY4                        123
+     FDRE                         3392
+     FDSE                            3
+     INV                             7
+     LUT1                          137
+     LUT2                          204
+     LUT3                          678
+     LUT4                          304
+     LUT5                          623
+     LUT6                         1681
+     MUXF7                         278
+     MUXF8                          82
+     amo                             1
+     decompress                      1
+     execute                         1
+     muldiv                          1
+     sv39                            1
+
+   Estimated number of LCs:       3286
+
+=== decompress ===
+
+   Number of wires:                126
+   Number of wire bits:            603
+   Number of public wires:          23
+   Number of public wire bits:     225
+   Number of ports:                  2
+   Number of port bits:             48
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                209
+     LUT1                            1
+     LUT2                           34
+     LUT3                           24
+     LUT4                           23
+     LUT5                           31
+     LUT6                           66
+     MUXF7                          27
+     MUXF8                           3
+
+   Estimated number of LCs:        144
+
+=== execute ===
+
+   Number of wires:                906
+   Number of wire bits:           6462
+   Number of public wires:          23
+   Number of public wire bits:     829
+   Number of ports:                 11
+   Number of port bits:            361
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               2155
+     CARRY4                        164
+     INV                            10
+     LUT1                           24
+     LUT2                          417
+     LUT3                          295
+     LUT4                          148
+     LUT5                          272
+     LUT6                          593
+     MUXF7                         179
+     MUXF8                          53
+
+   Estimated number of LCs:       1308
+
+=== muldiv ===
+
+   Number of wires:                464
+   Number of wire bits:           6216
+   Number of public wires:          36
+   Number of public wire bits:    1380
+   Number of ports:                 12
+   Number of port bits:            203
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               2030
+     CARRY4                        158
+     DSP48E1                        16
+     FDRE                          659
+     INV                            71
+     LUT1                            3
+     LUT2                          497
+     LUT3                          200
+     LUT4                           98
+     LUT5                           72
+     LUT6                          243
+     MUXF7                          10
+     MUXF8                           3
+
+   Estimated number of LCs:        713
+
+=== pmp ===
+
+   Number of wires:               2324
+   Number of wire bits:          42527
+   Number of public wires:         129
+   Number of public wire bits:    7847
+   Number of ports:                 21
+   Number of port bits:            411
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:              14940
+     CARRY4                       1953
+     FDRE                          832
+     INV                            75
+     LUT2                          937
+     LUT3                          348
+     LUT4                          174
+     LUT5                         1935
+     LUT6                         8530
+     MUXF7                         123
+     MUXF8                          33
+
+   Estimated number of LCs:      11195
+
+=== sv39 ===
+
+   Number of wires:                255
+   Number of wire bits:           1176
+   Number of public wires:          28
+   Number of public wire bits:     517
+   Number of ports:                 19
+   Number of port bits:            335
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                479
+     CARRY4                          1
+     FDRE                           89
+     INV                             3
+     LUT1                            3
+     LUT2                           54
+     LUT3                           61
+     LUT4                           29
+     LUT5                           44
+     LUT6                          111
+     MUXF7                          51
+     MUXF8                          22
+     RAM32M                         11
+
+   Estimated number of LCs:        245
+
+=== design hierarchy ===
+
+   core                              1
+     $paramod$9a1eb66cd7055eba3738e0412d838314626322a9\machine      1
+       pmp                           1
+     $paramod\sv39\FETCH=s32'00000000000000000000000000000001      1
+     amo                             1
+     decompress                      1
+     execute                         1
+     muldiv                          1
+     sv39                            1
+
+   Number of wires:               8600
+   Number of wire bits:          81267
+   Number of public wires:         534
+   Number of public wire bits:   19596
+   Number of ports:                167
+   Number of port bits:           3791
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:              31870
+     CARRY4                       2488
+     DSP48E1                        16
+     FDRE                         5939
+     FDSE                            7
+     INV                           172
+     LUT1                          229
+     LUT2                         2670
+     LUT3                         2277
+     LUT4                         1283
+     LUT5                         3376
+     LUT6                        11867
+     MUXF7                        1177
+     MUXF8                         347
+     RAM32M                         22
+
+   Estimated number of LCs:      18803
+

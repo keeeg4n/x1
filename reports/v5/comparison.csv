@@ -1,0 +1,1022 @@
+block_or_case,scope,metric,technology,v0.4,v0.5,change_percent
+core,stream trace cycles 64 through 2111,WB_per_clock,sky130hd,0.7163086,0.5795898,-19.0866
+core,stream trace cycles 64 through 2111,WB_per_clock,nangate45,0.7163086,0.5795898,-19.0866
+core,stream trace cycles 64 through 2111,WB_per_clock,asap7,0.7163086,0.5795898,-19.0866
+core,idle trace cycles 64 through 2111,WB_per_clock,sky130hd,0,0,NA
+core,idle trace cycles 64 through 2111,WB_per_clock,nangate45,0,0,NA
+core,idle trace cycles 64 through 2111,WB_per_clock,asap7,0,0,NA
+core,load trace cycles 64 through 2111,WB_per_clock,sky130hd,0.9726562,0.5385742,-44.6285
+core,load trace cycles 64 through 2111,WB_per_clock,nangate45,0.9726562,0.5385742,-44.6285
+core,load trace cycles 64 through 2111,WB_per_clock,asap7,0.9726562,0.5385742,-44.6285
+library,nominal TT 25C,V,sky130hd,1.8,1.8,0.0000
+library,nominal TT 25C,V,nangate45,1.1,1.1,0.0000
+library,nominal TT 25C,V,asap7,0.7,0.7,0.0000
+library,reference node,nm,sky130hd,130,130,0.0000
+library,reference node,nm,nangate45,45,45,0.0000
+library,reference node,nm,asap7,7,7,0.0000
+library,nominal TT,temperature_C,sky130hd,25,25,0.0000
+library,nominal TT,temperature_C,nangate45,25,25,0.0000
+library,nominal TT,temperature_C,asap7,25,25,0.0000
+core,isolated pre-layout 1MHz uniform,cells,sky130hd,166614,123392,-25.9414
+core,isolated pre-layout 1MHz uniform,cells,nangate45,181706,134265,-26.1087
+core,isolated pre-layout 1MHz uniform,cells,asap7,178299,131029,-26.5116
+core,isolated pre-layout 1MHz uniform,MOS,sky130hd,1163983,935796,-19.6040
+core,isolated pre-layout 1MHz uniform,MOS,nangate45,1187140,956764,-19.4060
+core,isolated pre-layout 1MHz uniform,mm2,sky130hd,1.034905,0.8302838,-19.7720
+core,isolated pre-layout 1MHz uniform,mm2,nangate45,0.2098139,0.1668802,-20.4628
+core,isolated pre-layout 1MHz uniform,mm2,asap7,0.01584292,0.01201252,-24.1774
+core,isolated pre-layout 1MHz uniform,dynamic_mW,sky130hd,1.102217,1.042522,-5.4159
+core,isolated pre-layout 1MHz uniform,dynamic_mW,nangate45,0.3511938,0.3042685,-13.3617
+core,isolated pre-layout 1MHz uniform,dynamic_mW,asap7,0.02773249,0.02205998,-20.4544
+core,isolated pre-layout 1MHz uniform,leakage_mW,sky130hd,0.0003840991,0.0003116829,-18.8535
+core,isolated pre-layout 1MHz uniform,leakage_mW,nangate45,4.576076,3.608281,-21.1490
+core,isolated pre-layout 1MHz uniform,leakage_mW,asap7,0.0299049,0.02396817,-19.8520
+core,isolated pre-layout 1MHz uniform,total_mW,sky130hd,1.102601,1.042834,-5.4205
+core,isolated pre-layout 1MHz uniform,total_mW,nangate45,4.92727,3.912549,-20.5940
+core,isolated pre-layout 1MHz uniform,total_mW,asap7,0.05763739,0.04602814,-20.1419
+core,isolated pre-layout 1MHz uniform,W_per_mm2,sky130hd,0.001065413,0.001255997,17.8883
+core,isolated pre-layout 1MHz uniform,W_per_mm2,nangate45,0.023484,0.02344526,-0.1650
+core,isolated pre-layout 1MHz uniform,W_per_mm2,asap7,0.003638054,0.003831681,5.3223
+core,isolated pre-layout 1MHz uniform,required_ns,sky130hd,401.7471,74.6616,-81.4158
+core,isolated pre-layout 1MHz uniform,required_ns,nangate45,143.0607,38.0329,-73.4149
+core,isolated pre-layout 1MHz uniform,required_ns,asap7,120.0779,10.12437,-91.5685
+core,isolated pre-layout 1MHz uniform,data_arrival_ns,sky130hd,401.3451,73.1923,-81.7633
+core,isolated pre-layout 1MHz uniform,data_arrival_ns,nangate45,142.9351,37.997,-73.4166
+core,isolated pre-layout 1MHz uniform,data_arrival_ns,asap7,120.0478,10.0799,-91.6034
+core,isolated pre-layout 1MHz uniform,setup_proxy_MHz,sky130hd,2.489128,13.39377,438.0908
+core,isolated pre-layout 1MHz uniform,setup_proxy_MHz,nangate45,6.99004,26.29303,276.1499
+core,isolated pre-layout 1MHz uniform,setup_proxy_MHz,asap7,8.327925,98.77153,1086.0281
+devices,isolated pre-layout 1MHz uniform,cells,sky130hd,5388,5388,0.0000
+devices,isolated pre-layout 1MHz uniform,cells,nangate45,5319,5319,0.0000
+devices,isolated pre-layout 1MHz uniform,cells,asap7,5076,5076,0.0000
+devices,isolated pre-layout 1MHz uniform,MOS,sky130hd,49006,49006,0.0000
+devices,isolated pre-layout 1MHz uniform,MOS,nangate45,50568,50568,0.0000
+devices,isolated pre-layout 1MHz uniform,mm2,sky130hd,0.04232684,0.04232684,0.0000
+devices,isolated pre-layout 1MHz uniform,mm2,nangate45,0.008600578,0.008600578,0.0000
+devices,isolated pre-layout 1MHz uniform,mm2,asap7,0.0005673807,0.0005673807,0.0000
+devices,isolated pre-layout 1MHz uniform,dynamic_mW,sky130hd,0.08407519,0.08407519,0.0000
+devices,isolated pre-layout 1MHz uniform,dynamic_mW,nangate45,0.01202524,0.01202524,0.0000
+devices,isolated pre-layout 1MHz uniform,dynamic_mW,asap7,0.00135731,0.00135731,0.0000
+devices,isolated pre-layout 1MHz uniform,leakage_mW,sky130hd,1.59824e-05,1.59824e-05,0.0000
+devices,isolated pre-layout 1MHz uniform,leakage_mW,nangate45,0.1782335,0.1782335,0.0000
+devices,isolated pre-layout 1MHz uniform,leakage_mW,asap7,0.001235347,0.001235347,0.0000
+devices,isolated pre-layout 1MHz uniform,total_mW,sky130hd,0.08409117,0.08409117,0.0000
+devices,isolated pre-layout 1MHz uniform,total_mW,nangate45,0.1902587,0.1902587,0.0000
+devices,isolated pre-layout 1MHz uniform,total_mW,asap7,0.002592657,0.002592657,0.0000
+devices,isolated pre-layout 1MHz uniform,W_per_mm2,sky130hd,0.00198671,0.00198671,0.0000
+devices,isolated pre-layout 1MHz uniform,W_per_mm2,nangate45,0.02212162,0.02212162,0.0000
+devices,isolated pre-layout 1MHz uniform,W_per_mm2,asap7,0.004569519,0.004569519,0.0000
+devices,isolated pre-layout 1MHz uniform,required_ns,sky130hd,7.6255,7.6255,0.0000
+devices,isolated pre-layout 1MHz uniform,required_ns,nangate45,2.2802,2.2802,0.0000
+devices,isolated pre-layout 1MHz uniform,required_ns,asap7,1.445625,1.445625,0.0000
+devices,isolated pre-layout 1MHz uniform,data_arrival_ns,sky130hd,7.5547,7.5547,0.0000
+devices,isolated pre-layout 1MHz uniform,data_arrival_ns,nangate45,2.2454,2.2454,0.0000
+devices,isolated pre-layout 1MHz uniform,data_arrival_ns,asap7,1.427032,1.427032,0.0000
+devices,isolated pre-layout 1MHz uniform,setup_proxy_MHz,sky130hd,131.1389,131.1389,0.0000
+devices,isolated pre-layout 1MHz uniform,setup_proxy_MHz,nangate45,438.558,438.558,0.0000
+devices,isolated pre-layout 1MHz uniform,setup_proxy_MHz,asap7,691.7423,691.7423,0.0000
+fabric,isolated pre-layout 1MHz uniform,cells,sky130hd,4461,6033,35.2387
+fabric,isolated pre-layout 1MHz uniform,cells,nangate45,5687,5724,0.6506
+fabric,isolated pre-layout 1MHz uniform,cells,asap7,5277,4995,-5.3439
+fabric,isolated pre-layout 1MHz uniform,MOS,sky130hd,29499,31847,7.9596
+fabric,isolated pre-layout 1MHz uniform,MOS,nangate45,33856,34170,0.9275
+fabric,isolated pre-layout 1MHz uniform,mm2,sky130hd,0.02688954,0.02906663,8.0964
+fabric,isolated pre-layout 1MHz uniform,mm2,nangate45,0.006093262,0.006144866,0.8469
+fabric,isolated pre-layout 1MHz uniform,mm2,asap7,0.0003984277,0.0003770825,-5.3574
+fabric,isolated pre-layout 1MHz uniform,dynamic_mW,sky130hd,0.0303395,0.03284003,8.2418
+fabric,isolated pre-layout 1MHz uniform,dynamic_mW,nangate45,0.0219442,0.02238715,2.0185
+fabric,isolated pre-layout 1MHz uniform,dynamic_mW,asap7,0.0009865582,0.0007400897,-24.9827
+fabric,isolated pre-layout 1MHz uniform,leakage_mW,sky130hd,1.132334e-05,1.329982e-05,17.4549
+fabric,isolated pre-layout 1MHz uniform,leakage_mW,nangate45,0.1349474,0.1361439,0.8866
+fabric,isolated pre-layout 1MHz uniform,leakage_mW,asap7,0.0006387992,0.000597705,-6.4330
+fabric,isolated pre-layout 1MHz uniform,total_mW,sky130hd,0.03035083,0.03285333,8.2452
+fabric,isolated pre-layout 1MHz uniform,total_mW,nangate45,0.1568916,0.158531,1.0449
+fabric,isolated pre-layout 1MHz uniform,total_mW,asap7,0.001625358,0.001337795,-17.6923
+fabric,isolated pre-layout 1MHz uniform,W_per_mm2,sky130hd,0.001128723,0.001130277,0.1377
+fabric,isolated pre-layout 1MHz uniform,W_per_mm2,nangate45,0.02574838,0.02579894,0.1964
+fabric,isolated pre-layout 1MHz uniform,W_per_mm2,asap7,0.004079431,0.003547751,-13.0332
+fabric,isolated pre-layout 1MHz uniform,required_ns,sky130hd,37.9373,62.2008,63.9568
+fabric,isolated pre-layout 1MHz uniform,required_ns,nangate45,64.951,65.3912,0.6777
+fabric,isolated pre-layout 1MHz uniform,required_ns,asap7,16.4795,9.047187,-45.1004
+fabric,isolated pre-layout 1MHz uniform,data_arrival_ns,sky130hd,37.9373,62.2008,63.9568
+fabric,isolated pre-layout 1MHz uniform,data_arrival_ns,nangate45,64.951,65.3561,0.6237
+fabric,isolated pre-layout 1MHz uniform,data_arrival_ns,asap7,16.47945,9.047157,-45.1004
+fabric,isolated pre-layout 1MHz uniform,setup_proxy_MHz,sky130hd,26.35928,16.07696,-39.0083
+fabric,isolated pre-layout 1MHz uniform,setup_proxy_MHz,nangate45,15.39622,15.29258,-0.6732
+fabric,isolated pre-layout 1MHz uniform,setup_proxy_MHz,asap7,60.68145,110.5316,82.1506
+tile,isolated pre-layout 1MHz uniform,cells,sky130hd,8491,8438,-0.6242
+tile,isolated pre-layout 1MHz uniform,cells,nangate45,7812,7501,-3.9811
+tile,isolated pre-layout 1MHz uniform,cells,asap7,6755,6308,-6.6173
+tile,isolated pre-layout 1MHz uniform,MOS,sky130hd,46681,46344,-0.7219
+tile,isolated pre-layout 1MHz uniform,MOS,nangate45,43820,44626,1.8393
+tile,isolated pre-layout 1MHz uniform,mm2,sky130hd,0.04168373,0.04150356,-0.4322
+tile,isolated pre-layout 1MHz uniform,mm2,nangate45,0.0079401,0.007964572,0.3082
+tile,isolated pre-layout 1MHz uniform,mm2,asap7,0.0005780387,0.000511204,-11.5623
+tile,isolated pre-layout 1MHz uniform,dynamic_mW,sky130hd,0.02911196,0.02657424,-8.7171
+tile,isolated pre-layout 1MHz uniform,dynamic_mW,nangate45,0.02585894,0.02699697,4.4009
+tile,isolated pre-layout 1MHz uniform,dynamic_mW,asap7,0.001024563,0.0008807532,-14.0362
+tile,isolated pre-layout 1MHz uniform,leakage_mW,sky130hd,1.391878e-05,1.425727e-05,2.4319
+tile,isolated pre-layout 1MHz uniform,leakage_mW,nangate45,0.1772843,0.1794261,1.2081
+tile,isolated pre-layout 1MHz uniform,leakage_mW,asap7,0.0008989475,0.0009394878,4.5098
+tile,isolated pre-layout 1MHz uniform,total_mW,sky130hd,0.02912588,0.02658851,-8.7117
+tile,isolated pre-layout 1MHz uniform,total_mW,nangate45,0.2031432,0.206423,1.6145
+tile,isolated pre-layout 1MHz uniform,total_mW,asap7,0.00192351,0.001820241,-5.3688
+tile,isolated pre-layout 1MHz uniform,W_per_mm2,sky130hd,0.000698735,0.0006406321,-8.3154
+tile,isolated pre-layout 1MHz uniform,W_per_mm2,nangate45,0.02558446,0.02591765,1.3023
+tile,isolated pre-layout 1MHz uniform,W_per_mm2,asap7,0.003327649,0.003560694,7.0033
+tile,isolated pre-layout 1MHz uniform,required_ns,sky130hd,49.3468,31.5949,-35.9738
+tile,isolated pre-layout 1MHz uniform,required_ns,nangate45,26.8287,38.5967,43.8635
+tile,isolated pre-layout 1MHz uniform,required_ns,asap7,11.02863,24.55112,122.6126
+tile,isolated pre-layout 1MHz uniform,data_arrival_ns,sky130hd,49.214,31.595,-35.8008
+tile,isolated pre-layout 1MHz uniform,data_arrival_ns,nangate45,26.8287,38.5968,43.8638
+tile,isolated pre-layout 1MHz uniform,data_arrival_ns,asap7,11.00684,24.52131,122.7825
+tile,isolated pre-layout 1MHz uniform,setup_proxy_MHz,sky130hd,20.26474,31.65068,56.1860
+tile,isolated pre-layout 1MHz uniform,setup_proxy_MHz,nangate45,37.27352,25.90895,-30.4897
+tile,isolated pre-layout 1MHz uniform,setup_proxy_MHz,asap7,90.67313,40.73133,-55.0789
+cache64,isolated pre-layout 1MHz uniform,cells,sky130hd,116498,117997,1.2867
+cache64,isolated pre-layout 1MHz uniform,cells,nangate45,173567,228918,31.8903
+cache64,isolated pre-layout 1MHz uniform,cells,asap7,186678,191679,2.6789
+cache64,isolated pre-layout 1MHz uniform,MOS,sky130hd,1647111,1697490,3.0586
+cache64,isolated pre-layout 1MHz uniform,MOS,nangate45,1818714,1903532,4.6636
+cache64,isolated pre-layout 1MHz uniform,mm2,sky130hd,1.460733,1.50512,3.0387
+cache64,isolated pre-layout 1MHz uniform,mm2,nangate45,0.307363,0.33403,8.6761
+cache64,isolated pre-layout 1MHz uniform,mm2,asap7,0.02050646,0.02219875,8.2525
+cache64,isolated pre-layout 1MHz uniform,dynamic_mW,sky130hd,5.103466,5.299503,3.8413
+cache64,isolated pre-layout 1MHz uniform,dynamic_mW,nangate45,1.683413,10.26164,509.5735
+cache64,isolated pre-layout 1MHz uniform,dynamic_mW,asap7,0.08899667,0.5225696,487.1788
+cache64,isolated pre-layout 1MHz uniform,leakage_mW,sky130hd,0.0005181811,0.0005288076,2.0507
+cache64,isolated pre-layout 1MHz uniform,leakage_mW,nangate45,5.953639,6.745502,13.3005
+cache64,isolated pre-layout 1MHz uniform,leakage_mW,asap7,0.04692643,0.04909029,4.6112
+cache64,isolated pre-layout 1MHz uniform,total_mW,sky130hd,5.103984,5.300032,3.8411
+cache64,isolated pre-layout 1MHz uniform,total_mW,nangate45,7.637053,17.00714,122.6924
+cache64,isolated pre-layout 1MHz uniform,total_mW,asap7,0.1359231,0.5716599,320.5760
+cache64,isolated pre-layout 1MHz uniform,W_per_mm2,sky130hd,0.003494124,0.003521336,0.7788
+cache64,isolated pre-layout 1MHz uniform,W_per_mm2,nangate45,0.02484701,0.050915,104.9140
+cache64,isolated pre-layout 1MHz uniform,W_per_mm2,asap7,0.006628305,0.0257519,288.5141
+cache64,isolated pre-layout 1MHz uniform,required_ns,sky130hd,335.9824,666.6219,98.4098
+cache64,isolated pre-layout 1MHz uniform,required_ns,nangate45,85.0966,667.2507,684.1097
+cache64,isolated pre-layout 1MHz uniform,required_ns,asap7,49.45888,307.1318,520.9841
+cache64,isolated pre-layout 1MHz uniform,data_arrival_ns,sky130hd,335.5371,602.8984,79.6816
+cache64,isolated pre-layout 1MHz uniform,data_arrival_ns,nangate45,85.0422,666.1198,683.2815
+cache64,isolated pre-layout 1MHz uniform,data_arrival_ns,asap7,49.34007,306.5365,521.2729
+cache64,isolated pre-layout 1MHz uniform,setup_proxy_MHz,sky130hd,2.976346,1.500101,-49.5992
+cache64,isolated pre-layout 1MHz uniform,setup_proxy_MHz,nangate45,11.75135,1.498687,-87.2467
+cache64,isolated pre-layout 1MHz uniform,setup_proxy_MHz,asap7,20.21882,3.255931,-83.8965
+cache128,isolated pre-layout 1MHz uniform,cells,sky130hd,235717,230479,-2.2222
+cache128,isolated pre-layout 1MHz uniform,cells,nangate45,377470,351122,-6.9802
+cache128,isolated pre-layout 1MHz uniform,cells,asap7,371685,376848,1.3891
+cache128,isolated pre-layout 1MHz uniform,MOS,sky130hd,3297906,3344545,1.4142
+cache128,isolated pre-layout 1MHz uniform,MOS,nangate45,3549706,3666870,3.3007
+cache128,isolated pre-layout 1MHz uniform,mm2,sky130hd,2.942536,2.991628,1.6684
+cache128,isolated pre-layout 1MHz uniform,mm2,nangate45,0.6109922,0.6202282,1.5116
+cache128,isolated pre-layout 1MHz uniform,mm2,asap7,0.04084768,0.04250967,4.0688
+cache128,isolated pre-layout 1MHz uniform,dynamic_mW,sky130hd,12.08267,12.57812,4.1005
+cache128,isolated pre-layout 1MHz uniform,dynamic_mW,nangate45,16.45481,5.756951,-65.0136
+cache128,isolated pre-layout 1MHz uniform,dynamic_mW,asap7,0.2303322,0.3099987,34.5877
+cache128,isolated pre-layout 1MHz uniform,leakage_mW,sky130hd,0.001088616,0.001111771,2.1270
+cache128,isolated pre-layout 1MHz uniform,leakage_mW,nangate45,12.09909,12.02006,-0.6532
+cache128,isolated pre-layout 1MHz uniform,leakage_mW,asap7,0.0934669,0.09714585,3.9361
+cache128,isolated pre-layout 1MHz uniform,total_mW,sky130hd,12.08376,12.57924,4.1004
+cache128,isolated pre-layout 1MHz uniform,total_mW,nangate45,28.5539,17.77701,-37.7423
+cache128,isolated pre-layout 1MHz uniform,total_mW,asap7,0.3237991,0.4071446,25.7399
+cache128,isolated pre-layout 1MHz uniform,W_per_mm2,sky130hd,0.00410658,0.004204814,2.3921
+cache128,isolated pre-layout 1MHz uniform,W_per_mm2,nangate45,0.04673366,0.02866205,-38.6694
+cache128,isolated pre-layout 1MHz uniform,W_per_mm2,asap7,0.007926989,0.009577694,20.8239
+cache128,isolated pre-layout 1MHz uniform,required_ns,sky130hd,722.6339,1500.351,107.6226
+cache128,isolated pre-layout 1MHz uniform,required_ns,nangate45,335.6217,171.7294,-48.8325
+cache128,isolated pre-layout 1MHz uniform,required_ns,asap7,111.2906,518.2796,365.6993
+cache128,isolated pre-layout 1MHz uniform,data_arrival_ns,sky130hd,722.2173,1366.55,89.2159
+cache128,isolated pre-layout 1MHz uniform,data_arrival_ns,nangate45,335.5439,171.4235,-48.9118
+cache128,isolated pre-layout 1MHz uniform,data_arrival_ns,asap7,111.172,517.4932,365.4888
+cache128,isolated pre-layout 1MHz uniform,setup_proxy_MHz,sky130hd,1.383827,0.6665106,-51.8357
+cache128,isolated pre-layout 1MHz uniform,setup_proxy_MHz,nangate45,2.979545,5.823115,95.4364
+cache128,isolated pre-layout 1MHz uniform,setup_proxy_MHz,asap7,8.985483,1.92946,-78.5269
+muldiv,isolated pre-layout 1MHz uniform,cells,sky130hd,73427,50292,-31.5075
+muldiv,isolated pre-layout 1MHz uniform,cells,nangate45,81590,51659,-36.6846
+muldiv,isolated pre-layout 1MHz uniform,cells,asap7,78915,53887,-31.7151
+muldiv,isolated pre-layout 1MHz uniform,MOS,sky130hd,461739,313639,-32.0744
+muldiv,isolated pre-layout 1MHz uniform,MOS,nangate45,455052,284620,-37.4533
+muldiv,isolated pre-layout 1MHz uniform,mm2,sky130hd,0.4109679,0.2793729,-32.0207
+muldiv,isolated pre-layout 1MHz uniform,mm2,nangate45,0.08222486,0.05194661,-36.8237
+muldiv,isolated pre-layout 1MHz uniform,mm2,asap7,0.007091799,0.004287059,-39.5491
+muldiv,isolated pre-layout 1MHz uniform,dynamic_mW,sky130hd,0.205691,0.1971657,-4.1447
+muldiv,isolated pre-layout 1MHz uniform,dynamic_mW,nangate45,0.08602598,0.05304568,-38.3376
+muldiv,isolated pre-layout 1MHz uniform,dynamic_mW,asap7,0.01065662,0.004972054,-53.3430
+muldiv,isolated pre-layout 1MHz uniform,leakage_mW,sky130hd,0.0001532533,0.0001131771,-26.1503
+muldiv,isolated pre-layout 1MHz uniform,leakage_mW,nangate45,1.85753,1.166617,-37.1953
+muldiv,isolated pre-layout 1MHz uniform,leakage_mW,asap7,0.01340262,0.007558783,-43.6022
+muldiv,isolated pre-layout 1MHz uniform,total_mW,sky130hd,0.2058442,0.1972789,-4.1611
+muldiv,isolated pre-layout 1MHz uniform,total_mW,nangate45,1.943556,1.219663,-37.2458
+muldiv,isolated pre-layout 1MHz uniform,total_mW,asap7,0.02405924,0.01253084,-47.9167
+muldiv,isolated pre-layout 1MHz uniform,W_per_mm2,sky130hd,0.0005008766,0.0007061489,40.9826
+muldiv,isolated pre-layout 1MHz uniform,W_per_mm2,nangate45,0.02363709,0.02347917,-0.6681
+muldiv,isolated pre-layout 1MHz uniform,W_per_mm2,asap7,0.003392544,0.002922945,-13.8421
+muldiv,isolated pre-layout 1MHz uniform,required_ns,sky130hd,390.8126,27.6093,-92.9354
+muldiv,isolated pre-layout 1MHz uniform,required_ns,nangate45,136.3466,12.532,-90.8087
+muldiv,isolated pre-layout 1MHz uniform,required_ns,asap7,154.749,3.163,-97.9560
+muldiv,isolated pre-layout 1MHz uniform,data_arrival_ns,sky130hd,390.8126,24.7287,-93.6725
+muldiv,isolated pre-layout 1MHz uniform,data_arrival_ns,nangate45,136.3466,12.4527,-90.8669
+muldiv,isolated pre-layout 1MHz uniform,data_arrival_ns,asap7,154.749,3.145706,-97.9672
+muldiv,isolated pre-layout 1MHz uniform,setup_proxy_MHz,sky130hd,2.558771,36.21968,1315.5108
+muldiv,isolated pre-layout 1MHz uniform,setup_proxy_MHz,nangate45,7.33425,79.79572,987.9875
+muldiv,isolated pre-layout 1MHz uniform,setup_proxy_MHz,asap7,6.462077,316.1555,4792.4750
+pmp,isolated pre-layout 1MHz uniform,cells,sky130hd,66352,71454,7.6893
+pmp,isolated pre-layout 1MHz uniform,cells,nangate45,69299,74540,7.5629
+pmp,isolated pre-layout 1MHz uniform,cells,asap7,69507,71549,2.9378
+pmp,isolated pre-layout 1MHz uniform,MOS,sky130hd,421871,446314,5.7940
+pmp,isolated pre-layout 1MHz uniform,MOS,nangate45,434770,452266,4.0242
+pmp,isolated pre-layout 1MHz uniform,mm2,sky130hd,0.3719154,0.3925377,5.5449
+pmp,isolated pre-layout 1MHz uniform,mm2,nangate45,0.07670057,0.08042164,4.8514
+pmp,isolated pre-layout 1MHz uniform,mm2,asap7,0.005537892,0.005778054,4.3367
+pmp,isolated pre-layout 1MHz uniform,dynamic_mW,sky130hd,0.2517454,0.2649254,5.2354
+pmp,isolated pre-layout 1MHz uniform,dynamic_mW,nangate45,0.09111028,0.09580328,5.1509
+pmp,isolated pre-layout 1MHz uniform,dynamic_mW,asap7,0.006640167,0.00750679,13.0512
+pmp,isolated pre-layout 1MHz uniform,leakage_mW,sky130hd,0.0001353175,0.0001437162,6.2067
+pmp,isolated pre-layout 1MHz uniform,leakage_mW,nangate45,1.702304,1.770342,3.9968
+pmp,isolated pre-layout 1MHz uniform,leakage_mW,asap7,0.008927475,0.009034158,1.1950
+pmp,isolated pre-layout 1MHz uniform,total_mW,sky130hd,0.2518807,0.2650691,5.2360
+pmp,isolated pre-layout 1MHz uniform,total_mW,nangate45,1.793414,1.866145,4.0554
+pmp,isolated pre-layout 1MHz uniform,total_mW,asap7,0.01556764,0.01654095,6.2521
+pmp,isolated pre-layout 1MHz uniform,W_per_mm2,sky130hd,0.0006772526,0.0006752704,-0.2927
+pmp,isolated pre-layout 1MHz uniform,W_per_mm2,nangate45,0.02338202,0.02320451,-0.7592
+pmp,isolated pre-layout 1MHz uniform,W_per_mm2,asap7,0.002811113,0.00286272,1.8358
+pmp,isolated pre-layout 1MHz uniform,required_ns,sky130hd,13.0371,10.3909,-20.2975
+pmp,isolated pre-layout 1MHz uniform,required_ns,nangate45,21.7,18.4323,-15.0585
+pmp,isolated pre-layout 1MHz uniform,required_ns,asap7,6.059875,5.62475,-7.1804
+pmp,isolated pre-layout 1MHz uniform,data_arrival_ns,sky130hd,13.0372,10.391,-20.2973
+pmp,isolated pre-layout 1MHz uniform,data_arrival_ns,nangate45,21.7,18.4322,-15.0590
+pmp,isolated pre-layout 1MHz uniform,data_arrival_ns,asap7,6.059904,5.624762,-7.1807
+pmp,isolated pre-layout 1MHz uniform,setup_proxy_MHz,sky130hd,76.70418,96.23805,25.4665
+pmp,isolated pre-layout 1MHz uniform,setup_proxy_MHz,nangate45,46.08295,54.25259,17.7281
+pmp,isolated pre-layout 1MHz uniform,setup_proxy_MHz,asap7,165.0199,177.7857,7.7359
+machine,isolated pre-layout 1MHz uniform,cells,sky130hd,9016,9016,0.0000
+machine,isolated pre-layout 1MHz uniform,cells,nangate45,9410,9410,0.0000
+machine,isolated pre-layout 1MHz uniform,cells,asap7,8023,8023,0.0000
+machine,isolated pre-layout 1MHz uniform,MOS,sky130hd,65386,65386,0.0000
+machine,isolated pre-layout 1MHz uniform,MOS,nangate45,70448,70448,0.0000
+machine,isolated pre-layout 1MHz uniform,mm2,sky130hd,0.05731247,0.05731247,0.0000
+machine,isolated pre-layout 1MHz uniform,mm2,nangate45,0.01239773,0.01239773,0.0000
+machine,isolated pre-layout 1MHz uniform,mm2,asap7,0.0008044952,0.0008044952,0.0000
+machine,isolated pre-layout 1MHz uniform,dynamic_mW,sky130hd,0.1061276,0.1061276,0.0000
+machine,isolated pre-layout 1MHz uniform,dynamic_mW,nangate45,0.02370629,0.02370629,0.0000
+machine,isolated pre-layout 1MHz uniform,dynamic_mW,asap7,0.001794538,0.001794538,0.0000
+machine,isolated pre-layout 1MHz uniform,leakage_mW,sky130hd,2.264455e-05,2.264455e-05,0.0000
+machine,isolated pre-layout 1MHz uniform,leakage_mW,nangate45,0.2558486,0.2558486,0.0000
+machine,isolated pre-layout 1MHz uniform,leakage_mW,asap7,0.001630972,0.001630972,0.0000
+machine,isolated pre-layout 1MHz uniform,total_mW,sky130hd,0.1061502,0.1061502,0.0000
+machine,isolated pre-layout 1MHz uniform,total_mW,nangate45,0.2795549,0.2795549,0.0000
+machine,isolated pre-layout 1MHz uniform,total_mW,asap7,0.00342551,0.00342551,0.0000
+machine,isolated pre-layout 1MHz uniform,W_per_mm2,sky130hd,0.001852131,0.001852131,0.0000
+machine,isolated pre-layout 1MHz uniform,W_per_mm2,nangate45,0.02254888,0.02254888,0.0000
+machine,isolated pre-layout 1MHz uniform,W_per_mm2,asap7,0.004257962,0.004257962,0.0000
+machine,isolated pre-layout 1MHz uniform,required_ns,sky130hd,21.6063,21.6063,0.0000
+machine,isolated pre-layout 1MHz uniform,required_ns,nangate45,15.5922,15.5922,0.0000
+machine,isolated pre-layout 1MHz uniform,required_ns,asap7,3.856688,3.856688,0.0000
+machine,isolated pre-layout 1MHz uniform,data_arrival_ns,sky130hd,21.4694,21.4694,0.0000
+machine,isolated pre-layout 1MHz uniform,data_arrival_ns,nangate45,15.5472,15.5472,0.0000
+machine,isolated pre-layout 1MHz uniform,data_arrival_ns,asap7,3.844394,3.844394,0.0000
+machine,isolated pre-layout 1MHz uniform,setup_proxy_MHz,sky130hd,46.2828,46.2828,0.0000
+machine,isolated pre-layout 1MHz uniform,setup_proxy_MHz,nangate45,64.13463,64.13463,0.0000
+machine,isolated pre-layout 1MHz uniform,setup_proxy_MHz,asap7,259.2899,259.2899,0.0000
+sv39,isolated pre-layout 1MHz uniform,cells,sky130hd,3061,2960,-3.2996
+sv39,isolated pre-layout 1MHz uniform,cells,nangate45,4882,4708,-3.5641
+sv39,isolated pre-layout 1MHz uniform,cells,asap7,4373,4239,-3.0643
+sv39,isolated pre-layout 1MHz uniform,MOS,sky130hd,37378,36232,-3.0660
+sv39,isolated pre-layout 1MHz uniform,MOS,nangate45,45590,44204,-3.0401
+sv39,isolated pre-layout 1MHz uniform,mm2,sky130hd,0.03320184,0.03217211,-3.1014
+sv39,isolated pre-layout 1MHz uniform,mm2,nangate45,0.00777119,0.0075278,-3.1320
+sv39,isolated pre-layout 1MHz uniform,mm2,asap7,0.0004962303,0.0004805422,-3.1615
+sv39,isolated pre-layout 1MHz uniform,dynamic_mW,sky130hd,0.08125848,0.07868981,-3.1611
+sv39,isolated pre-layout 1MHz uniform,dynamic_mW,nangate45,0.02521106,0.02384653,-5.4124
+sv39,isolated pre-layout 1MHz uniform,dynamic_mW,asap7,0.001457204,0.001408476,-3.3439
+sv39,isolated pre-layout 1MHz uniform,leakage_mW,sky130hd,1.184891e-05,1.144195e-05,-3.4346
+sv39,isolated pre-layout 1MHz uniform,leakage_mW,nangate45,0.1473691,0.1427853,-3.1104
+sv39,isolated pre-layout 1MHz uniform,leakage_mW,asap7,0.001058612,0.001024945,-3.1803
+sv39,isolated pre-layout 1MHz uniform,total_mW,sky130hd,0.08127034,0.07870125,-3.1612
+sv39,isolated pre-layout 1MHz uniform,total_mW,nangate45,0.1725802,0.1666318,-3.4467
+sv39,isolated pre-layout 1MHz uniform,total_mW,asap7,0.002515816,0.002433422,-3.2750
+sv39,isolated pre-layout 1MHz uniform,W_per_mm2,sky130hd,0.002447766,0.002446257,-0.0616
+sv39,isolated pre-layout 1MHz uniform,W_per_mm2,nangate45,0.02220769,0.02213552,-0.3250
+sv39,isolated pre-layout 1MHz uniform,W_per_mm2,asap7,0.005069856,0.005063909,-0.1173
+sv39,isolated pre-layout 1MHz uniform,required_ns,sky130hd,21.9555,21.4421,-2.3384
+sv39,isolated pre-layout 1MHz uniform,required_ns,nangate45,27.1432,25.8397,-4.8023
+sv39,isolated pre-layout 1MHz uniform,required_ns,asap7,7.716125,7.5745,-1.8354
+sv39,isolated pre-layout 1MHz uniform,data_arrival_ns,sky130hd,21.2011,20.7016,-2.3560
+sv39,isolated pre-layout 1MHz uniform,data_arrival_ns,nangate45,27.0689,25.7665,-4.8114
+sv39,isolated pre-layout 1MHz uniform,data_arrival_ns,asap7,7.700538,7.54752,-1.9871
+sv39,isolated pre-layout 1MHz uniform,setup_proxy_MHz,sky130hd,45.54667,46.63722,2.3944
+sv39,isolated pre-layout 1MHz uniform,setup_proxy_MHz,nangate45,36.84164,38.70014,5.0446
+sv39,isolated pre-layout 1MHz uniform,setup_proxy_MHz,asap7,129.5987,132.0219,1.8698
+execute,isolated pre-layout 1MHz uniform,cells,sky130hd,6248,6248,0.0000
+execute,isolated pre-layout 1MHz uniform,cells,nangate45,6161,6161,0.0000
+execute,isolated pre-layout 1MHz uniform,cells,asap7,6009,6009,0.0000
+execute,isolated pre-layout 1MHz uniform,MOS,sky130hd,35445,35445,0.0000
+execute,isolated pre-layout 1MHz uniform,MOS,nangate45,35236,35236,0.0000
+execute,isolated pre-layout 1MHz uniform,mm2,sky130hd,0.03182928,0.03182928,0.0000
+execute,isolated pre-layout 1MHz uniform,mm2,nangate45,0.006325214,0.006325214,0.0000
+execute,isolated pre-layout 1MHz uniform,mm2,asap7,0.0004811837,0.0004811837,0.0000
+execute,isolated pre-layout 1MHz uniform,dynamic_mW,sky130hd,0.01612593,0.01612593,0.0000
+execute,isolated pre-layout 1MHz uniform,dynamic_mW,nangate45,0.007350805,0.007350805,0.0000
+execute,isolated pre-layout 1MHz uniform,dynamic_mW,asap7,0.0005596424,0.0005596424,0.0000
+execute,isolated pre-layout 1MHz uniform,leakage_mW,sky130hd,1.189875e-05,1.189875e-05,0.0000
+execute,isolated pre-layout 1MHz uniform,leakage_mW,nangate45,0.1461866,0.1461866,0.0000
+execute,isolated pre-layout 1MHz uniform,leakage_mW,asap7,0.0008219592,0.0008219592,0.0000
+execute,isolated pre-layout 1MHz uniform,total_mW,sky130hd,0.01613782,0.01613782,0.0000
+execute,isolated pre-layout 1MHz uniform,total_mW,nangate45,0.1535374,0.1535374,0.0000
+execute,isolated pre-layout 1MHz uniform,total_mW,asap7,0.001381602,0.001381602,0.0000
+execute,isolated pre-layout 1MHz uniform,W_per_mm2,sky130hd,0.0005070118,0.0005070118,0.0000
+execute,isolated pre-layout 1MHz uniform,W_per_mm2,nangate45,0.02427387,0.02427387,0.0000
+execute,isolated pre-layout 1MHz uniform,W_per_mm2,asap7,0.002871257,0.002871257,0.0000
+execute,isolated pre-layout 1MHz uniform,required_ns,sky130hd,15.9066,15.9066,0.0000
+execute,isolated pre-layout 1MHz uniform,required_ns,nangate45,5.2058,5.2058,0.0000
+execute,isolated pre-layout 1MHz uniform,required_ns,asap7,2.724938,2.724938,0.0000
+execute,isolated pre-layout 1MHz uniform,data_arrival_ns,sky130hd,15.9066,15.9066,0.0000
+execute,isolated pre-layout 1MHz uniform,data_arrival_ns,nangate45,5.2058,5.2058,0.0000
+execute,isolated pre-layout 1MHz uniform,data_arrival_ns,asap7,2.724985,2.724985,0.0000
+execute,isolated pre-layout 1MHz uniform,setup_proxy_MHz,sky130hd,62.86699,62.86699,0.0000
+execute,isolated pre-layout 1MHz uniform,setup_proxy_MHz,nangate45,192.0934,192.0934,0.0000
+execute,isolated pre-layout 1MHz uniform,setup_proxy_MHz,asap7,366.9809,366.9809,0.0000
+decompress,isolated pre-layout 1MHz uniform,cells,sky130hd,462,462,0.0000
+decompress,isolated pre-layout 1MHz uniform,cells,nangate45,515,515,0.0000
+decompress,isolated pre-layout 1MHz uniform,cells,asap7,426,426,0.0000
+decompress,isolated pre-layout 1MHz uniform,MOS,sky130hd,2908,2908,0.0000
+decompress,isolated pre-layout 1MHz uniform,MOS,nangate45,2930,2930,0.0000
+decompress,isolated pre-layout 1MHz uniform,mm2,sky130hd,0.002539936,0.002539936,0.0000
+decompress,isolated pre-layout 1MHz uniform,mm2,nangate45,0.00052668,0.00052668,0.0000
+decompress,isolated pre-layout 1MHz uniform,mm2,asap7,3.276126e-05,3.276126e-05,0.0000
+decompress,isolated pre-layout 1MHz uniform,dynamic_mW,sky130hd,0.001418427,0.001418427,0.0000
+decompress,isolated pre-layout 1MHz uniform,dynamic_mW,nangate45,0.0004485542,0.0004485542,0.0000
+decompress,isolated pre-layout 1MHz uniform,dynamic_mW,asap7,2.52191e-05,2.52191e-05,0.0000
+decompress,isolated pre-layout 1MHz uniform,leakage_mW,sky130hd,6.395799e-07,6.395799e-07,0.0000
+decompress,isolated pre-layout 1MHz uniform,leakage_mW,nangate45,0.01149826,0.01149826,0.0000
+decompress,isolated pre-layout 1MHz uniform,leakage_mW,asap7,3.97541e-05,3.97541e-05,0.0000
+decompress,isolated pre-layout 1MHz uniform,total_mW,sky130hd,0.001419066,0.001419066,0.0000
+decompress,isolated pre-layout 1MHz uniform,total_mW,nangate45,0.01194682,0.01194682,0.0000
+decompress,isolated pre-layout 1MHz uniform,total_mW,asap7,6.497319e-05,6.497319e-05,0.0000
+decompress,isolated pre-layout 1MHz uniform,W_per_mm2,sky130hd,0.0005587015,0.0005587015,0.0000
+decompress,isolated pre-layout 1MHz uniform,W_per_mm2,nangate45,0.02268326,0.02268326,0.0000
+decompress,isolated pre-layout 1MHz uniform,W_per_mm2,asap7,0.001983232,0.001983232,0.0000
+decompress,isolated pre-layout 1MHz uniform,required_ns,sky130hd,2.0477,2.0477,0.0000
+decompress,isolated pre-layout 1MHz uniform,required_ns,nangate45,0.7003,0.7003,0.0000
+decompress,isolated pre-layout 1MHz uniform,required_ns,asap7,0.3548125,0.3548125,0.0000
+decompress,isolated pre-layout 1MHz uniform,data_arrival_ns,sky130hd,2.0477,2.0477,0.0000
+decompress,isolated pre-layout 1MHz uniform,data_arrival_ns,nangate45,0.7003,0.7003,0.0000
+decompress,isolated pre-layout 1MHz uniform,data_arrival_ns,asap7,0.3548508,0.3548508,0.0000
+decompress,isolated pre-layout 1MHz uniform,setup_proxy_MHz,sky130hd,488.3528,488.3528,0.0000
+decompress,isolated pre-layout 1MHz uniform,setup_proxy_MHz,nangate45,1427.959,1427.959,0.0000
+decompress,isolated pre-layout 1MHz uniform,setup_proxy_MHz,asap7,2818.39,2818.39,0.0000
+amo,isolated pre-layout 1MHz uniform,cells,sky130hd,2172,2172,0.0000
+amo,isolated pre-layout 1MHz uniform,cells,nangate45,2240,2240,0.0000
+amo,isolated pre-layout 1MHz uniform,cells,asap7,2048,2048,0.0000
+amo,isolated pre-layout 1MHz uniform,MOS,sky130hd,11309,11309,0.0000
+amo,isolated pre-layout 1MHz uniform,MOS,nangate45,11530,11530,0.0000
+amo,isolated pre-layout 1MHz uniform,mm2,sky130hd,0.01020103,0.01020103,0.0000
+amo,isolated pre-layout 1MHz uniform,mm2,nangate45,0.00212933,0.00212933,0.0000
+amo,isolated pre-layout 1MHz uniform,mm2,asap7,0.0001505531,0.0001505531,0.0000
+amo,isolated pre-layout 1MHz uniform,dynamic_mW,sky130hd,0.005142847,0.005142847,0.0000
+amo,isolated pre-layout 1MHz uniform,dynamic_mW,nangate45,0.002654336,0.002654336,0.0000
+amo,isolated pre-layout 1MHz uniform,dynamic_mW,asap7,0.0001459301,0.0001459301,0.0000
+amo,isolated pre-layout 1MHz uniform,leakage_mW,sky130hd,3.87623e-06,3.87623e-06,0.0000
+amo,isolated pre-layout 1MHz uniform,leakage_mW,nangate45,0.04861849,0.04861849,0.0000
+amo,isolated pre-layout 1MHz uniform,leakage_mW,asap7,0.0002302857,0.0002302857,0.0000
+amo,isolated pre-layout 1MHz uniform,total_mW,sky130hd,0.005146724,0.005146724,0.0000
+amo,isolated pre-layout 1MHz uniform,total_mW,nangate45,0.05127283,0.05127283,0.0000
+amo,isolated pre-layout 1MHz uniform,total_mW,asap7,0.0003762158,0.0003762158,0.0000
+amo,isolated pre-layout 1MHz uniform,W_per_mm2,sky130hd,0.0005045297,0.0005045297,0.0000
+amo,isolated pre-layout 1MHz uniform,W_per_mm2,nangate45,0.02407933,0.02407933,0.0000
+amo,isolated pre-layout 1MHz uniform,W_per_mm2,asap7,0.002498891,0.002498891,0.0000
+amo,isolated pre-layout 1MHz uniform,required_ns,sky130hd,9.4846,9.4846,0.0000
+amo,isolated pre-layout 1MHz uniform,required_ns,nangate45,5.3342,5.3342,0.0000
+amo,isolated pre-layout 1MHz uniform,required_ns,asap7,2.855812,2.855812,0.0000
+amo,isolated pre-layout 1MHz uniform,data_arrival_ns,sky130hd,9.4847,9.4847,0.0000
+amo,isolated pre-layout 1MHz uniform,data_arrival_ns,nangate45,5.3342,5.3342,0.0000
+amo,isolated pre-layout 1MHz uniform,data_arrival_ns,asap7,2.855786,2.855786,0.0000
+amo,isolated pre-layout 1MHz uniform,setup_proxy_MHz,sky130hd,105.4341,105.4341,0.0000
+amo,isolated pre-layout 1MHz uniform,setup_proxy_MHz,nangate45,187.4695,187.4695,0.0000
+amo,isolated pre-layout 1MHz uniform,setup_proxy_MHz,asap7,350.163,350.163,0.0000
+cores8,8x pre-layout uniform,cells,sky130hd,1332912,987136,-25.9414
+cores8,8x pre-layout uniform,cells,nangate45,1453648,1074120,-26.1087
+cores8,8x pre-layout uniform,cells,asap7,1426392,1048232,-26.5116
+cores8,8x pre-layout uniform,MOS,sky130hd,9311864,7486368,-19.6040
+cores8,8x pre-layout uniform,MOS,nangate45,9497120,7654112,-19.4060
+cores8,8x pre-layout uniform,mm2,sky130hd,8.27924,6.64227,-19.7720
+cores8,8x pre-layout uniform,mm2,nangate45,1.678511,1.335041,-20.4628
+cores8,8x pre-layout uniform,mm2,asap7,0.1267434,0.09610016,-24.1774
+cores8,8x pre-layout uniform,dynamic_mW,sky130hd,8.817739,8.340176,-5.4159
+cores8,8x pre-layout uniform,dynamic_mW,nangate45,2.80955,2.434148,-13.3616
+cores8,8x pre-layout uniform,dynamic_mW,asap7,0.2218599,0.1764798,-20.4544
+cores8,8x pre-layout uniform,leakage_mW,sky130hd,0.003072793,0.002493463,-18.8535
+cores8,8x pre-layout uniform,leakage_mW,nangate45,36.60861,28.86625,-21.1490
+cores8,8x pre-layout uniform,leakage_mW,asap7,0.2392392,0.1917454,-19.8520
+cores8,8x pre-layout uniform,total_mW,sky130hd,8.820808,8.342672,-5.4205
+cores8,8x pre-layout uniform,total_mW,nangate45,39.41816,31.30039,-20.5940
+cores8,8x pre-layout uniform,total_mW,asap7,0.4610991,0.3682251,-20.1419
+cores8,8x pre-layout uniform,W_per_mm2,sky130hd,0.001065413,0.001255997,17.8883
+cores8,8x pre-layout uniform,W_per_mm2,nangate45,0.023484,0.02344526,-0.1650
+cores8,8x pre-layout uniform,W_per_mm2,asap7,0.003638054,0.003831681,5.3223
+L1_all,replicated standard cells 1MHz uniform,cells,sky130hd,1863968,1887952,1.2867
+L1_all,replicated standard cells 1MHz uniform,cells,nangate45,2777072,3662688,31.8903
+L1_all,replicated standard cells 1MHz uniform,cells,asap7,2986848,3066864,2.6789
+L1_all,replicated standard cells 1MHz uniform,MOS,sky130hd,26353776,27159840,3.0586
+L1_all,replicated standard cells 1MHz uniform,MOS,nangate45,29099424,30456512,4.6636
+L1_all,replicated standard cells 1MHz uniform,mm2,sky130hd,23.37174,24.08192,3.0386
+L1_all,replicated standard cells 1MHz uniform,mm2,nangate45,4.917808,5.344481,8.6761
+L1_all,replicated standard cells 1MHz uniform,mm2,asap7,0.3281034,0.35518,8.2525
+L1_all,replicated standard cells 1MHz uniform,dynamic_mW,sky130hd,81.65545,84.79205,3.8413
+L1_all,replicated standard cells 1MHz uniform,dynamic_mW,nangate45,26.93461,164.1862,509.5733
+L1_all,replicated standard cells 1MHz uniform,dynamic_mW,asap7,1.423947,8.361113,487.1787
+L1_all,replicated standard cells 1MHz uniform,leakage_mW,sky130hd,0.008290898,0.008460922,2.0507
+L1_all,replicated standard cells 1MHz uniform,leakage_mW,nangate45,95.25822,107.928,13.3005
+L1_all,replicated standard cells 1MHz uniform,leakage_mW,asap7,0.7508229,0.7854446,4.6112
+L1_all,replicated standard cells 1MHz uniform,total_mW,sky130hd,81.66374,84.80051,3.8411
+L1_all,replicated standard cells 1MHz uniform,total_mW,nangate45,122.1928,272.1142,122.6925
+L1_all,replicated standard cells 1MHz uniform,total_mW,asap7,2.17477,9.146558,320.5759
+L1_all,replicated standard cells 1MHz uniform,W_per_mm2,sky130hd,0.003494124,0.003521336,0.7788
+L1_all,replicated standard cells 1MHz uniform,W_per_mm2,nangate45,0.02484701,0.050915,104.9140
+L1_all,replicated standard cells 1MHz uniform,W_per_mm2,asap7,0.006628305,0.0257519,288.5141
+L2_all,replicated standard cells 1MHz uniform,cells,sky130hd,3771472,3687664,-2.2222
+L2_all,replicated standard cells 1MHz uniform,cells,nangate45,6039520,5617952,-6.9802
+L2_all,replicated standard cells 1MHz uniform,cells,asap7,5946960,6029568,1.3891
+L2_all,replicated standard cells 1MHz uniform,MOS,sky130hd,52766496,53512720,1.4142
+L2_all,replicated standard cells 1MHz uniform,MOS,nangate45,56795296,58669920,3.3007
+L2_all,replicated standard cells 1MHz uniform,mm2,sky130hd,47.08057,47.86605,1.6684
+L2_all,replicated standard cells 1MHz uniform,mm2,nangate45,9.775875,9.923651,1.5116
+L2_all,replicated standard cells 1MHz uniform,mm2,asap7,0.6535628,0.6801547,4.0688
+L2_all,replicated standard cells 1MHz uniform,dynamic_mW,sky130hd,193.3228,201.25,4.1005
+L2_all,replicated standard cells 1MHz uniform,dynamic_mW,nangate45,263.277,92.11122,-65.0136
+L2_all,replicated standard cells 1MHz uniform,dynamic_mW,asap7,3.685315,4.95998,34.5877
+L2_all,replicated standard cells 1MHz uniform,leakage_mW,sky130hd,0.01741786,0.01778834,2.1270
+L2_all,replicated standard cells 1MHz uniform,leakage_mW,nangate45,193.5854,192.321,-0.6531
+L2_all,replicated standard cells 1MHz uniform,leakage_mW,asap7,1.49547,1.554334,3.9362
+L2_all,replicated standard cells 1MHz uniform,total_mW,sky130hd,193.3402,201.2678,4.1003
+L2_all,replicated standard cells 1MHz uniform,total_mW,nangate45,456.8624,284.4322,-37.7423
+L2_all,replicated standard cells 1MHz uniform,total_mW,asap7,5.180786,6.514314,25.7399
+L2_all,replicated standard cells 1MHz uniform,W_per_mm2,sky130hd,0.00410658,0.004204814,2.3921
+L2_all,replicated standard cells 1MHz uniform,W_per_mm2,nangate45,0.04673366,0.02866205,-38.6694
+L2_all,replicated standard cells 1MHz uniform,W_per_mm2,asap7,0.007926989,0.009577694,20.8239
+L3,replicated standard cells 1MHz uniform,cells,sky130hd,1885736,1843832,-2.2222
+L3,replicated standard cells 1MHz uniform,cells,nangate45,3019760,2808976,-6.9802
+L3,replicated standard cells 1MHz uniform,cells,asap7,2973480,3014784,1.3891
+L3,replicated standard cells 1MHz uniform,MOS,sky130hd,26383248,26756360,1.4142
+L3,replicated standard cells 1MHz uniform,MOS,nangate45,28397648,29334960,3.3007
+L3,replicated standard cells 1MHz uniform,mm2,sky130hd,23.54029,23.93302,1.6683
+L3,replicated standard cells 1MHz uniform,mm2,nangate45,4.887937,4.961826,1.5117
+L3,replicated standard cells 1MHz uniform,mm2,asap7,0.3267814,0.3400773,4.0687
+L3,replicated standard cells 1MHz uniform,dynamic_mW,sky130hd,96.66139,100.625,4.1005
+L3,replicated standard cells 1MHz uniform,dynamic_mW,nangate45,131.6385,46.05561,-65.0136
+L3,replicated standard cells 1MHz uniform,dynamic_mW,asap7,1.842658,2.47999,34.5876
+L3,replicated standard cells 1MHz uniform,leakage_mW,sky130hd,0.008708928,0.008894168,2.1270
+L3,replicated standard cells 1MHz uniform,leakage_mW,nangate45,96.79272,96.16048,-0.6532
+L3,replicated standard cells 1MHz uniform,leakage_mW,asap7,0.7477352,0.7771668,3.9361
+L3,replicated standard cells 1MHz uniform,total_mW,sky130hd,96.67008,100.6339,4.1004
+L3,replicated standard cells 1MHz uniform,total_mW,nangate45,228.4312,142.2161,-37.7423
+L3,replicated standard cells 1MHz uniform,total_mW,asap7,2.590393,3.257157,25.7399
+L3,replicated standard cells 1MHz uniform,W_per_mm2,sky130hd,0.00410658,0.004204814,2.3921
+L3,replicated standard cells 1MHz uniform,W_per_mm2,nangate45,0.04673366,0.02866205,-38.6694
+L3,replicated standard cells 1MHz uniform,W_per_mm2,asap7,0.007926989,0.009577694,20.8239
+caches,replicated standard cells 1MHz uniform,cells,sky130hd,7521176,7419448,-1.3526
+caches,replicated standard cells 1MHz uniform,cells,nangate45,11836352,12089616,2.1397
+caches,replicated standard cells 1MHz uniform,cells,asap7,11907288,12111216,1.7126
+caches,replicated standard cells 1MHz uniform,MOS,sky130hd,105503520,107428920,1.8250
+caches,replicated standard cells 1MHz uniform,MOS,nangate45,114292368,118461392,3.6477
+caches,replicated standard cells 1MHz uniform,mm2,sky130hd,93.9926,95.88099,2.0091
+caches,replicated standard cells 1MHz uniform,mm2,nangate45,19.58162,20.22996,3.3110
+caches,replicated standard cells 1MHz uniform,mm2,asap7,1.308448,1.375412,5.1178
+caches,replicated standard cells 1MHz uniform,dynamic_mW,sky130hd,371.6396,386.667,4.0435
+caches,replicated standard cells 1MHz uniform,dynamic_mW,nangate45,421.8501,302.353,-28.3269
+caches,replicated standard cells 1MHz uniform,dynamic_mW,asap7,6.95192,15.80108,127.2909
+caches,replicated standard cells 1MHz uniform,leakage_mW,sky130hd,0.03441768,0.03514343,2.1087
+caches,replicated standard cells 1MHz uniform,leakage_mW,nangate45,385.6364,396.4095,2.7936
+caches,replicated standard cells 1MHz uniform,leakage_mW,asap7,2.994028,3.116945,4.1054
+caches,replicated standard cells 1MHz uniform,total_mW,sky130hd,371.674,386.7023,4.0434
+caches,replicated standard cells 1MHz uniform,total_mW,nangate45,807.4864,698.7625,-13.4645
+caches,replicated standard cells 1MHz uniform,total_mW,asap7,9.945948,18.91803,90.2084
+caches,replicated standard cells 1MHz uniform,W_per_mm2,sky130hd,0.00395429,0.004033149,1.9943
+caches,replicated standard cells 1MHz uniform,W_per_mm2,nangate45,0.04123696,0.03454098,-16.2378
+caches,replicated standard cells 1MHz uniform,W_per_mm2,asap7,0.007601334,0.01375445,80.9478
+tile_glue8_plus_fabric,replicated standard cells 1MHz uniform,cells,sky130hd,72389,73537,1.5859
+tile_glue8_plus_fabric,replicated standard cells 1MHz uniform,cells,nangate45,68183,65732,-3.5947
+tile_glue8_plus_fabric,replicated standard cells 1MHz uniform,cells,asap7,59317,55459,-6.5040
+tile_glue8_plus_fabric,replicated standard cells 1MHz uniform,MOS,sky130hd,402947,402599,-0.0864
+tile_glue8_plus_fabric,replicated standard cells 1MHz uniform,MOS,nangate45,384416,391178,1.7590
+tile_glue8_plus_fabric,replicated standard cells 1MHz uniform,mm2,sky130hd,0.3603594,0.3610951,0.2042
+tile_glue8_plus_fabric,replicated standard cells 1MHz uniform,mm2,nangate45,0.06961406,0.06986144,0.3554
+tile_glue8_plus_fabric,replicated standard cells 1MHz uniform,mm2,asap7,0.005022737,0.004466714,-11.0701
+tile_glue8_plus_fabric,replicated standard cells 1MHz uniform,dynamic_mW,sky130hd,0.2632352,0.245434,-6.7625
+tile_glue8_plus_fabric,replicated standard cells 1MHz uniform,dynamic_mW,nangate45,0.2288157,0.2383629,4.1724
+tile_glue8_plus_fabric,replicated standard cells 1MHz uniform,dynamic_mW,asap7,0.009183061,0.007786115,-15.2122
+tile_glue8_plus_fabric,replicated standard cells 1MHz uniform,leakage_mW,sky130hd,0.0001226736,0.000127358,3.8186
+tile_glue8_plus_fabric,replicated standard cells 1MHz uniform,leakage_mW,nangate45,1.553222,1.571553,1.1802
+tile_glue8_plus_fabric,replicated standard cells 1MHz uniform,leakage_mW,asap7,0.007830379,0.008113607,3.6170
+tile_glue8_plus_fabric,replicated standard cells 1MHz uniform,total_mW,sky130hd,0.2633579,0.2455614,-6.7575
+tile_glue8_plus_fabric,replicated standard cells 1MHz uniform,total_mW,nangate45,1.782037,1.809915,1.5644
+tile_glue8_plus_fabric,replicated standard cells 1MHz uniform,total_mW,asap7,0.01701344,0.01589972,-6.5461
+tile_glue8_plus_fabric,replicated standard cells 1MHz uniform,W_per_mm2,sky130hd,0.0007308201,0.0006800464,-6.9475
+tile_glue8_plus_fabric,replicated standard cells 1MHz uniform,W_per_mm2,nangate45,0.02559881,0.02590721,1.2047
+tile_glue8_plus_fabric,replicated standard cells 1MHz uniform,W_per_mm2,asap7,0.003387284,0.003559602,5.0872
+server_logic,replicated standard cells 1MHz uniform,cells,sky130hd,8931865,8485509,-4.9973
+server_logic,replicated standard cells 1MHz uniform,cells,nangate45,13363502,13234787,-0.9632
+server_logic,replicated standard cells 1MHz uniform,cells,asap7,13398073,13219983,-1.3292
+server_logic,replicated standard cells 1MHz uniform,MOS,sky130hd,115267337,115366893,0.0864
+server_logic,replicated standard cells 1MHz uniform,MOS,nangate45,124224472,126557250,1.8779
+server_logic,replicated standard cells 1MHz uniform,mm2,sky130hd,102.6745,102.9267,0.2456
+server_logic,replicated standard cells 1MHz uniform,mm2,nangate45,21.33835,21.64346,1.4299
+server_logic,replicated standard cells 1MHz uniform,mm2,asap7,1.440781,1.476546,2.4823
+server_logic,replicated standard cells 1MHz uniform,dynamic_mW,sky130hd,380.8047,395.3367,3.8161
+server_logic,replicated standard cells 1MHz uniform,dynamic_mW,nangate45,424.9005,305.0375,-28.2097
+server_logic,replicated standard cells 1MHz uniform,dynamic_mW,asap7,7.18432,15.98671,122.5222
+server_logic,replicated standard cells 1MHz uniform,leakage_mW,sky130hd,0.03762913,0.03778023,0.4016
+server_logic,replicated standard cells 1MHz uniform,leakage_mW,nangate45,423.9764,427.0255,0.7192
+server_logic,replicated standard cells 1MHz uniform,leakage_mW,asap7,3.242333,3.318039,2.3349
+server_logic,replicated standard cells 1MHz uniform,total_mW,sky130hd,380.8422,395.3746,3.8159
+server_logic,replicated standard cells 1MHz uniform,total_mW,nangate45,848.8769,732.063,-13.7610
+server_logic,replicated standard cells 1MHz uniform,total_mW,asap7,10.42665,19.30475,85.1482
+server_logic,replicated standard cells 1MHz uniform,W_per_mm2,sky130hd,0.003709219,0.003841323,3.5615
+server_logic,replicated standard cells 1MHz uniform,W_per_mm2,nangate45,0.03978176,0.03382375,-14.9767
+server_logic,replicated standard cells 1MHz uniform,W_per_mm2,asap7,0.007236806,0.01307426,80.6634
+server_logic,replicated standard cells 1MHz uniform,floorplan_mm2_at_0.35,sky130hd,293.3558,294.0762,0.2456
+server_logic,replicated standard cells 1MHz uniform,floorplan_mm2_at_0.35,nangate45,60.9667,61.83846,1.4299
+server_logic,replicated standard cells 1MHz uniform,floorplan_mm2_at_0.35,asap7,4.116518,4.218704,2.4823
+server_logic,replicated standard cells 1MHz uniform,square_side_mm_at_0.35,sky130hd,17.12763,17.14865,0.1227
+server_logic,replicated standard cells 1MHz uniform,square_side_mm_at_0.35,nangate45,7.808118,7.863743,0.7124
+server_logic,replicated standard cells 1MHz uniform,square_side_mm_at_0.35,asap7,2.02892,2.053948,1.2336
+server_logic,replicated standard cells 1MHz uniform,floorplan_mm2_at_0.55,sky130hd,186.681,187.1394,0.2456
+server_logic,replicated standard cells 1MHz uniform,floorplan_mm2_at_0.55,nangate45,38.79699,39.35175,1.4299
+server_logic,replicated standard cells 1MHz uniform,floorplan_mm2_at_0.55,asap7,2.619602,2.68463,2.4824
+server_logic,replicated standard cells 1MHz uniform,square_side_mm_at_0.55,sky130hd,13.66312,13.67989,0.1227
+server_logic,replicated standard cells 1MHz uniform,square_side_mm_at_0.55,nangate45,6.228723,6.273097,0.7124
+server_logic,replicated standard cells 1MHz uniform,square_side_mm_at_0.55,asap7,1.618518,1.638484,1.2336
+cores8,RTL shared counters,WB_per_clock,sky130hd,1.876619,1.216375,-35.1826
+cores8,RTL shared counters,WB_per_clock,nangate45,1.876619,1.216375,-35.1826
+cores8,RTL shared counters,WB_per_clock,asap7,1.876619,1.216375,-35.1826
+cores8,shared counters x isolated setup proxy,MIPS,sky130hd,4.671146,16.29185,248.7763
+cores8,shared counters x isolated setup proxy,MIPS,nangate45,13.11764,31.98219,143.8105
+cores8,shared counters x isolated setup proxy,MIPS,asap7,15.62834,120.1433,668.7528
+core,RTL stream,WB_per_clock,sky130hd,0.7163125,0.5789957,-19.1700
+core,RTL stream,WB_per_clock,nangate45,0.7163125,0.5789957,-19.1700
+core,RTL stream,WB_per_clock,asap7,0.7163125,0.5789957,-19.1700
+core,stream IPC x isolated setup proxy,MIPS,sky130hd,1.782994,7.754933,334.9388
+core,stream IPC x isolated setup proxy,MIPS,nangate45,5.007053,15.22355,204.0421
+core,stream IPC x isolated setup proxy,MIPS,asap7,5.965396,57.18829,858.6671
+core,one WB per hart per cycle x isolated setup proxy,MIPS,sky130hd,2.489128,13.39377,438.0908
+core,one WB per hart per cycle x isolated setup proxy,MIPS,nangate45,6.99004,26.29303,276.1499
+core,one WB per hart per cycle x isolated setup proxy,MIPS,asap7,8.327925,98.77153,1086.0281
+core,replicated standard cells 1MHz uniform,nJ_per_WB,sky130hd,1.539274,1.801108,17.0102
+core,replicated standard cells 1MHz uniform,nJ_per_WB,nangate45,6.87866,6.757475,-1.7618
+core,replicated standard cells 1MHz uniform,nJ_per_WB,asap7,0.08046403,0.07949651,-1.2024
+core,replicated standard cells 1MHz uniform,MIPS_per_W,sky130hd,649.657,555.2137,-14.5374
+core,replicated standard cells 1MHz uniform,MIPS_per_W,nangate45,145.3772,147.9843,1.7933
+core,replicated standard cells 1MHz uniform,MIPS_per_W,asap7,12427.91,12579.17,1.2171
+cores8,RTL stream,WB_per_clock,sky130hd,5.688638,4.56712,-19.7151
+cores8,RTL stream,WB_per_clock,nangate45,5.688638,4.56712,-19.7151
+cores8,RTL stream,WB_per_clock,asap7,5.688638,4.56712,-19.7151
+cores8,stream IPC x isolated setup proxy,MIPS,sky130hd,14.15975,61.17094,332.0058
+cores8,stream IPC x isolated setup proxy,MIPS,nangate45,39.76381,120.0834,201.9917
+cores8,stream IPC x isolated setup proxy,MIPS,asap7,47.37455,451.1014,852.2020
+cores8,one WB per hart per cycle x isolated setup proxy,MIPS,sky130hd,19.91302,107.1501,438.0907
+cores8,one WB per hart per cycle x isolated setup proxy,MIPS,nangate45,55.92032,210.3442,276.1499
+cores8,one WB per hart per cycle x isolated setup proxy,MIPS,asap7,66.6234,790.1722,1086.0280
+cores8,replicated standard cells 1MHz uniform,nJ_per_WB,sky130hd,1.550601,1.826681,17.8047
+cores8,replicated standard cells 1MHz uniform,nJ_per_WB,nangate45,6.929279,6.85342,-1.0948
+cores8,replicated standard cells 1MHz uniform,nJ_per_WB,asap7,0.08105616,0.08062523,-0.5316
+cores8,replicated standard cells 1MHz uniform,MIPS_per_W,sky130hd,644.9112,547.4409,-15.1138
+cores8,replicated standard cells 1MHz uniform,MIPS_per_W,nangate45,144.3152,145.9125,1.1068
+cores8,replicated standard cells 1MHz uniform,MIPS_per_W,asap7,12337.13,12403.06,0.5344
+server_logic,replicated standard cells 1MHz uniform,nJ_per_WB,sky130hd,66.94788,86.56979,29.3092
+server_logic,replicated standard cells 1MHz uniform,nJ_per_WB,nangate45,149.2232,160.2899,7.4162
+server_logic,replicated standard cells 1MHz uniform,nJ_per_WB,asap7,1.832891,4.226897,130.6137
+server_logic,replicated standard cells 1MHz uniform,MIPS_per_W,sky130hd,14.93699,11.55137,-22.6660
+server_logic,replicated standard cells 1MHz uniform,MIPS_per_W,nangate45,6.70137,6.238698,-6.9041
+server_logic,replicated standard cells 1MHz uniform,MIPS_per_W,asap7,545.5862,236.5802,-56.6374
+core,gate SAIF 1MHz idle,annotated_pins,sky130hd,574831,421378,-26.6953
+core,gate SAIF 1MHz idle,annotated_pins,nangate45,618358,458354,-25.8756
+core,gate SAIF 1MHz idle,annotated_pins,asap7,655910,460735,-29.7564
+core,gate SAIF 1MHz idle,unannotated_pins,sky130hd,997,997,0.0000
+core,gate SAIF 1MHz idle,unannotated_pins,nangate45,997,997,0.0000
+core,gate SAIF 1MHz idle,unannotated_pins,asap7,997,997,0.0000
+core,gate SAIF 1MHz idle,dynamic_mW,sky130hd,0.301625,0.3299287,9.3837
+core,gate SAIF 1MHz idle,dynamic_mW,nangate45,0.04702113,0.05127809,9.0533
+core,gate SAIF 1MHz idle,dynamic_mW,asap7,0.00827786,0.009024033,9.0141
+core,gate SAIF 1MHz idle,leakage_mW,sky130hd,0.0003989114,0.0002977741,-25.3533
+core,gate SAIF 1MHz idle,leakage_mW,nangate45,4.928236,3.711433,-24.6904
+core,gate SAIF 1MHz idle,leakage_mW,asap7,0.01393155,0.01039722,-25.3693
+core,gate SAIF 1MHz idle,total_mW,sky130hd,0.3020239,0.3302265,9.3379
+core,gate SAIF 1MHz idle,total_mW,nangate45,4.975257,3.762712,-24.3715
+core,gate SAIF 1MHz idle,total_mW,asap7,0.02220941,0.01942125,-12.5540
+core,gate SAIF 1MHz idle,W_per_mm2,sky130hd,0.0002918373,0.0003977273,36.2839
+core,gate SAIF 1MHz idle,W_per_mm2,nangate45,0.02371272,0.02254739,-4.9144
+core,gate SAIF 1MHz idle,W_per_mm2,asap7,0.001401851,0.001616751,15.3297
+cores8,8x gate SAIF 1MHz idle,dynamic_mW,sky130hd,2.413,2.63943,9.3838
+cores8,8x gate SAIF 1MHz idle,dynamic_mW,nangate45,0.3761691,0.4102247,9.0533
+cores8,8x gate SAIF 1MHz idle,dynamic_mW,asap7,0.06622288,0.07219226,9.0141
+cores8,8x gate SAIF 1MHz idle,leakage_mW,sky130hd,0.003191291,0.002382193,-25.3533
+cores8,8x gate SAIF 1MHz idle,leakage_mW,nangate45,39.42589,29.69146,-24.6905
+cores8,8x gate SAIF 1MHz idle,leakage_mW,asap7,0.1114524,0.08317776,-25.3693
+cores8,8x gate SAIF 1MHz idle,total_mW,sky130hd,2.416191,2.641812,9.3379
+cores8,8x gate SAIF 1MHz idle,total_mW,nangate45,39.80206,30.1017,-24.3715
+cores8,8x gate SAIF 1MHz idle,total_mW,asap7,0.1776753,0.15537,-12.5540
+cores8,8x gate SAIF 1MHz idle,W_per_mm2,sky130hd,0.0002918373,0.0003977273,36.2839
+cores8,8x gate SAIF 1MHz idle,W_per_mm2,nangate45,0.02371272,0.02254739,-4.9144
+cores8,8x gate SAIF 1MHz idle,W_per_mm2,asap7,0.001401851,0.001616751,15.3297
+core,gate SAIF 1MHz stream,annotated_pins,sky130hd,574831,421378,-26.6953
+core,gate SAIF 1MHz stream,annotated_pins,nangate45,618358,458354,-25.8756
+core,gate SAIF 1MHz stream,annotated_pins,asap7,655910,460735,-29.7564
+core,gate SAIF 1MHz stream,unannotated_pins,sky130hd,997,997,0.0000
+core,gate SAIF 1MHz stream,unannotated_pins,nangate45,997,997,0.0000
+core,gate SAIF 1MHz stream,unannotated_pins,asap7,997,997,0.0000
+core,gate SAIF 1MHz stream,dynamic_mW,sky130hd,0.4307948,0.3790814,-12.0042
+core,gate SAIF 1MHz stream,dynamic_mW,nangate45,0.08540806,0.06583574,-22.9162
+core,gate SAIF 1MHz stream,dynamic_mW,asap7,0.01316887,0.01056804,-19.7498
+core,gate SAIF 1MHz stream,leakage_mW,sky130hd,0.0003977357,0.0002974361,-25.2177
+core,gate SAIF 1MHz stream,leakage_mW,nangate45,4.974051,3.746001,-24.6891
+core,gate SAIF 1MHz stream,leakage_mW,asap7,0.01388386,0.01019138,-26.5955
+core,gate SAIF 1MHz stream,total_mW,sky130hd,0.4311925,0.3793789,-12.0164
+core,gate SAIF 1MHz stream,total_mW,nangate45,5.059459,3.811836,-24.6592
+core,gate SAIF 1MHz stream,total_mW,asap7,0.02705274,0.02075942,-23.2632
+core,gate SAIF 1MHz stream,W_per_mm2,sky130hd,0.0004166493,0.0004569268,9.6670
+core,gate SAIF 1MHz stream,W_per_mm2,nangate45,0.02411403,0.02284176,-5.2761
+core,gate SAIF 1MHz stream,W_per_mm2,asap7,0.00170756,0.001728149,1.2058
+core,gate SAIF 1MHz stream,nJ_per_WB,sky130hd,0.6019647,0.6545644,8.7380
+core,gate SAIF 1MHz stream,nJ_per_WB,nangate45,7.063239,6.576782,-6.8872
+core,gate SAIF 1MHz stream,nJ_per_WB,asap7,0.03776688,0.03581743,-5.1618
+core,gate SAIF 1MHz stream,MIPS_per_W,sky130hd,1661.227,1527.733,-8.0359
+core,gate SAIF 1MHz stream,MIPS_per_W,nangate45,141.5781,152.05,7.3966
+core,gate SAIF 1MHz stream,MIPS_per_W,asap7,26478.23,27919.37,5.4427
+core,gate SAIF 1MHz stream,MIPS_at_1MHz,sky130hd,0.7163086,0.5795898,-19.0866
+core,gate SAIF 1MHz stream,MIPS_at_1MHz,nangate45,0.7163086,0.5795898,-19.0866
+core,gate SAIF 1MHz stream,MIPS_at_1MHz,asap7,0.7163086,0.5795898,-19.0866
+core,gate SAIF 1MHz stream,projected_MIPS_at_isolated_setup,sky130hd,1.782984,7.762891,335.3876
+core,gate SAIF 1MHz stream,projected_MIPS_at_isolated_setup,nangate45,5.007026,15.23917,204.3557
+core,gate SAIF 1MHz stream,projected_MIPS_at_isolated_setup,asap7,5.965364,57.24698,859.6561
+cores8,8x gate SAIF 1MHz stream,dynamic_mW,sky130hd,3.446358,3.032651,-12.0042
+cores8,8x gate SAIF 1MHz stream,dynamic_mW,nangate45,0.6832645,0.5266859,-22.9162
+cores8,8x gate SAIF 1MHz stream,dynamic_mW,asap7,0.105351,0.08454434,-19.7498
+cores8,8x gate SAIF 1MHz stream,leakage_mW,sky130hd,0.003181886,0.002379489,-25.2177
+cores8,8x gate SAIF 1MHz stream,leakage_mW,nangate45,39.79241,29.96801,-24.6891
+cores8,8x gate SAIF 1MHz stream,leakage_mW,asap7,0.1110709,0.08153104,-26.5955
+cores8,8x gate SAIF 1MHz stream,total_mW,sky130hd,3.44954,3.035031,-12.0164
+cores8,8x gate SAIF 1MHz stream,total_mW,nangate45,40.47567,30.49469,-24.6592
+cores8,8x gate SAIF 1MHz stream,total_mW,asap7,0.2164219,0.1660754,-23.2631
+cores8,8x gate SAIF 1MHz stream,W_per_mm2,sky130hd,0.0004166493,0.0004569268,9.6670
+cores8,8x gate SAIF 1MHz stream,W_per_mm2,nangate45,0.02411403,0.02284176,-5.2761
+cores8,8x gate SAIF 1MHz stream,W_per_mm2,asap7,0.00170756,0.001728149,1.2058
+cores8,8x gate SAIF 1MHz stream,nJ_per_WB,sky130hd,0.6063912,0.6645394,9.5892
+cores8,8x gate SAIF 1MHz stream,nJ_per_WB,nangate45,7.115178,6.677006,-6.1583
+cores8,8x gate SAIF 1MHz stream,nJ_per_WB,asap7,0.03804459,0.03636326,-4.4194
+cores8,8x gate SAIF 1MHz stream,MIPS_per_W,sky130hd,1649.1,1504.802,-8.7501
+cores8,8x gate SAIF 1MHz stream,MIPS_per_W,nangate45,140.5446,149.7677,6.5624
+cores8,8x gate SAIF 1MHz stream,MIPS_per_W,asap7,26284.94,27500.29,4.6238
+cores8,8x gate SAIF 1MHz stream,MIPS_at_1MHz,sky130hd,5.688638,4.56712,-19.7151
+cores8,8x gate SAIF 1MHz stream,MIPS_at_1MHz,nangate45,5.688638,4.56712,-19.7151
+cores8,8x gate SAIF 1MHz stream,MIPS_at_1MHz,asap7,5.688638,4.56712,-19.7151
+cores8,8x gate SAIF 1MHz stream,projected_MIPS_at_isolated_setup,sky130hd,14.15975,61.17094,332.0058
+cores8,8x gate SAIF 1MHz stream,projected_MIPS_at_isolated_setup,nangate45,39.76381,120.0834,201.9917
+cores8,8x gate SAIF 1MHz stream,projected_MIPS_at_isolated_setup,asap7,47.37455,451.1014,852.2020
+core,gate SAIF 1MHz load,annotated_pins,sky130hd,574831,421378,-26.6953
+core,gate SAIF 1MHz load,annotated_pins,nangate45,618358,458354,-25.8756
+core,gate SAIF 1MHz load,annotated_pins,asap7,655910,460735,-29.7564
+core,gate SAIF 1MHz load,unannotated_pins,sky130hd,997,997,0.0000
+core,gate SAIF 1MHz load,unannotated_pins,nangate45,997,997,0.0000
+core,gate SAIF 1MHz load,unannotated_pins,asap7,997,997,0.0000
+core,gate SAIF 1MHz load,dynamic_mW,sky130hd,0.9106954,0.4624838,-49.2164
+core,gate SAIF 1MHz load,dynamic_mW,nangate45,0.2423954,0.09394071,-61.2448
+core,gate SAIF 1MHz load,dynamic_mW,asap7,0.03446169,0.01332786,-61.3256
+core,gate SAIF 1MHz load,leakage_mW,sky130hd,0.0003900417,0.0003042256,-22.0018
+core,gate SAIF 1MHz load,leakage_mW,nangate45,4.786519,3.711106,-22.4675
+core,gate SAIF 1MHz load,leakage_mW,asap7,0.01352014,0.01031937,-23.6741
+core,gate SAIF 1MHz load,total_mW,sky130hd,0.9110855,0.4627881,-49.2048
+core,gate SAIF 1MHz load,total_mW,nangate45,5.028914,3.805046,-24.3366
+core,gate SAIF 1MHz load,total_mW,asap7,0.04798183,0.02364722,-50.7163
+core,gate SAIF 1MHz load,W_per_mm2,sky130hd,0.0008803566,0.0005573854,-36.6864
+core,gate SAIF 1MHz load,W_per_mm2,nangate45,0.02396845,0.02280107,-4.8705
+core,gate SAIF 1MHz load,W_per_mm2,asap7,0.003028598,0.001968548,-35.0013
+core,gate SAIF 1MHz load,nJ_per_WB,sky130hd,0.9366983,0.8592838,-8.2646
+core,gate SAIF 1MHz load,nJ_per_WB,nangate45,5.170289,7.065036,36.6468
+core,gate SAIF 1MHz load,nJ_per_WB,asap7,0.04933072,0.04390708,-10.9944
+core,gate SAIF 1MHz load,MIPS_per_W,sky130hd,1067.58,1163.76,9.0092
+core,gate SAIF 1MHz load,MIPS_per_W,nangate45,193.4128,141.5421,-26.8186
+core,gate SAIF 1MHz load,MIPS_per_W,asap7,20271.35,22775.37,12.3525
+core,gate SAIF 1MHz load,MIPS_at_1MHz,sky130hd,0.9726562,0.5385742,-44.6285
+core,gate SAIF 1MHz load,MIPS_at_1MHz,nangate45,0.9726562,0.5385742,-44.6285
+core,gate SAIF 1MHz load,MIPS_at_1MHz,asap7,0.9726562,0.5385742,-44.6285
+core,gate SAIF 1MHz load,projected_MIPS_at_isolated_setup,sky130hd,2.421066,7.213537,197.9488
+core,gate SAIF 1MHz load,projected_MIPS_at_isolated_setup,nangate45,6.798906,14.16075,108.2798
+core,gate SAIF 1MHz load,projected_MIPS_at_isolated_setup,asap7,8.100208,53.1958,556.7214
+cores8,8x gate SAIF 1MHz load,dynamic_mW,sky130hd,7.285563,3.699871,-49.2164
+cores8,8x gate SAIF 1MHz load,dynamic_mW,nangate45,1.939163,0.7515257,-61.2448
+cores8,8x gate SAIF 1MHz load,dynamic_mW,asap7,0.2756935,0.1066229,-61.3256
+cores8,8x gate SAIF 1MHz load,leakage_mW,sky130hd,0.003120334,0.002433805,-22.0018
+cores8,8x gate SAIF 1MHz load,leakage_mW,nangate45,38.29215,29.68885,-22.4675
+cores8,8x gate SAIF 1MHz load,leakage_mW,asap7,0.1081611,0.08255496,-23.6741
+cores8,8x gate SAIF 1MHz load,total_mW,sky130hd,7.288684,3.702305,-49.2048
+cores8,8x gate SAIF 1MHz load,total_mW,nangate45,40.23131,30.44037,-24.3366
+cores8,8x gate SAIF 1MHz load,total_mW,asap7,0.3838546,0.1891778,-50.7163
+cores8,8x gate SAIF 1MHz load,W_per_mm2,sky130hd,0.0008803566,0.0005573854,-36.6864
+cores8,8x gate SAIF 1MHz load,W_per_mm2,nangate45,0.02396845,0.02280107,-4.8705
+cores8,8x gate SAIF 1MHz load,W_per_mm2,asap7,0.003028598,0.001968548,-35.0013
+cores8,8x gate SAIF 1MHz load,nJ_per_WB,sky130hd,0.9366983,0.8592838,-8.2646
+cores8,8x gate SAIF 1MHz load,nJ_per_WB,nangate45,5.170289,7.065036,36.6468
+cores8,8x gate SAIF 1MHz load,nJ_per_WB,asap7,0.04933072,0.04390708,-10.9944
+cores8,8x gate SAIF 1MHz load,MIPS_per_W,sky130hd,1067.58,1163.76,9.0092
+cores8,8x gate SAIF 1MHz load,MIPS_per_W,nangate45,193.4128,141.5421,-26.8186
+cores8,8x gate SAIF 1MHz load,MIPS_per_W,asap7,20271.35,22775.37,12.3525
+cores8,8x gate SAIF 1MHz load,MIPS_at_1MHz,sky130hd,7.78125,4.308594,-44.6285
+cores8,8x gate SAIF 1MHz load,MIPS_at_1MHz,nangate45,7.78125,4.308594,-44.6285
+cores8,8x gate SAIF 1MHz load,MIPS_at_1MHz,asap7,7.78125,4.308594,-44.6285
+cores8,8x gate SAIF 1MHz load,projected_MIPS_at_isolated_setup,sky130hd,19.36853,57.7083,197.9488
+cores8,8x gate SAIF 1MHz load,projected_MIPS_at_isolated_setup,nangate45,54.39125,113.286,108.2798
+cores8,8x gate SAIF 1MHz load,projected_MIPS_at_isolated_setup,asap7,64.80166,425.5664,556.7214
+core,CTS with placement RC stream 1MHz,square_side_um,sky130hd,1723.56,1544.215,-10.4055
+core,CTS with placement RC stream 1MHz,square_side_um,nangate45,778.255,694.51,-10.7606
+core,CTS with placement RC stream 1MHz,square_side_um,asap7,216.757,189.261,-12.6852
+core,CTS with placement RC stream 1MHz,dynamic_mW,sky130hd,0.8339061,0.8600864,3.1395
+core,CTS with placement RC stream 1MHz,dynamic_mW,nangate45,0.1247941,0.1085908,-12.9840
+core,CTS with placement RC stream 1MHz,dynamic_mW,asap7,0.02713934,0.03034245,11.8025
+core,CTS with placement RC stream 1MHz,leakage_mW,sky130hd,0.0004460671,0.0003440219,-22.8766
+core,CTS with placement RC stream 1MHz,leakage_mW,nangate45,5.328042,4.083486,-23.3586
+core,CTS with placement RC stream 1MHz,leakage_mW,asap7,0.01807467,0.01461435,-19.1446
+core,CTS with placement RC stream 1MHz,total_mW,sky130hd,0.8343522,0.8604304,3.1256
+core,CTS with placement RC stream 1MHz,total_mW,nangate45,5.452836,4.192077,-23.1212
+core,CTS with placement RC stream 1MHz,total_mW,asap7,0.04521401,0.0449568,-0.5689
+core,CTS with placement RC stream 1MHz,clock_group_mW,sky130hd,0.2859302,0.4332399,51.5195
+core,CTS with placement RC stream 1MHz,clock_group_mW,nangate45,0.08284026,0.1089619,31.5325
+core,CTS with placement RC stream 1MHz,clock_group_mW,asap7,0.01261042,0.02065292,63.7766
+core,CTS with placement RC stream 1MHz,nJ_per_WB,sky130hd,1.164794,1.484551,27.4518
+core,CTS with placement RC stream 1MHz,nJ_per_WB,nangate45,7.612412,7.232834,-4.9863
+core,CTS with placement RC stream 1MHz,nJ_per_WB,asap7,0.06312085,0.07756658,22.8858
+core,CTS with placement RC stream 1MHz,MIPS_per_W,sky130hd,858.5207,673.6046,-21.5389
+core,CTS with placement RC stream 1MHz,MIPS_per_W,nangate45,131.3644,138.2584,5.2480
+core,CTS with placement RC stream 1MHz,MIPS_per_W,asap7,15842.62,12892.15,-18.6236
+L1,FakeRAM LEF data only,mm2,nangate45,0.6202086,0.6202086,0.0000
+L1,FakeRAM LEF data only,mm2,asap7,0.0497952,0.0497952,0.0000
+L2,FakeRAM LEF data only,mm2,nangate45,0.8076867,0.8076867,0.0000
+L2,FakeRAM LEF data only,mm2,asap7,0.044688,0.044688,0.0000
+L3,FakeRAM LEF data only,mm2,nangate45,0.2624973,0.2624973,0.0000
+L3,FakeRAM LEF data only,mm2,asap7,0.022344,0.022344,0.0000
+devices,placed CTS,clock_buffers,sky130hd,81,81,0.0000
+devices,placed CTS,clock_buffers,nangate45,81,81,0.0000
+devices,placed CTS,clock_buffers,asap7,81,81,0.0000
+devices,placed CTS,area_um2,sky130hd,45848,45848,0.0000
+devices,placed CTS,area_um2,nangate45,8901,8901,0.0000
+devices,placed CTS,area_um2,asap7,608,608,0.0000
+devices,placed CTS,required_ns,sky130hd,10.49701,10.49701,0.0000
+devices,placed CTS,required_ns,nangate45,2.2627,2.2627,0.0000
+devices,placed CTS,required_ns,asap7,1.3965,1.3965,0.0000
+devices,placed CTS,setup_proxy_MHz,sky130hd,95.26522,95.26522,0.0000
+devices,placed CTS,setup_proxy_MHz,nangate45,441.9499,441.9499,0.0000
+devices,placed CTS,setup_proxy_MHz,asap7,716.0759,716.0759,0.0000
+devices,global routing,required_ns,sky130hd,10.62915,10.62915,0.0000
+devices,global routing,required_ns,nangate45,2.27698,2.27698,0.0000
+devices,global routing,required_ns,asap7,1.4285,1.4285,0.0000
+devices,global routing,setup_proxy_MHz,sky130hd,94.0809,94.0809,0.0000
+devices,global routing,setup_proxy_MHz,nangate45,439.1782,439.1782,0.0000
+devices,global routing,setup_proxy_MHz,asap7,700.035,700.035,0.0000
+devices,placed CTS,clock_group_mW,sky130hd,0.03094599,0.03094599,0.0000
+devices,placed CTS,clock_group_mW,asap7,0.0009231402,0.0009231402,0.0000
+devices,global routing,clock_group_mW,sky130hd,0.03124106,0.03124106,0.0000
+devices,global routing,clock_group_mW,asap7,0.000940961,0.000940961,0.0000
+devices,placed CTS,floorplan_width_um,sky130hd,351.785,351.785,0.0000
+devices,placed CTS,floorplan_width_um,nangate45,160.77,160.77,0.0000
+devices,placed CTS,floorplan_width_um,asap7,44.265,44.265,0.0000
+devices,placed CTS,floorplan_height_um,sky130hd,351.785,351.785,0.0000
+devices,placed CTS,floorplan_height_um,nangate45,160.77,160.77,0.0000
+devices,placed CTS,floorplan_height_um,asap7,44.265,44.265,0.0000
+devices,detailed routing,wire_um,sky130hd,217963,217963,0.0000
+devices,detailed routing,wire_um,nangate45,95319,95319,0.0000
+devices,detailed routing,wire_um,asap7,25213,25213,0.0000
+devices,detailed routing,vias,sky130hd,44430,44430,0.0000
+devices,detailed routing,vias,nangate45,46604,46604,0.0000
+devices,detailed routing,vias,asap7,59528,59528,0.0000
+devices,placed CTS,vectorless_mW,sky130hd,0.06667123,0.06667123,0.0000
+devices,placed CTS,vectorless_mW,asap7,0.002400789,0.002400789,0.0000
+devices,global routing,vectorless_mW,sky130hd,0.06702285,0.06702285,0.0000
+devices,global routing,vectorless_mW,asap7,0.002418945,0.002418945,0.0000
+devices,detailed routing,last_violations,sky130hd,16,16,0.0000
+devices,detailed routing,last_violations,nangate45,0,0,NA
+devices,detailed routing,last_violations,asap7,0,0,NA
+core,placed CTS,clock_buffers,sky130hd,791,1303,64.7282
+core,placed CTS,clock_buffers,nangate45,555,1101,98.3784
+core,placed CTS,clock_buffers,asap7,671,1103,64.3815
+core,placed CTS,area_um2,sky130hd,1140200,929951,-18.4397
+core,placed CTS,area_um2,nangate45,218114,175264,-19.6457
+core,placed CTS,area_um2,asap7,17666,13796,-21.9065
+core,placed CTS,required_ns,sky130hd,358.4986,40.69977,-88.6472
+core,placed CTS,required_ns,nangate45,57.46545,5.73853,-90.0139
+core,placed CTS,required_ns,asap7,58.204,5.315875,-90.8668
+core,placed CTS,setup_proxy_MHz,sky130hd,2.789411,24.57016,780.8369
+core,placed CTS,setup_proxy_MHz,nangate45,17.40176,174.2607,901.3970
+core,placed CTS,setup_proxy_MHz,asap7,17.18095,188.1158,994.9092
+core,placed CTS,stream_proxy_MIPS,sky130hd,1.99809,14.22602,611.9809
+core,placed CTS,stream_proxy_MIPS,nangate45,12.4651,100.8962,709.4295
+core,placed CTS,stream_proxy_MIPS,asap7,12.30693,108.9182,785.0152
+core,placed CTS,load_proxy_MIPS,sky130hd,2.713138,13.23286,387.7327
+core,placed CTS,load_proxy_MIPS,nangate45,16.92593,93.8523,454.4883
+core,placed CTS,load_proxy_MIPS,asap7,16.71116,101.3143,506.2673
+cores8,placed CTS core clock projection,stream_proxy_MIPS,sky130hd,15.86795,112.2149,607.1796
+cores8,placed CTS core clock projection,stream_proxy_MIPS,nangate45,98.99232,795.8693,703.9708
+cores8,placed CTS core clock projection,stream_proxy_MIPS,asap7,97.7362,859.1474,779.0473
+core,global routing,required_ns,sky130hd,362.9657,40.91858,-88.7266
+core,global routing,required_ns,nangate45,57.65308,5.76105,-90.0074
+core,global routing,required_ns,asap7,60.00662,5.447625,-90.9216
+core,global routing,setup_proxy_MHz,sky130hd,2.755081,24.43878,787.0440
+core,global routing,setup_proxy_MHz,nangate45,17.34513,173.5795,900.7391
+core,global routing,setup_proxy_MHz,asap7,16.66483,183.5662,1001.5186
+core,global routing,stream_proxy_MIPS,sky130hd,1.973499,14.14995,616.9981
+core,global routing,stream_proxy_MIPS,nangate45,12.42453,100.5018,708.8982
+core,global routing,stream_proxy_MIPS,asap7,11.93722,106.2841,790.3589
+core,global routing,load_proxy_MIPS,sky130hd,2.679747,13.16209,391.1691
+core,global routing,load_proxy_MIPS,nangate45,16.87085,93.48543,454.1240
+core,global routing,load_proxy_MIPS,asap7,16.20915,98.86404,509.9274
+cores8,global routing core clock projection,stream_proxy_MIPS,sky130hd,15.67266,111.6148,612.1625
+cores8,global routing core clock projection,stream_proxy_MIPS,nangate45,98.67015,792.7583,703.4429
+cores8,global routing core clock projection,stream_proxy_MIPS,asap7,94.80016,838.369,784.3540
+core,placed CTS,clock_group_mW,sky130hd,0.2859302,0.4332399,51.5195
+core,global routing,clock_group_mW,sky130hd,0.2853439,0.4336726,51.9824
+core,placed CTS,floorplan_width_um,sky130hd,1723.56,1544.215,-10.4055
+core,placed CTS,floorplan_width_um,nangate45,778.255,694.51,-10.7606
+core,placed CTS,floorplan_width_um,asap7,216.757,189.261,-12.6852
+core,placed CTS,floorplan_height_um,sky130hd,1723.56,1544.215,-10.4055
+core,placed CTS,floorplan_height_um,nangate45,778.255,694.51,-10.7606
+core,placed CTS,floorplan_height_um,asap7,216.757,189.261,-12.6852
+devices,detailed route RCX,required_ns,nangate45,2.30542,2.30542,0.0000
+devices,detailed route RCX,required_ns,asap7,1.404,1.404,0.0000
+devices,detailed route RCX,setup_proxy_MHz,nangate45,433.7604,433.7604,0.0000
+devices,detailed route RCX,setup_proxy_MHz,asap7,712.2507,712.2507,0.0000
+devices,detailed route RCX,clock_group_mW,asap7,0.0009104592,0.0009104592,0.0000
+devices,detailed route RCX,vectorless_mW,asap7,0.00238566,0.00238566,0.0000
+scale,1 hart RTL,clocks,RTL,68653,84935,23.7164
+scale,1 hart RTL,retired,RTL,49177,49177,0.0000
+scale,1 hart RTL,ipc,RTL,0.7163,0.579,-19.1679
+scale,1 hart RTL,us_at_isolated_setup_proxy,sky130hd,24918.6866012,3475.41898573,-86.0530
+scale,1 hart RTL,us_at_isolated_setup_proxy,nangate45,3958.05623826,489.31469442,-87.6375
+scale,1 hart RTL,us_at_isolated_setup_proxy,asap7,4119.63398367,462.694112533,-88.7686
+scale,2 hart RTL,clocks,RTL,34357,42503,23.7099
+scale,2 hart RTL,retired,RTL,49204,49204,0.0000
+scale,2 hart RTL,ipc,RTL,1.4321,1.1577,-19.1607
+scale,2 hart RTL,us_at_isolated_setup_proxy,sky130hd,12470.4137555,1739.1621022,-86.0537
+scale,2 hart RTL,us_at_isolated_setup_proxy,nangate45,1980.78653778,244.861864448,-87.6381
+scale,2 hart RTL,us_at_isolated_setup_proxy,asap7,2061.64719352,231.540446989,-88.7692
+scale,4 hart RTL,clocks,RTL,17222,21297,23.6616
+scale,4 hart RTL,retired,RTL,49262,49262,0.0000
+scale,4 hart RTL,ipc,RTL,2.8604,2.3131,-19.1337
+scale,4 hart RTL,us_at_isolated_setup_proxy,sky130hd,6250.99588724,871.442846165,-86.0591
+scale,4 hart RTL,us_at_isolated_setup_proxy,nangate45,992.901177449,122.693059952,-87.6430
+scale,4 hart RTL,us_at_isolated_setup_proxy,asap7,1033.43388441,116.018090476,-88.7735
+scale,8 hart RTL,clocks,RTL,8678,10809,24.5563
+scale,8 hart RTL,retired,RTL,49366,49366,0.0000
+scale,8 hart RTL,ipc,RTL,5.6886,4.5671,-19.7149
+scale,8 hart RTL,us_at_isolated_setup_proxy,sky130hd,3149.81664786,442.288854026,-85.9583
+scale,8 hart RTL,us_at_isolated_setup_proxy,nangate45,500.313344437,62.2711783362,-87.5536
+scale,8 hart RTL,us_at_isolated_setup_proxy,asap7,520.73738526,58.8833892078,-88.6923
+contended,1 hart RTL,clocks,RTL,14428,16485,14.2570
+contended,1 hart RTL,retired,RTL,5664,5664,0.0000
+contended,1 hart RTL,ipc,RTL,0.3926,0.3436,-12.4809
+contended,1 hart RTL,us_at_isolated_setup_proxy,sky130hd,5236.8696238,674.54267357,-87.1194
+contended,1 hart RTL,us_at_isolated_setup_proxy,nangate45,831.81849891,94.9708923001,-88.5827
+contended,1 hart RTL,us_at_isolated_setup_proxy,asap7,865.77540845,89.804114265,-89.6273
+contended,2 hart RTL,clocks,RTL,8836,10387,17.5532
+contended,2 hart RTL,retired,RTL,5720,5722,0.0350
+contended,2 hart RTL,ipc,RTL,0.6474,0.5509,-14.9058
+contended,2 hart RTL,us_at_isolated_setup_proxy,sky130hd,3207.16523398,425.02121628,-86.7478
+contended,2 hart RTL,us_at_isolated_setup_proxy,nangate45,509.422529552,59.8400156701,-88.2534
+contended,2 hart RTL,us_at_isolated_setup_proxy,asap7,530.218430071,56.5844910446,-89.3281
+contended,4 hart RTL,clocks,RTL,9365,10795,15.2696
+contended,4 hart RTL,retired,RTL,10885,9583,-11.9614
+contended,4 hart RTL,ipc,RTL,1.1623,0.8877,-23.6256
+contended,4 hart RTL,us_at_isolated_setup_proxy,sky130hd,3399.17410777,441.715994006,-87.0052
+contended,4 hart RTL,us_at_isolated_setup_proxy,nangate45,539.921003763,62.1905236505,-88.4816
+contended,4 hart RTL,us_at_isolated_setup_proxy,asap7,561.961928204,58.8071224441,-89.5354
+contended,8 hart RTL,clocks,RTL,11039,11041,0.0181
+contended,8 hart RTL,retired,RTL,20716,13430,-35.1709
+contended,8 hart RTL,ipc,RTL,1.8766,1.2164,-35.1806
+contended,8 hart RTL,us_at_isolated_setup_proxy,sky130hd,4006.77874807,451.781962929,-88.7246
+contended,8 hart RTL,us_at_isolated_setup_proxy,nangate45,636.432243517,63.6077416976,-90.0056
+contended,8 hart RTL,us_at_isolated_setup_proxy,asap7,662.412997912,60.147238435,-90.9200
+edge,8 hart RTL,clocks,RTL,192,196,2.0833
+edge,8 hart RTL,retired,RTL,306,306,0.0000
+edge,8 hart RTL,ipc,RTL,1.5938,1.5612,-2.0454
+edge,8 hart RTL,us_at_isolated_setup_proxy,sky130hd,69.6894211096,8.02004028024,-88.4917
+edge,8 hart RTL,us_at_isolated_setup_proxy,nangate45,11.0693895059,1.12916559847,-89.7992
+edge,8 hart RTL,us_at_isolated_setup_proxy,asap7,11.5212696439,1.0677346919,-90.7325
+coremark,1 hart RTL,clocks,RTL,573113,690144,20.4202
+coremark,1 hart RTL,retired,RTL,379366,379366,0.0000
+coremark,1 hart RTL,ipc,RTL,0.6619,0.5497,-16.9512
+coremark,1 hart RTL,us_at_isolated_setup_proxy,sky130hd,208020.381252,28239.7075468,-86.4245
+coremark,1 hart RTL,us_at_isolated_setup_proxy,nangate45,33041.7241035,3975.95338159,-87.9669
+coremark,1 hart RTL,us_at_isolated_setup_proxy,asap7,34390.5698408,3759.6463837,-89.0678
+aha-mont64,1 hart RTL,clocks,RTL,2874211,3112638,8.2954
+aha-mont64,1 hart RTL,retired,RTL,2140927,2140927,0.0000
+aha-mont64,1 hart RTL,ipc,RTL,0.7449,0.6878,-7.6655
+aha-mont64,1 hart RTL,us_at_isolated_setup_proxy,sky130hd,1043240.108,127364.704785,-87.7914
+aha-mont64,1 hart RTL,us_at_isolated_setup_proxy,nangate45,165707.088964,17932.0599495,-89.1785
+aha-mont64,1 hart RTL,us_at_isolated_setup_proxy,asap7,172471.666378,16956.4876323,-90.1685
+crc32,1 hart RTL,clocks,RTL,6482940,7709239,18.9158
+crc32,1 hart RTL,retired,RTL,4380275,4380275,0.0000
+crc32,1 hart RTL,ipc,RTL,0.6757,0.5682,-15.9094
+crc32,1 hart RTL,us_at_isolated_setup_proxy,sky130hd,2353085.08171,315451.057704,-86.5941
+crc32,1 hart RTL,us_at_isolated_setup_proxy,nangate45,373761.39585,44413.3034143,-88.1172
+crc32,1 hart RTL,us_at_isolated_setup_proxy,asap7,389019.269924,41997.0506553,-89.2044
+depthconv,1 hart RTL,clocks,RTL,4221822,5328909,26.2230
+depthconv,1 hart RTL,retired,RTL,3262229,3262229,0.0000
+depthconv,1 hart RTL,ipc,RTL,0.7727,0.6122,-20.7713
+depthconv,1 hart RTL,us_at_isolated_setup_proxy,sky130hd,1532376.72504,218051.351172,-85.7704
+depthconv,1 hart RTL,us_at_isolated_setup_proxy,nangate45,243401.000742,30700.1057152,-87.3870
+depthconv,1 hart RTL,us_at_isolated_setup_proxy,asap7,253337.237764,29029.9031085,-88.5410
+edn,1 hart RTL,clocks,RTL,4259166,7283289,71.0027
+edn,1 hart RTL,retired,RTL,3251420,3251420,0.0000
+edn,1 hart RTL,ipc,RTL,0.7634,0.4464,-41.5248
+edn,1 hart RTL,us_at_isolated_setup_proxy,sky130hd,1545931.31745,298021.791595,-80.7222
+edn,1 hart RTL,us_at_isolated_setup_proxy,nangate45,245553.997001,41959.3846047,-82.9124
+edn,1 hart RTL,us_at_isolated_setup_proxy,asap7,255578.124709,39676.6343695,-84.4757
+huffbench,1 hart RTL,clocks,RTL,4443785,5201840,17.0588
+huffbench,1 hart RTL,retired,RTL,2633313,2633313,0.0000
+huffbench,1 hart RTL,ipc,RTL,0.5926,0.5062,-14.5798
+huffbench,1 hart RTL,us_at_isolated_setup_proxy,sky130hd,1612941.68847,212851.869038,-86.8035
+huffbench,1 hart RTL,us_at_isolated_setup_proxy,nangate45,256197.849195,29968.0549835,-88.3028
+huffbench,1 hart RTL,us_at_isolated_setup_proxy,asap7,266656.485545,28337.678723,-89.3730
+matmult-int,1 hart RTL,clocks,RTL,4809468,6507016,35.2960
+matmult-int,1 hart RTL,retired,RTL,2892223,2892223,0.0000
+matmult-int,1 hart RTL,ipc,RTL,0.6014,0.4445,-26.0891
+matmult-int,1 hart RTL,us_at_isolated_setup_proxy,sky130hd,1745672.08732,266257.808287,-84.7475
+matmult-int,1 hart RTL,us_at_isolated_setup_proxy,nangate45,277280.596917,37487.2378363,-86.4804
+matmult-int,1 hart RTL,us_at_isolated_setup_proxy,asap7,288599.883707,35447.7894079,-87.7173
+md5sum,1 hart RTL,clocks,RTL,3679897,4178344,13.5451
+md5sum,1 hart RTL,retired,RTL,2861615,2861615,0.0000
+md5sum,1 hart RTL,ipc,RTL,0.7776,0.6849,-11.9213
+md5sum,1 hart RTL,us_at_isolated_setup_proxy,sky130hd,1335676.51913,170971.873391,-87.1996
+md5sum,1 hart RTL,us_at_isolated_setup_proxy,nangate45,212157.360596,24071.644405,-88.6539
+md5sum,1 hart RTL,us_at_isolated_setup_proxy,asap7,220818.154161,22762.0553239,-89.6919
+nettle-aes,1 hart RTL,clocks,RTL,5142735,6323329,22.9565
+nettle-aes,1 hart RTL,retired,RTL,4687241,4687241,0.0000
+nettle-aes,1 hart RTL,ipc,RTL,0.9114,0.7413,-18.6636
+nettle-aes,1 hart RTL,us_at_isolated_setup_proxy,sky130hd,1866636.58891,258741.598394,-86.1386
+nettle-aes,1 hart RTL,us_at_isolated_setup_proxy,nangate45,296494.462711,36429.0080338,-87.7134
+nettle-aes,1 hart RTL,us_at_isolated_setup_proxy,asap7,308598.107511,34447.1313346,-88.8375
+nettle-sha256,1 hart RTL,clocks,RTL,5502224,6060753,10.1510
+nettle-sha256,1 hart RTL,retired,RTL,4658978,4658978,0.0000
+nettle-sha256,1 hart RTL,ipc,RTL,0.8467,0.7687,-9.2122
+nettle-sha256,1 hart RTL,us_at_isolated_setup_proxy,sky130hd,1997118.778,247997.363207,-87.5822
+nettle-sha256,1 hart RTL,us_at_isolated_setup_proxy,nangate45,317220.107315,34916.294839,-88.9930
+nettle-sha256,1 hart RTL,us_at_isolated_setup_proxy,asap7,330169.824715,33016.7154956,-90.0001
+nsichneu,1 hart RTL,clocks,RTL,4225283,5629760,33.2398
+nsichneu,1 hart RTL,retired,RTL,2557413,2557413,0.0000
+nsichneu,1 hart RTL,ipc,RTL,0.6053,0.4543,-24.9463
+nsichneu,1 hart RTL,us_at_isolated_setup_proxy,sky130hd,1533632.94945,230361.744735,-84.9793
+nsichneu,1 hart RTL,us_at_isolated_setup_proxy,nangate45,243600.538018,32433.3230595,-86.6859
+nsichneu,1 hart RTL,us_at_isolated_setup_proxy,asap7,253544.92065,30668.826832,-87.9040
+picojpeg,1 hart RTL,clocks,RTL,6549704,7602871,16.0796
+picojpeg,1 hart RTL,retired,RTL,3894636,3894636,0.0000
+picojpeg,1 hart RTL,ipc,RTL,0.5946,0.5123,-13.8412
+picojpeg,1 hart RTL,us_at_isolated_setup_proxy,sky130hd,2377318.12604,311098.630946,-86.9139
+picojpeg,1 hart RTL,us_at_isolated_setup_proxy,nangate45,377610.545438,43800.5121573,-88.4006
+picojpeg,1 hart RTL,us_at_isolated_setup_proxy,asap7,393025.551416,41417.5975752,-89.4619
+qrduino,1 hart RTL,clocks,RTL,4763466,5790613,21.5630
+qrduino,1 hart RTL,retired,RTL,3616185,3616185,0.0000
+qrduino,1 hart RTL,ipc,RTL,0.7591,0.6245,-17.7315
+qrduino,1 hart RTL,us_at_isolated_setup_proxy,sky130hd,1728974.93758,236943.619935,-86.2957
+qrduino,1 hart RTL,us_at_isolated_setup_proxy,nangate45,274628.440375,33360.0050697,-87.8527
+qrduino,1 hart RTL,us_at_isolated_setup_proxy,asap7,285839.459508,31545.0938136,-88.9641
+sglib-combined,1 hart RTL,clocks,RTL,5066157,5916068,16.7762
+sglib-combined,1 hart RTL,retired,RTL,2641066,2641066,0.0000
+sglib-combined,1 hart RTL,ipc,RTL,0.5213,0.4464,-14.3679
+sglib-combined,1 hart RTL,us_at_isolated_setup_proxy,sky130hd,1838841.39886,242077.059493,-86.8353
+sglib-combined,1 hart RTL,us_at_isolated_setup_proxy,nangate45,292079.50589,34082.7574685,-88.3310
+sglib-combined,1 hart RTL,us_at_isolated_setup_proxy,asap7,304002.921122,32228.5257308,-89.3986
+slre,1 hart RTL,clocks,RTL,4800626,5451180,13.5514
+slre,1 hart RTL,retired,RTL,2764338,2764338,0.0000
+slre,1 hart RTL,ipc,RTL,0.5758,0.5071,-11.9312
+slre,1 hart RTL,us_at_isolated_setup_proxy,sky130hd,1742462.74429,223054.505994,-87.1989
+slre,1 hart RTL,us_at_isolated_setup_proxy,nangate45,276770.828469,31404.5149341,-88.6532
+slre,1 hart RTL,us_at_isolated_setup_proxy,asap7,288069.305237,29695.9897846,-89.6914
+statemate,1 hart RTL,clocks,RTL,7019425,7809186,11.2511
+statemate,1 hart RTL,retired,RTL,3268259,3268259,0.0000
+statemate,1 hart RTL,ipc,RTL,0.4656,0.4185,-10.1160
+statemate,1 hart RTL,us_at_isolated_setup_proxy,sky130hd,2547810.75402,319540.746306,-87.4582
+statemate,1 hart RTL,us_at_isolated_setup_proxy,nangate45,404691.403293,44989.1029759,-88.8831
+statemate,1 hart RTL,us_at_isolated_setup_proxy,asap7,421211.917553,42541.524529,-89.9002
+tarfind,1 hart RTL,clocks,RTL,2107501,2628653,24.7284
+tarfind,1 hart RTL,retired,RTL,1222112,1222112,0.0000
+tarfind,1 hart RTL,ipc,RTL,0.5799,0.4649,-19.8310
+tarfind,1 hart RTL,us_at_isolated_setup_proxy,sky130hd,764950.649364,107560.7293,-85.9389
+tarfind,1 hart RTL,us_at_isolated_setup_proxy,nangate45,121503.903401,15143.7986629,-87.5364
+tarfind,1 hart RTL,us_at_isolated_setup_proxy,asap7,126463.996332,14319.9183728,-88.6767
+ud,1 hart RTL,clocks,RTL,4172157,7714161,84.8962
+ud,1 hart RTL,retired,RTL,2824957,2824957,0.0000
+ud,1 hart RTL,ipc,RTL,0.6771,0.3662,-45.9164
+ud,1 hart RTL,us_at_isolated_setup_proxy,sky130hd,1514350.03181,315652.45892,-79.1559
+ud,1 hart RTL,us_at_isolated_setup_proxy,nangate45,240537.661003,44441.6592973,-81.5240
+ud,1 hart RTL,us_at_isolated_setup_proxy,asap7,250357.009342,42023.8638704,-83.2144
+wikisort,1 hart RTL,clocks,RTL,3781561,4455622,17.8249
+wikisort,1 hart RTL,retired,RTL,2133536,2133536,0.0000
+wikisort,1 hart RTL,ipc,RTL,0.5642,0.4788,-15.1365
+wikisort,1 hart RTL,us_at_isolated_setup_proxy,sky130hd,1372577.06761,182317.693436,-86.7171
+wikisort,1 hart RTL,us_at_isolated_setup_proxy,nangate45,218018.60234,25669.0565418,-88.2262
+wikisort,1 hart RTL,us_at_isolated_setup_proxy,asap7,226918.666437,24272.5621601,-89.3034
+xgboost,1 hart RTL,clocks,RTL,8967681,10908776,21.6455
+xgboost,1 hart RTL,retired,RTL,7118574,7118574,0.0000
+xgboost,1 hart RTL,ipc,RTL,0.7938,0.6526,-17.7879
+xgboost,1 hart RTL,us_at_isolated_setup_proxy,sky130hd,3254960.92492,446371.545552,-86.2864
+xgboost,1 hart RTL,us_at_isolated_setup_proxy,nangate45,517014.343507,62845.9927584,-87.8444
+xgboost,1 hart RTL,us_at_isolated_setup_proxy,asap7,538120.160842,59426.9315375,-88.9566
+linux,1 hart 64 MiB delay 0 X1_OK,clocks,RTL,115323908,138686703,20.2584
+linux,8 hart 64 MiB delay 0 X1_OK,clocks,RTL,120257935,149060833,23.9509

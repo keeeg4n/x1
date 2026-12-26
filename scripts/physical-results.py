@@ -5,8 +5,9 @@ import re
 import math
 
 q = Path('build/physical')
-evidence = Path('reports/physical')
-evidence.mkdir(exist_ok=True)
+report = Path('reports/v5')
+evidence = report/'physical'
+evidence.mkdir(parents=True,exist_ok=True)
 techs = ['sky130hd','nangate45','asap7']
 parts = ['core','devices','fabric','tile','cache64','cache128','muldiv',
          'pmp','machine','sv39','execute','decompress','amo']
@@ -76,6 +77,13 @@ def trace_ipc(work):
                 retired[clock]=value
     return (retired[2112]-retired[64])/2048
 
+with open('build/qual/matrix.csv') as f:
+    matrix = {(r['case'],r['n']):int(r['retired'])/int(r['clocks'])
+              for r in csv.DictReader(f) if (r['ram'],r['delay'],r['seed'])==('64','3','fixed')}
+single = matrix['scale','1']
+multi = matrix['scale','8']
+shared = matrix['contended','8']
+
 window_ipc={w:trace_ipc(w) for w in ('stream','idle','load')}
 for t,voltage in zip(techs,volts):
     for name,ipc in window_ipc.items():
@@ -140,14 +148,14 @@ for t,voltage in zip(techs,volts):
         row('server_logic',scenario,f'square_side_mm_at_{util}',math.sqrt(server[2]/util))
     row('cores8','independent copies','system_clock_MHz',None)
     row('cores8','independent copies','system_critical_ns',None)
-    row('cores8','RTL shared counters','WB_per_clock',20716/11039)
-    row('cores8','shared counters x isolated setup proxy','MIPS',mhz*20716/11039)
-    for label,ipc,p in [('core',49177/68653,core[-1]),('cores8',49366/8678,eight[-1])]:
+    row('cores8','RTL shared counters','WB_per_clock',shared)
+    row('cores8','shared counters x isolated setup proxy','MIPS',mhz*shared)
+    for label,ipc,p in [('core',single,core[-1]),('cores8',multi,eight[-1])]:
         row(label,'RTL stream','WB_per_clock',ipc)
         row(label,'stream IPC x isolated setup proxy','MIPS',mhz*ipc)
         row(label,'one WB per hart per cycle x isolated setup proxy','MIPS',mhz*(8 if label=='cores8' else 1))
         efficiency(label,scenario,p,ipc)
-    efficiency('server_logic',scenario,server[-1],49366/8678)
+    efficiency('server_logic',scenario,server[-1],multi)
     for level in ['L1','L2','L3']:
         row(level,'compatible SRAM','mm2',None)
     for label in ['core','cores8','caches','tile_glue8_plus_fabric','complete_SoC']:
@@ -173,7 +181,7 @@ for t,voltage in zip(techs,volts):
             for k,val in zip(columns[3:],p): row(label,m,k,n*val)
             row(label,m,'W_per_mm2',p[-1]*0.001/core[2])
             if work!='idle':
-                ipc=window_ipc[work] if n==1 else (49366/8678 if work=='stream' else n*window_ipc[work])
+                ipc=window_ipc[work] if n==1 else (multi if work=='stream' else n*window_ipc[work])
                 efficiency(label,m,n*p[-1],ipc)
                 row(label,m,'MIPS_at_1MHz',ipc)
                 row(label,m,'projected_MIPS_at_isolated_setup',mhz*ipc)
@@ -198,19 +206,22 @@ for t,voltage in zip(techs,volts):
     for b in ('devices','core'):
         path=q/f'{b}-{t}.route'
         text=path.read_text()
-        if 'Design area' not in text: continue
+        if 'Design area' not in text or '[ERROR' in text:
+            raise ValueError(f'Incomplete route {path}')
         row(b,'placed CTS','clock_buffers',int(re.search(r'Created (\d+) clock buffers',text)[1]))
         row(b,'placed CTS','area_um2',float(re.search(r'Design area ([.\d]+)',text)[1]))
         stages=['placed CTS','global routing','detailed route RCX']
         checks=re.findall(r'([-\d.]+)\s+slack \(',text)
+        assert len(checks)>=2, path
         for label,slack in zip(stages,checks):
             required=1000-float(slack)*unit
             row(b,label,'required_ns',required)
+            row(b,label,'slack_to_100MHz_ns',10-required)
             row(b,label,'setup_proxy_MHz',1000/required)
             if b=='core':
-                row(b,label,'stream_proxy_MIPS',1000/required*49177/68653)
+                row(b,label,'stream_proxy_MIPS',1000/required*single)
                 row(b,label,'load_proxy_MIPS',1000/required*window_ipc['load'])
-                row('cores8',label+' core clock projection','stream_proxy_MIPS',1000/required*49366/8678)
+                row('cores8',label+' core clock projection','stream_proxy_MIPS',1000/required*multi)
         for label,clock in zip(stages if 'STA-2402' not in text else [],re.findall(r'^Clock\s+\S+\s+\S+\s+\S+\s+(\S+)',text,re.M)):
             row(b,label,'clock_group_mW',float(clock)*1000)
         side=re.search(r'Die BBox:.*\(\s*([\d.]+)\s+([\d.]+)\s*\) um',text)
@@ -227,6 +238,12 @@ for t,voltage in zip(techs,volts):
                 for key in list(rows):
                     if key[:2]==('devices','detailed route RCX'): rows[key][techs.index(t)]='NA'
         if b=='core':
+            target=(q/f'core-{t}.100').read_text()
+            setup,hold=re.findall(r'([-\d.]+)\s+slack \(',target)
+            for mode,val in [('setup',setup),('hold',hold)]:
+                row(b,'100MHz reloaded global route',mode+'_slack_ns',float(val)*unit)
+            (evidence/f'core-{t}.100.txt').write_text(
+                '\n'.join(line.rstrip() for line in target.splitlines())+'\n')
             row(b,'post global route','launch',re.findall(r'^Startpoint: (\S+)',text,re.M)[-1])
             row(b,'post global route','capture',re.findall(r'^Endpoint: (\S+)',text,re.M)[-1])
         selected = ('Total wire length =','Total number of vias =','Startpoint:', 'Endpoint:', 'Design area', 'Clock ', 'Total  ')
@@ -241,7 +258,7 @@ for t,voltage in zip(techs,volts):
         act.extend(line.rstrip() for line in file.read_text().splitlines() if not line.startswith('['))
     (evidence/f'{t}-activity.txt').write_text('\n'.join(act)+'\n')
 
-with open('reports/x1-physical-characterization.csv','w') as f:
+with (report/'physical.csv').open('w') as f:
     out=csv.writer(f,lineterminator='\n')
     out.writerow(['boundary','method','metric',*techs])
     for key,values in rows.items():
@@ -250,7 +267,7 @@ with open('reports/x1-physical-characterization.csv','w') as f:
 (evidence/'mapping.txt').write_text('\n\n'.join(summary)+'\n')
 
 import hashlib
-inputs = [Path('build/qual/scale-1.bin'),q/'load.bin',q/'idle.bin']
+inputs = [Path('build/qual/matrix.csv'),Path('build/qual/scale-1.bin'),q/'load.bin',q/'idle.bin']
 for tech in techs:
     inputs.extend([Path(f'build/qual/core-{tech}-fast.v'),Path(f'build/qual/devices-{tech}.v')])
     inputs.extend(q/f'{tech}.{mode}.saif' for mode in ('idle','load','stream'))

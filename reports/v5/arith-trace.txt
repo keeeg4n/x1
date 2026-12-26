@@ -1,0 +1,6 @@
+cycles=4096 l3=0/2
+hart=0 retired=7 stalls=6 I=10/2 D=0/0 L2=0/2
+cycles=68659 l3=1/1028
+hart=0 retired=49177 stalls=3085 I=68646/3 D=7168/1025 L2=0/1028
+cycles=14590 l3=0/21
+hart=0 retired=8309 stalls=66 I=14503/21 D=0/0 L2=0/21

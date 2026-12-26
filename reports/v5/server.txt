@@ -1,0 +1,111 @@
+PASS CLINT and MMIO UART
+PASS cache conflict, snoop priority and counters
+PASS stalled arbitration, redirect, error, lock and LLC
+cycles=6079 l3=0/1389
+hart=0 retired=736 stalls=5339 I=0/737 D=0/261 L2=0/998
+cycles=2149 l3=2/140
+hart=0 retired=736 stalls=1142 I=1984/5 D=0/261 L2=126/140
+cycles=2707 l3=14/270
+hart=0 retired=750 stalls=1677 I=2539/5 D=0/262 L2=126/141
+hart=1 retired=748 stalls=1665 I=2532/5 D=3/262 L2=126/141
+cycles=5499 l3=242/532
+hart=0 retired=1300 stalls=3243 I=5227/5 D=174/310 L2=126/189
+hart=1 retired=1068 stalls=3902 I=5142/5 D=0/342 L2=126/221
+hart=2 retired=1284 stalls=3254 I=5213/5 D=174/311 L2=126/190
+hart=3 retired=1227 stalls=3343 I=5220/5 D=172/295 L2=126/174
+cycles=11041 l3=1588/1062
+hart=0 retired=1629 stalls=8406 I=10459/5 D=39/452 L2=126/331
+hart=1 retired=1610 stalls=8475 I=10412/5 D=3/474 L2=126/353
+hart=2 retired=1540 stalls=8601 I=10449/5 D=0/458 L2=126/337
+hart=3 retired=1857 stalls=7748 I=10462/5 D=190/446 L2=126/325
+hart=4 retired=1558 stalls=8506 I=10400/5 D=23/454 L2=126/333
+hart=5 retired=1594 stalls=8455 I=10312/5 D=11/469 L2=126/348
+hart=6 retired=1630 stalls=8251 I=10363/5 D=90/441 L2=126/320
+hart=7 retired=2012 stalls=7219 I=10392/5 D=307/424 L2=126/303
+PASS matched single-hart work and cache activity
+cycles=5793 l3=1369/1059
+hart=0 retired=2042 stalls=2324 I=5126/5 D=125/514 L2=126/393
+hart=1 retired=1973 stalls=2094 I=5354/5 D=342/399 L2=126/278
+hart=2 retired=1964 stalls=2100 I=5349/5 D=343/397 L2=126/276
+hart=3 retired=2036 stalls=2491 I=4946/5 D=0/584 L2=126/463
+hart=4 retired=1953 stalls=2119 I=5308/5 D=336/397 L2=126/276
+hart=5 retired=1974 stalls=1675 I=5555/5 D=600/272 L2=126/151
+hart=6 retired=1980 stalls=1645 I=5547/5 D=606/271 L2=126/150
+hart=7 retired=2028 stalls=2406 I=4946/5 D=43/562 L2=126/441
+cycles=24330 l3=1969/1063
+hart=0 retired=3886 stalls=16199 I=23570/5 D=1077/500 L2=126/379
+hart=1 retired=2364 stalls=20406 I=23289/5 D=34/651 L2=126/530
+hart=2 retired=3838 stalls=16259 I=23598/5 D=1036/507 L2=126/386
+hart=3 retired=6489 stalls=8913 I=24033/5 D=2838/272 L2=126/151
+hart=4 retired=2342 stalls=20397 I=23177/5 D=0/653 L2=126/532
+hart=5 retired=3822 stalls=16210 I=23367/5 D=1051/501 L2=126/380
+hart=6 retired=2337 stalls=20332 I=23047/5 D=15/648 L2=126/527
+hart=7 retired=6456 stalls=8853 I=23807/5 D=2844/268 L2=126/147
+cycles=10275 l3=1835/533
+hart=0 retired=3016 stalls=3283 I=10157/4 D=1040/291 L2=0/295
+hart=1 retired=3013 stalls=3293 I=10156/4 D=1040/291 L2=0/295
+hart=2 retired=3010 stalls=3303 I=10155/4 D=1040/291 L2=0/295
+hart=3 retired=3006 stalls=3313 I=10154/4 D=1040/291 L2=0/295
+hart=4 retired=3003 stalls=3323 I=10153/4 D=1040/291 L2=0/295
+hart=5 retired=3000 stalls=3333 I=10152/4 D=1040/291 L2=0/295
+hart=6 retired=2996 stalls=3343 I=10151/4 D=1040/291 L2=0/295
+hart=7 retired=2992 stalls=3353 I=10150/4 D=1040/291 L2=0/295
+cycles=17016 l3=2254/1062
+hart=0 retired=2625 stalls=11980 I=16360/5 D=484/483 L2=126/362
+hart=1 retired=1948 stalls=13881 I=16207/5 D=0/563 L2=126/442
+hart=2 retired=1984 stalls=13731 I=16239/5 D=26/551 L2=126/430
+hart=3 retired=2045 stalls=13509 I=16255/5 D=99/534 L2=126/413
+hart=4 retired=2050 stalls=13480 I=16178/5 D=100/536 L2=126/415
+hart=5 retired=1992 stalls=13648 I=16092/5 D=57/543 L2=126/422
+hart=6 retired=1973 stalls=13653 I=16105/5 D=66/535 L2=126/414
+hart=7 retired=1942 stalls=13729 I=16095/5 D=42/539 L2=126/418
+cycles=12121 l3=1834/533
+hart=0 retired=3406 stalls=4164 I=12001/4 D=1247/291 L2=0/295
+hart=1 retired=3441 stalls=4062 I=12005/4 D=1248/291 L2=0/295
+hart=2 retired=3444 stalls=4058 I=12011/4 D=1251/291 L2=0/295
+hart=3 retired=3441 stalls=4068 I=11999/4 D=1252/291 L2=0/295
+hart=4 retired=3416 stalls=4133 I=11997/4 D=1242/291 L2=0/295
+hart=5 retired=3426 stalls=4109 I=12000/4 D=1249/291 L2=0/295
+hart=6 retired=3414 stalls=4141 I=11999/4 D=1244/291 L2=0/295
+hart=7 retired=3397 stalls=4185 I=11998/4 D=1239/291 L2=0/295
+cycles=17274 l3=2190/1063
+hart=0 retired=2207 stalls=13426 I=16516/5 D=171/530 L2=126/409
+hart=1 retired=1996 stalls=13971 I=16481/5 D=40/551 L2=126/430
+hart=2 retired=2292 stalls=13087 I=16585/5 D=281/508 L2=126/387
+hart=3 retired=2057 stalls=13778 I=16471/5 D=96/542 L2=126/421
+hart=4 retired=1941 stalls=14108 I=16404/5 D=0/560 L2=126/439
+hart=5 retired=2018 stalls=13825 I=16338/5 D=83/540 L2=126/419
+hart=6 retired=2415 stalls=12663 I=16412/5 D=351/500 L2=126/379
+hart=7 retired=2447 stalls=12531 I=16437/5 D=389/490 L2=126/369
+cycles=12357 l3=1835/533
+hart=0 retired=3526 stalls=4092 I=12247/4 D=1296/291 L2=0/295
+hart=1 retired=3515 stalls=4122 I=12238/4 D=1293/291 L2=0/295
+hart=2 retired=3508 stalls=4142 I=12238/4 D=1292/291 L2=0/295
+hart=3 retired=3483 stalls=4207 I=12228/4 D=1282/291 L2=0/295
+hart=4 retired=3508 stalls=4145 I=12243/4 D=1295/291 L2=0/295
+hart=5 retired=3494 stalls=4180 I=12231/4 D=1291/291 L2=0/295
+hart=6 retired=3545 stalls=4041 I=12233/4 D=1301/291 L2=0/295
+hart=7 retired=3505 stalls=4142 I=12224/4 D=1283/291 L2=0/295
+cycles=16816 l3=2119/1062
+hart=0 retired=2662 stalls=11636 I=16168/5 D=515/470 L2=126/349
+hart=1 retired=2187 stalls=12888 I=16097/5 D=221/508 L2=126/387
+hart=2 retired=1956 stalls=13572 I=16027/5 D=38/541 L2=126/420
+hart=3 retired=1913 stalls=13700 I=15986/5 D=0/549 L2=126/428
+hart=4 retired=2012 stalls=13337 I=15970/5 D=102/526 L2=126/405
+hart=5 retired=1966 stalls=13447 I=15885/5 D=72/530 L2=126/409
+hart=6 retired=1939 stalls=13492 I=15857/5 D=65/528 L2=126/407
+hart=7 retired=2134 stalls=12875 I=15941/5 D=231/497 L2=126/376
+cycles=12139 l3=1835/533
+hart=0 retired=3479 stalls=3986 I=12010/4 D=1268/291 L2=0/295
+hart=1 retired=3490 stalls=3963 I=12013/4 D=1276/291 L2=0/295
+hart=2 retired=3482 stalls=3985 I=12017/4 D=1275/291 L2=0/295
+hart=3 retired=3494 stalls=3958 I=12007/4 D=1283/291 L2=0/295
+hart=4 retired=3465 stalls=4031 I=12014/4 D=1271/291 L2=0/295
+hart=5 retired=3446 stalls=4081 I=12009/4 D=1262/291 L2=0/295
+hart=6 retired=3471 stalls=4020 I=12012/4 D=1276/291 L2=0/295
+hart=7 retired=3444 stalls=4087 I=12003/4 D=1266/291 L2=0/295
+SAT solving finished - model found:
+SAT proof finished - no model found: SUCCESS!
+PASS 64 sets, eight lanes, consecutive snoops
+PASS 256 sets, eight lanes, consecutive snoops
+PASS 1024 sets, eight lanes, consecutive snoops

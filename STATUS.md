@@ -1,6 +1,14 @@
+# x1 v0.5.0 release · 2026-12-26
+
+The [optimization study](reports/v5/README.md) compares v0.5.0 with the tagged v0.4.0 baseline at `2d07219`. Iterative division, staged multiplication, synchronous cache arrays, M predecode, PMP priority and compact translation tags are active. No ISA or memory map change. The reference boot, cached Linux and BusyBox on one and eight harts, verify-all, extended Spike, directed arithmetic, bounded cache checks, PMP equivalence, server and optional FP regressions passed.
+
+Core mapped area fell 19.8–24.2%. Setup estimates improved across all three libraries. Every 100 MHz trial has an open hold path and SKY130 also misses setup. The one-hart stream and CoreMark take more cycles. Energy per writeback depends on workload and library. The [comparison CSV](reports/v5/comparison.csv) distinguishes measured cycles from projections. No full-chip clock or power claim.
+
+The [eight-hart console](reports/v5/console-8-1-64-0.txt) reached X1_OK at 149,060,833 cycles, up 23.95% from the [matched baseline](reports/v5/baseline-8.txt). The [one-hart run](reports/v5/console-1-1-64-0.txt) took 138,686,703 cycles, up 20.26%. The 100 MHz setup margins are −30.919 ns on SKY130, +4.238 ns on Nangate45 and +4.552 ns on ASAP7. The respective hold margins are −1.480, −0.321 and −0.294 ns. The SKY130 peripheral route has 14 spacing violations and two shorts.
+
 # x1 v0.4.0 qualification · 2026-12-26
 
-The verified design remains v0.3.0 at eb7022294555562f373a93fbab7c16418fee4e25. No synthesizable RTL changes or new release. See the [engineering report](reports/qual/README.md) and [counter data](reports/qual/all.csv). The baseline verification, server, cache and FP checks passed. Integer Spike coverage reached 485,102 retirements over 204 programs. Optional F/D remains separate.
+The verified design remains v0.3.0 at eb7022294555562f373a93fbab7c16418fee4e25. The v0.4.0 tag preserves this qualification snapshot without synthesizable RTL changes. See the [engineering report](reports/qual/README.md) and [counter data](reports/qual/all.csv). The baseline verification, server, cache and FP checks passed. Integer Spike coverage reached 485,102 retirements over 204 programs. Optional F/D remains separate.
 
 Eight harts achieved 7.91× speedup for a partitioned streaming sum and 1.31× for shared counters at three added wait clocks. One cached hart ran C benchmarks and BusyBox workloads. The [physical study](reports/x1-physical-characterization.md) covers mapped core activity, global routing and separate timer/UART routing across three libraries. SKY130 peripheral routing has 16 open violations. Full-system closure and an FPGA board fit remain open. Existing release boots and their limitations follow.
 

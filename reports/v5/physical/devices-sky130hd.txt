@@ -1,0 +1,42 @@
+[INFO CTS-0028]  Total number of sinks: 804.
+[INFO CTS-0018]     Created 81 clock buffers.
+Design area 45848 um^2 38% utilization.
+Startpoint: _9341_ (rising edge-triggered flip-flop clocked by cpu)
+Endpoint: _9292_ (rising edge-triggered flip-flop clocked by cpu)
+            989.50299   slack (MET)
+Clock                1.679022e-05 1.415455e-05 1.224032e-09 3.094599e-05  46.4%
+Total                5.034177e-05 1.631493e-05 1.452672e-08 6.667123e-05 100.0%
+Startpoint: _9342_ (rising edge-triggered flip-flop clocked by cpu)
+Endpoint: _9292_ (rising edge-triggered flip-flop clocked by cpu)
+            989.37085   slack (MET)
+Clock                1.681779e-05 1.442204e-05 1.224032e-09 3.124106e-05  46.6%
+Total                5.036608e-05 1.664225e-05 1.452672e-08 6.702285e-05 100.0%
+[INFO DRT-0199]   Number of violations = 8644.
+Total wire length = 221202 um.
+Total number of vias = 43055.
+[INFO DRT-0199]   Number of violations = 6216.
+Total wire length = 219477 um.
+Total number of vias = 42834.
+[INFO DRT-0199]   Number of violations = 5722.
+Total wire length = 218765 um.
+Total number of vias = 42590.
+[INFO DRT-0199]   Number of violations = 1574.
+Total wire length = 217923 um.
+Total number of vias = 44291.
+[INFO DRT-0199]   Number of violations = 464.
+Total wire length = 217918 um.
+Total number of vias = 44399.
+[INFO DRT-0199]   Number of violations = 198.
+Total wire length = 217937 um.
+Total number of vias = 44427.
+[INFO DRT-0199]   Number of violations = 122.
+Total wire length = 217931 um.
+Total number of vias = 44415.
+[INFO DRT-0199]   Number of violations = 81.
+Total wire length = 217993 um.
+Total number of vias = 44430.
+[INFO DRT-0199]   Number of violations = 16.
+Total wire length = 217963 um.
+Total number of vias = 44430.
+Total wire length = 217963 um.
+Total number of vias = 44430.

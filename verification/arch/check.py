@@ -16,7 +16,7 @@ architectural = {
     "act-fence": ("Zifencei", 1, "rv64i_zicsr_zifencei"),
 }
 integer = {"i": "rv64i_zifencei", "m": "rv64im", "a": "rv64ima",
-           "c": "rv64imac", "mixed": "rv64imac"}
+           "c": "rv64imac", "corners": "rv64im", "mixed": "rv64imac"}
 for group in sys.argv[1:] or ["i"]:
     fp = group in ("f", "d", "random-fp")
     out = Path("build/fp" if fp else "build/arch")
@@ -34,6 +34,8 @@ for group in sys.argv[1:] or ["i"]:
     else:
         isa = "rv64imafdc_zicsr" if fp else integer[group]
         sources = sorted((base / ("rv64u" + group)).glob("*.S"))
+        if group == "corners":
+            sources = [out / f"m-corners-{i}.S" for i in range(3)]
         if group == "mixed":
             sources = [out / f"mixed-{seed}.S" for seed in (17, 983, 2026)]
         if group == "random-fp":

@@ -1,0 +1,6 @@
+   Chip area for module '\core': 166302.136000
+           952.4632   slack (MET)
+   Chip area for module '\core': 11910.154140
+          987718.1875   slack (MET)
+   Chip area for module '\core': 825404.128000
+           928.9193   slack (MET)

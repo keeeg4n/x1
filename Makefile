@@ -298,9 +298,11 @@ qual-fpga:
 qual-check:
 	sha256sum -c reports/qual/inputs.sha256
 	python3 scripts/qual-summary.py build/qual/matrix.txt build/qual/bench.txt > build/qual/all.csv
-	cmp reports/qual/matrix.txt build/qual/matrix.txt
-	cmp reports/qual/bench.txt build/qual/bench.txt
-	cmp reports/qual/all.csv build/qual/all.csv
+	for name in matrix bench; do
+	  cmp reports/v5/$$name.txt build/qual/$$name.txt
+	  python3 scripts/qual-summary.py build/qual/$$name.txt | cmp reports/v5/$$name.csv -
+	done
+	python3 scripts/qual-summary.py reports/qual/matrix.txt reports/qual/bench.txt | cmp reports/qual/all.csv -
 	python3 scripts/qual-estimates.py reports/qual > build/qual/reference.csv
 	cmp reports/qual/estimates.csv build/qual/reference.csv
 qual-estimates:
@@ -334,3 +336,51 @@ physical-route:
 	done
 physical-results:
 	python3 scripts/physical-results.py
+
+# Shares the arch runner with arch and qual-arch. Run serially.
+.PHONY: test-m-control test-m-corners
+test-m-control:
+	source scripts/env
+	mkdir -p build/arch
+	iverilog -g2012 -s m_control -o build/arch/control rtl/core/muldiv.sv verification/arch/m-control.sv
+	vvp build/arch/control
+test-m-corners: test-m-control
+	source scripts/env
+	python3 verification/arch/m-corners.py
+	iverilog -g2012 -s run -o build/arch/run rtl/core/*.sv verification/arch/run.sv
+	python3 verification/arch/check.py corners
+
+.PHONY: test-cache-latency
+test-cache-latency:
+	source scripts/env
+	mkdir -p build/server
+	for depth in 64 256 1024; do
+	  iverilog -g2012 -s cache_latency -Pcache_latency.LINES=$$depth -o build/server/latency rtl/server/line_cache.sv verification/server/cache-latency.sv
+	  vvp build/server/latency
+	done
+
+.PHONY: clockgate-study
+clockgate-study:
+	bash scripts/clockgate-study.sh
+
+.PHONY: physical-100
+physical-100:
+	for tech in $(or $(TECH),sky130hd nangate45 asap7); do
+	  out=build/physical/core-$$tech.100
+	  TARGET100=1 TECH=$$tech BLOCK=core bash scripts/physical-road.sh scripts/physical-road.tcl > $$out 2>&1
+	  grep -E 'Startpoint:|Endpoint:|slack \(' $$out
+	done
+
+.PHONY: compare-v5
+compare-v5: physical-results
+	cp build/qual/matrix.csv build/qual/matrix.txt build/qual/bench.txt reports/v5/
+	python3 scripts/qual-summary.py build/qual/bench.txt > reports/v5/bench.csv
+	python3 scripts/compare-v5.py
+
+.PHONY: check-pmp-v5
+check-pmp-v5:
+	bash scripts/check-pmp-v5.sh
+
+.PHONY: boot-baseline-v5
+boot-baseline-v5:
+	bash scripts/boot-baseline-v5.sh $(HARTS)
